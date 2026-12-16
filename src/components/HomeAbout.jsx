@@ -1,5 +1,5 @@
 import { Link } from 'react-router-dom'
-import { ChromeMoon, SparkBox } from './AboutOrnaments'
+import { ChromeMoon } from './AboutOrnaments'
 import { ArrowUpRight } from './Icons'
 import WarpTitle from './WarpTitle'
 import { profile, strengths } from '../data/site'
@@ -10,9 +10,6 @@ export default function HomeAbout() {
       <div className="home-about__ambient" aria-hidden="true" />
       <div className="home-about__object home-about__object--moon" aria-hidden="true">
         <ChromeMoon />
-      </div>
-      <div className="home-about__object home-about__object--box" aria-hidden="true">
-        <SparkBox />
       </div>
 
       <div className="container home-about__inner">

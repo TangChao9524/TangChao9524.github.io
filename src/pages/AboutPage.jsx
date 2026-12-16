@@ -3,18 +3,10 @@ import SiteFooter from '../components/SiteFooter'
 import PageSwitch from '../components/PageSwitch'
 import GlowPanel from '../components/GlowPanel'
 import WarpTitle from '../components/WarpTitle'
-import { ChromeMoon, SparkBox } from '../components/AboutOrnaments'
+import { ChromeMoon } from '../components/AboutOrnaments'
 import { ArrowUpRight } from '../components/Icons'
 import { profile, stats, strengths, tools } from '../data/site'
 import usePageTitle from '../lib/usePageTitle'
-
-function AboutOrnament({ type }) {
-  return (
-    <div className={`about-ornament about-ornament--${type}`} aria-hidden="true">
-      {type === 'moon' ? <ChromeMoon /> : <SparkBox />}
-    </div>
-  )
-}
 
 export default function AboutPage() {
   usePageTitle('关于我 / ABOUT ME')
@@ -24,8 +16,9 @@ export default function AboutPage() {
       <section className="about-page">
         <div className="about-hero">
           <div className="about-hero__ambient" aria-hidden="true" />
-          <AboutOrnament type="moon" />
-          <AboutOrnament type="box" />
+          <div className="about-ornament about-ornament--moon" aria-hidden="true">
+            <ChromeMoon />
+          </div>
 
           <div className="container about-hero__inner">
             <p className="about-hero__meta" data-reveal>

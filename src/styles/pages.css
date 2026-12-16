@@ -3294,8 +3294,7 @@
   filter: drop-shadow(0 40px 70px rgba(0, 0, 0, 0.55));
 }
 
-.about-ornament__svg,
-.about-ornament__img {
+.about-ornament__svg {
   display: block;
   width: 100%;
   height: auto;
@@ -3307,28 +3306,6 @@
   animation: aboutMoonFloat 9s ease-in-out infinite;
 }
 
-.about-ornament--box {
-  top: 9%;
-  right: 2.5%;
-  animation: aboutBoxFloat 10s ease-in-out -2.5s infinite;
-}
-
-.about-ornament--box::before,
-.home-about__object--box::before {
-  position: absolute;
-  z-index: 0;
-  inset: -26%;
-  border-radius: 50%;
-  background: radial-gradient(circle, rgba(126, 84, 255, 0.3) 0%, rgba(216, 255, 62, 0.08) 42%, transparent 70%);
-  content: '';
-  filter: blur(18px);
-}
-
-.about-ornament__img {
-  position: relative;
-  z-index: 1;
-}
-
 @keyframes aboutMoonFloat {
   0%,
   100% {
@@ -3336,16 +3313,6 @@
   }
   50% {
     transform: translateY(-12px) rotate(-1deg);
-  }
-}
-
-@keyframes aboutBoxFloat {
-  0%,
-  100% {
-    transform: translateY(0) rotate(3deg);
-  }
-  50% {
-    transform: translateY(-10px) rotate(6deg);
   }
 }
 
@@ -3684,11 +3651,6 @@
   .about-ornament--moon {
     top: 18%;
     left: 1%;
-  }
-
-  .about-ornament--box {
-    top: 11%;
-    right: 0.8%;
   }
 
   .about-service {
@@ -4132,8 +4094,7 @@ h5 {
   filter: drop-shadow(0 34px 60px rgba(0, 0, 0, 0.5));
 }
 
-.home-about__object .about-ornament__svg,
-.home-about__object .about-ornament__img {
+.home-about__object .about-ornament__svg {
   display: block;
   width: 100%;
   height: auto;
@@ -4143,12 +4104,6 @@ h5 {
   top: 17%;
   left: 2.5%;
   animation: aboutMoonFloat 9s ease-in-out infinite;
-}
-
-.home-about__object--box {
-  top: 12%;
-  right: 2.8%;
-  animation: aboutBoxFloat 10s ease-in-out -2.5s infinite;
 }
 
 .home-about__inner {

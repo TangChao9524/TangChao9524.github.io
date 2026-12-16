@@ -1,5 +1,3 @@
-import { asset } from '../lib/asset'
-
 export function ChromeMoon() {
   return (
     <svg className="about-ornament__svg" viewBox="0 0 240 240" aria-hidden="true">
@@ -58,19 +56,5 @@ export function ChromeMoon() {
         <circle cx="120" cy="120" r="92" fill="none" stroke="url(#about-moon-rim)" strokeWidth="2" />
       </g>
     </svg>
-  )
-}
-
-export function SparkBox() {
-  return (
-    <img
-      className="about-ornament__img"
-      src={asset('assets/img/ornament-box.webp')}
-      alt=""
-      loading="lazy"
-      decoding="async"
-      draggable={false}
-      aria-hidden="true"
-    />
   )
 }

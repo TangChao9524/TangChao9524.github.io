@@ -25,13 +25,13 @@ pnpm preview
 首页顺序：
 
 1. **Hero**：React Bits Prism WebGL 背景 + 星野、WarpText 超大「郑俊潮」与「MAKE BRANDS」、VISIBLE 荧光高亮、合作品牌、数据、FlexCarousel 液态玻璃图像长排（8 个项目封面，React Bits FlexCarousel）
-2. **关于 `#about`**：WarpText 液态玻璃 `ABOUT ME`、3D 月牙 / 玻璃方块、个人简介与「更多资料」入口
+2. **关于 `#about`**：WarpText 液态玻璃 `ABOUT ME`、3D 月牙、个人简介与「更多资料」入口
 3. **精选项目 `#work`**：WarpText 液态玻璃 `SELECTED WORK`、四大类入口、8 个案例
 4. **联系 `#contact`**：WarpText 液态玻璃 `CONTACT`、小头像、大微信二维码、微信 / 电话 / 邮箱
 
 主导航：**首页 / 关于 / 作品 / 联系**。关于、作品进入独立页面，联系跳转首页联系区；`/about` 是完整个人资料页。
 
-- **关于页 `/about`**：WarpText 液态玻璃 `ABOUT ME`、3D 月牙 / 玻璃方块、SERVICES 编号列表、EXPERIENCE、NUMBERS 与工具
+- **关于页 `/about`**：WarpText 液态玻璃 `ABOUT ME`、3D 月牙、SERVICES 编号列表、EXPERIENCE、NUMBERS 与工具
 - **作品总览 `/work`**：四大类完整案例入口 + 8 个项目卡片
 - **分类页 `/work/:category`**：分类介绍、项目列表、切换下一分类
 - **项目详情 `/work/:category/:project`**：项目背景、挑战 / 方法、过程图、结果数据、下一项目
@@ -75,7 +75,7 @@ work/               Playwright 视觉 QA 脚本（不参与构建）
 - 首页 Hero：`src/components/Hero.jsx` + `src/styles/pages.css` 的 `.hero--landing`
 - 首页关于：`src/components/HomeAbout.jsx`
 - 关于页：`src/pages/AboutPage.jsx` + `src/styles/pages.css` 的 `.about-page`
-- 关于页与首页的 3D 物件：`src/components/AboutOrnaments.jsx`（内联 SVG，可直接替换成真实 3D 渲染）
+- 关于页与首页的 3D 月牙：`src/components/AboutOrnaments.jsx`（内联 SVG，可直接替换成真实 3D 渲染）
 - 页面大标题：`src/components/PageHeader.jsx`（Work / Category / 404）与 `src/pages/ProjectPage.jsx`（项目详情）；标题统一由 `WarpTitle.jsx` 调用 `WarpText.jsx` 渲染
 - 项目图片：替换 `src/data/projects.js` 中引用的 `public/assets/img/...`；建议 16:10 封面、16:9 详情图，宽度 1800–2200px
 - Hero 背景：使用 `public/media/hero-poster.webp`（1600×900）；原 `hero.mp4` 已归档到 `work/archive/hero.mp4`，页面不再加载视频
@@ -88,7 +88,7 @@ work/               Playwright 视觉 QA 脚本（不参与构建）
 - 项目图片来自 `01作品集-郑俊潮-平面设计-视觉设计主管-手机 微信19120092209.pdf` 及导出图，按网页比例裁切并压缩为 WebP。
 - Hero 背景改为轻量 WebP 静态底图，叠加 Prism WebGL、星野、光晕与旋转徽章；视频不再参与首屏加载。
 - 首屏和关于页均不使用人物大图；联系页使用你提供的新头像。
-- 关于页 / 首页关于的 3D 月牙与玻璃方块为内联 SVG 风格化绘制，不是真实 3D 渲染。
+- 关于页 / 首页关于的 3D 月牙为内联 SVG 风格化绘制，不是真实 3D 渲染。
 - 微信二维码处理为荧光绿码 + 黑底，放在深色荧光描边卡片中；已用 ZXing 验证可解码。
 - 项目数据（7+ 年、50+ 产品、21.53 亿日元 GMV、X8 500+ 销量等）取自作品集；未提供的项目结果使用定性描述。
 - 字体：Archivo + Space Grotesk + 标小智无界黑（子集 WOFF2，SIL Open Font License 1.1，授权文件 `public/fonts/OFL-WujieHei.txt`）。大标题和大数字使用无界黑，正文使用 Archivo / 中文系统字体。
