@@ -486,15 +486,16 @@ const WarpText = ({
       }
       if (disposed || contextLost || version !== rasterVersion) return;
 
-      const rect = container.getBoundingClientRect();
-      if (rect.width <= 0 || rect.height <= 0) return;
+      const width = container.clientWidth;
+      const height = container.clientHeight;
+      if (width <= 0 || height <= 0) return;
 
       const dpr = Math.min(window.devicePixelRatio || 1, 1.5);
       lastInk = window.getComputedStyle(container).color;
       const raster = buildTextCanvas({
         container,
-        width: rect.width,
-        height: rect.height,
+        width,
+        height,
         dpr,
         props: propsRef.current
       });
@@ -507,11 +508,12 @@ const WarpText = ({
 
     const resize = () => {
       if (disposed || contextLost) return;
-      const rect = container.getBoundingClientRect();
-      if (rect.width <= 0 || rect.height <= 0) return;
+      const width = container.clientWidth;
+      const height = container.clientHeight;
+      if (width <= 0 || height <= 0) return;
 
       renderer.dpr = Math.min(window.devicePixelRatio || 1, 1.5);
-      renderer.setSize(rect.width, rect.height);
+      renderer.setSize(width, height);
       program.uniforms.uResolution.value[0] = gl.drawingBufferWidth;
       program.uniforms.uResolution.value[1] = gl.drawingBufferHeight;
       renderOnce();
