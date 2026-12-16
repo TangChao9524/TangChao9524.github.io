@@ -1345,6 +1345,7 @@
   font-weight: 400;
   line-height: 1.5;
   letter-spacing: -0.02em;
+  white-space: pre-line;
 }
 
 .project-brief__cols {
@@ -6854,6 +6855,15 @@ h5 {
   margin: 0;
 }
 
+.story-gallery--lead {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+
+.story-gallery--lead figure:first-child {
+  grid-column: 1 / -1;
+}
+
 .story-full {
   margin: 0;
   padding: clamp(34px, 4vw, 54px) 0;
@@ -7385,5 +7395,15 @@ main :where(h2, h3) {
   .work__intro,
   .contact__lead {
     max-width: 100%;
+  }
+}
+
+@media (max-width: 900px) {
+  .story-gallery--lead {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .story-gallery--lead figure:first-child {
+    grid-column: auto;
   }
 }

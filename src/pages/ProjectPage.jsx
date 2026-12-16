@@ -49,7 +49,7 @@ function StoryDuo({ block }) {
 
 function StoryGallery({ block }) {
   return (
-    <div className="story-gallery" data-reveal>
+    <div className={`story-gallery${block.layout ? ` story-gallery--${block.layout}` : ''}`} data-reveal>
       {block.images.map((image, index) => (
         <figure key={`${image.src}-${index}`}>
           <img src={image.src} alt={image.alt || image.caption || ''} loading="lazy" />

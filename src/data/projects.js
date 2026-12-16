@@ -28,7 +28,7 @@ export const categories = [
     desc: '从盒型结构、材质工艺到印刷落地，让包装在货架上被拿起，也在社交里被分享。',
     intro:
       '好的包装既要解决运输、陈列与成本，也要在打开之前就完成一次品牌表达。',
-    projects: ['dewu-mooncake', 'xiaomi-gift', 'hema-newyear', 'bloomix', 'tianrun-milk', 'coopervision-calendar'],
+    projects: ['dewu-mooncake', 'xiaomi-gift', 'hema-newyear', 'bloomix', 'tianrun-milk', 'uruee'],
   },
   {
     slug: 'branding',
