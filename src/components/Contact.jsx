@@ -55,7 +55,7 @@ export default function Contact() {
             <div className="contact__profile-id">
               <img
                 className="contact__profile-avatar"
-                src={asset('assets/img/contact-portrait.webp')}
+                src={asset('assets/img/contact-portrait.webp?v=20261216')}
                 alt="郑俊潮肖像"
                 loading="lazy"
               />
