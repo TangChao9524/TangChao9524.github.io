@@ -1,0 +1,8 @@
+node_modules
+dist
+dist-base-test
+work
+shoot*.mjs
+verify.mjs
+.DS_Store
+*.local
