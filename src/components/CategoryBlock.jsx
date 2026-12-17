@@ -8,6 +8,8 @@ import WarpTitle from './WarpTitle'
 export default function CategoryBlock({ category, hideHead = false, featuredOnly = false }) {
   const list = getProjectByCategory(category.slug, { featuredOnly })
   const single = list.length === 1
+  const columnsClass =
+    !single && category.columns ? ` project-grid--cols-${category.columns}` : ''
 
   return (
     <GlowPanel className={`category-block-frame${single ? ' is-single' : ''}`}>
@@ -38,7 +40,7 @@ export default function CategoryBlock({ category, hideHead = false, featuredOnly
         </header>
       )}
 
-      <div className={`project-grid${single ? ' project-grid--single' : ''}`}>
+      <div className={`project-grid${single ? ' project-grid--single' : ''}${columnsClass}`}>
         {list.map((project) => (
           <ProjectCard key={project.slug} project={project} wide={single} />
         ))}

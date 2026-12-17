@@ -90,7 +90,7 @@ work/               Playwright 视觉 QA 脚本（不参与构建）
 - 首屏和关于页均不使用人物大图；联系页使用你提供的新头像。
 - 关于页 / 首页关于的 3D 月牙为内联 SVG 风格化绘制，不是真实 3D 渲染。
 - 微信二维码处理为荧光绿码 + 黑底，放在深色荧光描边卡片中；已用 ZXing 验证可解码。
-- 项目数据（7+ 年、50+ 产品、21.53 亿日元 GMV、X8 500+ 销量等）取自作品集；未提供的项目结果使用定性描述。
+- 项目数据（7+ 年、多品类产品、1.10 亿人民币 GMV（按 2022 年汇率）、X8 500+ 销量等）取自作品集；未提供的项目结果使用定性描述。
 - 字体：Archivo + Space Grotesk + 标小智无界黑（子集 WOFF2，SIL Open Font License 1.1，授权文件 `public/fonts/OFL-WujieHei.txt`）。大标题和大数字使用无界黑，正文使用 Archivo / 中文系统字体。
 - 动效：GSAP 3 + ScrollTrigger，全部走 transform / opacity / clip-path，卡片用 `ScrollTrigger.batch` 分批触发，项目图片才开轻微 parallax；开启 `prefers-reduced-motion` 时静止展示。
 

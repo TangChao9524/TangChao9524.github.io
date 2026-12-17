@@ -41,6 +41,7 @@ export const categories = [
     desc: '从品牌定位、标志、色彩到空间与数字触点，建立可长期复用、跨场景一致的品牌资产。',
     intro:
       '品牌不是一张标志，而是一套能被反复识别、持续积累的视觉语言。',
+    columns: 2,
     projects: ['newbike', 'funny-art', 'zigong-ip', 'anlovie-parfums'],
   },
   {
@@ -67,8 +68,8 @@ export const projects = [
     cn: '日本市场电动出行视觉全案',
     en: 'SPOWER / JAPAN E-COMMERCE VISUAL SYSTEM',
     client: 'SPOWER',
-    year: '2024 — 2026',
-    role: '视觉设计主管 / 全案设计',
+    year: '2025 — 2026',
+    role: '资深视觉设计 / 全案设计',
     cover: img('cover-ebike-05'),
     coverPosition: 'center 50%',
     coverAspect: '16 / 9',
@@ -84,8 +85,8 @@ export const projects = [
     scope: ['视觉定位', '产品矩阵', '详情页', 'A+ 页面', '广告素材'],
     facts: [
       { label: 'CLIENT', value: 'SPOWER' },
-      { label: 'YEAR', value: '2024 — 2026' },
-      { label: 'ROLE', value: '视觉设计主管 / 全案设计' },
+      { label: 'YEAR', value: '2025 — 2026' },
+      { label: 'ROLE', value: '资深视觉设计 / 全案设计' },
       { label: 'PLATFORM', value: 'Amazon JP / 乐天' },
     ],
     story: [
@@ -147,7 +148,7 @@ export const projects = [
     cn: '宠物用品系列视觉优化',
     en: 'PET SUPPLIES / VISUAL OPTIMIZATION',
     client: '宠物用品品牌',
-    year: '2023',
+    year: '2025',
     role: '视觉设计 / 详情页优化',
     cover: img('cover-pet-26'),
     coverPosition: 'center 50%',
@@ -164,7 +165,7 @@ export const projects = [
     scope: ['视觉优化', '产品图', '详情页', 'A+ 页面'],
     facts: [
       { label: 'CLIENT', value: '宠物用品品牌' },
-      { label: 'YEAR', value: '2023' },
+      { label: 'YEAR', value: '2025' },
       { label: 'ROLE', value: '视觉设计 / 详情页优化' },
       { label: 'SCOPE', value: '宠物电器 / 出行系列' },
     ],
@@ -215,7 +216,7 @@ export const projects = [
     cn: '车载冰箱户外产品全案',
     en: 'OUTDOOR / CAR REFRIGERATOR',
     client: '户外出行品牌',
-    year: '2022 — 2023',
+    year: '2025 — 2026',
     role: '视觉设计 / 产品视觉全案',
     cover: img('cover-fridge-31'),
     coverPosition: 'center 50%',
@@ -232,7 +233,7 @@ export const projects = [
     scope: ['场景视觉', '产品矩阵', 'A+ 页面', '广告素材'],
     facts: [
       { label: 'CLIENT', value: '户外出行品牌' },
-      { label: 'YEAR', value: '2022 — 2023' },
+      { label: 'YEAR', value: '2025 — 2026' },
       { label: 'ROLE', value: '视觉设计 / 产品视觉全案' },
       { label: 'SCOPE', value: '车载冰箱 / 户外电源' },
     ],
@@ -278,7 +279,7 @@ export const projects = [
     cn: '无限冲击力 / 中秋限定包装',
     en: 'DEWU / MID-AUTUMN PACKAGING',
     client: '得物',
-    year: '2023',
+    year: '2025',
     role: '包装设计 / 结构创意',
     cover: img('cover-dewu'),
     coverPosition: 'center 50%',
@@ -295,7 +296,7 @@ export const projects = [
     scope: ['礼盒结构', '主视觉', '插画', '印刷工艺'],
     facts: [
       { label: 'CLIENT', value: '得物' },
-      { label: 'YEAR', value: '2023' },
+      { label: 'YEAR', value: '2025' },
       { label: 'ROLE', value: '包装设计 / 结构创意' },
       { label: 'SCOPE', value: '中秋礼盒 / 棋盘游戏' },
     ],
@@ -327,7 +328,7 @@ export const projects = [
     cn: '龙纹金线 / 新春卷轴与红包系统',
     en: 'XIAOMI / NEW YEAR GIFT SET',
     client: '小米',
-    year: '2024',
+    year: '2025',
     role: '包装设计 / 视觉执行',
     cover: img('cover-xiaomi-16'),
     coverPosition: 'center 50%',
@@ -344,7 +345,7 @@ export const projects = [
     scope: ['新春主视觉', '春联 / 卷轴', '红包系统', '礼盒包装', '烫金工艺'],
     facts: [
       { label: 'CLIENT', value: '小米' },
-      { label: 'YEAR', value: '2024' },
+      { label: 'YEAR', value: '2025' },
       { label: 'ROLE', value: '包装设计 / 视觉执行' },
       { label: 'SCOPE', value: '新春礼盒 / 卷轴红包 / 烫金' },
     ],
@@ -387,7 +388,7 @@ export const projects = [
     cn: '上海城市限定 / 品牌创意周边',
     en: 'FRESHIPPO / SHANGHAI LIMITED MAHJONG',
     client: '盒马鲜生',
-    year: '2024',
+    year: '2025',
     role: '品牌周边 / 包装设计',
     cover: img('cover-hema-10'),
     coverPosition: 'center 50%',
@@ -404,7 +405,7 @@ export const projects = [
     scope: ['上海城市限定', '麻将礼盒', '牌面系统', 'IP 应用', '包装设计'],
     facts: [
       { label: 'CLIENT', value: '盒马鲜生' },
-      { label: 'YEAR', value: '2024' },
+      { label: 'YEAR', value: '2025' },
       { label: 'ROLE', value: '品牌周边 / 包装设计' },
       { label: 'SCOPE', value: '城市限定 / 麻将礼盒' },
     ],
@@ -447,7 +448,7 @@ export const projects = [
     cn: '澳洲城市电助力单车品牌设计',
     en: 'NEWBIKE / AUSTRALIA BRAND IDENTITY',
     client: 'NEWBIKE · Australia',
-    year: '2024',
+    year: '2025',
     role: '品牌设计 / 视觉系统',
     cover: img('cover-newbike'),
     coverPosition: 'center 50%',
@@ -464,7 +465,7 @@ export const projects = [
     scope: ['品牌定位', '标志系统', '色彩系统', '门店空间', '数字触点'],
     facts: [
       { label: 'CLIENT', value: 'NEWBIKE · Australia' },
-      { label: 'YEAR', value: '2024' },
+      { label: 'YEAR', value: '2025' },
       { label: 'ROLE', value: '品牌设计 / 视觉系统' },
       { label: 'SCOPE', value: '品牌 / 空间 / 数字' },
     ],
@@ -569,3 +570,14 @@ export const getNextProject = (slug) => {
 
 export const getCategoryProjectCount = (categorySlug) =>
   projects.filter((project) => project.category === categorySlug).length
+
+export const getCategoryYearRange = (categorySlug) => {
+  const years = projects
+    .filter((project) => project.category === categorySlug)
+    .flatMap((project) => project.year?.match(/\d{4}/g) || [])
+    .map(Number)
+  if (!years.length) return ''
+  const first = Math.min(...years)
+  const last = Math.max(...years)
+  return first === last ? `${first}` : `${first}—${last}`
+}

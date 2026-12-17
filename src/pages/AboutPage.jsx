@@ -159,7 +159,7 @@ export default function AboutPage() {
 
             <p className="about-footnote">
               <span aria-hidden="true">※</span>
-              数据来自 2018—2026 年品牌跨境业务与项目复盘。
+              数据来自近 7 年品牌跨境业务与项目复盘。
             </p>
             </GlowPanel>
           </div>

@@ -14,7 +14,7 @@ export default function WorkPage() {
       <PageHeader
         index="03"
         eyebrow="WORK / 作品"
-        meta="2018 — 2026 / 08 PROJECTS"
+        meta="近两年项目 / 08 PROJECTS"
         title="SELECTED WORK"
         en="作品 / WORK"
         intro="四个设计方向，八组完整案例。从产品转化到品牌资产，每一组都从策略开始，以落地收尾。"

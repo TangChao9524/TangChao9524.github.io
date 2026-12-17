@@ -4,15 +4,15 @@ export const profile = {
   name: '郑俊潮',
   latin: 'TANG CHAO',
   social: 'Tang唐潮',
-  title: '视觉设计主管',
-  roles: ['视觉设计师', '品牌设计师', 'AI 设计师', '视觉设计主管'],
+  title: '资深视觉设计',
+  roles: ['视觉设计师', '品牌设计师', 'AI 设计师', '资深视觉设计'],
   email: 'tangchao9524@outlook.com',
   phone: '19120092209',
   wechat: 'julian_9524',
   location: '广州 / 广东',
   status: 'OPEN FOR 2026',
   intro:
-    '7 年跨境电商与品牌视觉经验。服务过小米、得物、盒马、饿了么等品牌，也参与广州公交集团等政企 VIS 项目。擅长把品牌策略、平台规范与视觉执行收进同一套系统。',
+    '热爱设计，也喜欢持续学习、接触新鲜事物，正在积极探索 AIGC 的应用。从平面设计起步，负责过跨境设计团队的执行管理，熟悉从需求对接、创意、执行、制作到交付落地的完整流程。有带教与跨部门协同经验，擅长搭建设计 SOP 与验收标准；目前也在探索 AI 与产品的结合。曾服务小米、得物、盒马等品牌，参与广州公交、深圳中院等 VIS 项目，并拥有美妆、香氛类项目包装经验。',
   statement: ['以系统化的视觉，', '构建品牌的长期资产。'],
 }
 
@@ -32,8 +32,8 @@ export const navItems = [
 
 export const stats = [
   { value: '7', unit: '+', label: '年设计与管理经验', en: 'YEARS OF EXPERIENCE' },
-  { value: '50', unit: '+', label: '年均产品视觉产出', en: 'PRODUCT CAMPAIGNS / YEAR' },
-  { value: '21.53', unit: '亿', label: '品牌年 GMV（日元）', en: 'ANNUAL GMV / JPY' },
+  { value: '多品类', unit: '', label: '年均产品视觉产出', en: 'PRODUCT CAMPAIGNS / YEAR' },
+  { value: '1.10', unit: '亿', label: '品牌年 GMV', en: 'ANNUAL GMV' },
   { value: '6', unit: '+', label: '产品品类视觉覆盖', en: 'PRODUCT CATEGORIES' },
 ]
 

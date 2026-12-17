@@ -35,7 +35,7 @@ export default function HomeAbout() {
         </p>
 
         <div className="home-about__facts" data-reveal style={{ '--delay': '170ms' }}>
-          <span>视觉设计主管</span>
+          <span>资深视觉设计</span>
           <span>品牌设计师</span>
           <span>AI 设计师</span>
           <span>{profile.location}</span>

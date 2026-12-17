@@ -100,7 +100,7 @@ export default function InitialLoader() {
             TANG CHAO<sup>®</sup>
           </div>
           <div className="initial-loader__meta">
-            <span>郑俊潮 / 视觉设计主管</span>
+            <span>郑俊潮 / 资深视觉设计</span>
             <span>PORTFOLIO 2026</span>
           </div>
         </header>

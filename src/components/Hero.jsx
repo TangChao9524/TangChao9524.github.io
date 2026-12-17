@@ -107,7 +107,7 @@ export default function Hero() {
                 <WarpTitle text="郑俊潮" eager lineHeight={0.84} style={{ height: '1.1em' }} />
               </span>
               <span className="hero__identity-roles">
-                视觉设计主管 · 品牌设计师 · AI 设计师
+                资深视觉设计 · 品牌设计师 · AI 设计师
               </span>
             </div>
 
@@ -189,7 +189,7 @@ export default function Hero() {
             </defs>
             <text>
               <textPath href="#hero-badge-path" startOffset="0">
-                VISUAL DESIGN · BRAND SYSTEMS · AIGC · 2018—2026 ·
+                VISUAL DESIGN · BRAND SYSTEMS · AIGC · RECENT WORK ·
               </textPath>
             </text>
           </svg>

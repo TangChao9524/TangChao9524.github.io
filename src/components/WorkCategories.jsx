@@ -80,7 +80,7 @@ export default function WorkCategories() {
         </div>
 
         <div className="work__foot" data-reveal>
-          <span>8 PROJECTS / 4 DISCIPLINES / 2018—2026</span>
+          <span>8 PROJECTS / 4 DISCIPLINES / RECENT WORK</span>
           <Link className="about-cta work__all-link" to="/work">
             查看全部作品
             <ArrowUpRight size={16} />

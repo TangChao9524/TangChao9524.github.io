@@ -13,13 +13,13 @@ export const extraProjects = [
     en: 'SUNPIE / HOME LIGHTING VISUAL SYSTEM',
     client: 'SUNPIE',
     year: '2025',
-    role: '视觉设计主管 / 全案设计',
+    role: '资深视觉设计 / 全案设计',
     cover: img('cover-lighting'),
     coverPosition: 'center 50%',
     coverAspect: '16 / 9',
     cardCover: img('card-lighting'),
     summary:
-      '面向日本市场的居家照明视觉系统：覆盖 33 款产品，把风扇灯、落地灯、吊灯与货架灯放回真实居住场景，以光、材质与留白建立统一识别。',
+      '面向日本市场的居家照明视觉系统：覆盖多款产品，把风扇灯、落地灯、吊灯与货架灯放回真实居住场景，以光、材质与留白建立统一识别。',
     intro:
       '照明不只是亮度，而是空间的情绪。系列需要同时呈现产品功能、使用方式与生活感，让日本消费者在浏览详情页时，先感受到家的温度。',
     challenge:
@@ -30,7 +30,7 @@ export const extraProjects = [
     facts: [
       { label: 'CLIENT', value: 'SUNPIE' },
       { label: 'YEAR', value: '2025' },
-      { label: 'ROLE', value: '视觉设计主管 / 全案设计' },
+      { label: 'ROLE', value: '资深视觉设计 / 全案设计' },
       { label: 'PLATFORM', value: 'Amazon JP / 楽天' },
     ],
     story: [
@@ -81,12 +81,12 @@ export const extraProjects = [
         body: [
           '日本平台重视信息透明与使用安全感。详情页用统一的模块顺序组织内容：场景、产品、结构、操作、参数与套装内容，让第一次接触产品的用户也能快速理解。',
           '同一套摄影、色彩与版式语言继续延展到 A+ 页面与广告素材，构成可持续复用的照明视觉组件库。',
-          '这套体系不是只为两款主推产品而做。它已经覆盖照明目录中的 33 款产品，从风扇灯、落地灯到吊灯与货架灯，保持同一套光影与版式逻辑。',
+          '这套体系不是只为两款主推产品而做。它已经覆盖照明目录中的多款产品，从风扇灯、落地灯到吊灯与货架灯，保持同一套光影与版式逻辑。',
         ],
       },
     ],
     results: [
-      { value: '33 款', label: '同一套照明视觉模块覆盖 33 款产品' },
+      { value: '多款', label: '同一套照明视觉模块覆盖多款产品' },
       { value: '双平台', label: 'Amazon JP / 楽天内容结构可复用' },
       { value: '长周期', label: '以光、材质与留白为核心，不追逐短期风格' },
     ],
@@ -101,7 +101,7 @@ export const extraProjects = [
     en: 'SUNPIE / FURNITURE VISUAL SYSTEM',
     client: 'SUNPIE',
     year: '2025',
-    role: '视觉设计主管 / 全案设计',
+    role: '资深视觉设计 / 全案设计',
     cover: img('cover-furniture'),
     coverPosition: 'center 50%',
     coverAspect: '908 / 566',
@@ -118,7 +118,7 @@ export const extraProjects = [
     facts: [
       { label: 'CLIENT', value: 'SUNPIE' },
       { label: 'YEAR', value: '2025' },
-      { label: 'ROLE', value: '视觉设计主管 / 全案设计' },
+      { label: 'ROLE', value: '资深视觉设计 / 全案设计' },
       { label: 'PLATFORM', value: 'Amazon JP / 楽天' },
     ],
     story: [
@@ -183,7 +183,7 @@ export const extraProjects = [
     en: 'SUNPIE / KIDS GROWTH VISUAL SYSTEM',
     client: 'SUNPIE',
     year: '2025',
-    role: '视觉设计主管 / 全案设计',
+    role: '资深视觉设计 / 全案设计',
     cover: img('cover-toys'),
     coverPosition: 'center 50%',
     coverAspect: '996 / 706',
@@ -200,7 +200,7 @@ export const extraProjects = [
     facts: [
       { label: 'CLIENT', value: 'SUNPIE' },
       { label: 'YEAR', value: '2025' },
-      { label: 'ROLE', value: '视觉设计主管 / 全案设计' },
+      { label: 'ROLE', value: '资深视觉设计 / 全案设计' },
       { label: 'PLATFORM', value: 'Amazon JP / 楽天' },
     ],
     story: [
@@ -326,7 +326,7 @@ export const extraProjects = [
     cn: '天润牛奶包装系统',
     en: 'TIANRUN / MILK PACKAGING',
     client: '天润',
-    year: '2022',
+    year: '2025',
     role: '包装设计',
     cover: img('cover-tianrun'),
     coverPosition: 'center 50%',
@@ -343,7 +343,7 @@ export const extraProjects = [
     scope: ['包装概念', '包装系统', '系列陈列', '信息层级', '礼盒场景'],
     facts: [
       { label: 'CLIENT', value: '天润' },
-      { label: 'YEAR', value: '2022' },
+      { label: 'YEAR', value: '2025' },
       { label: 'ROLE', value: '包装设计' },
       { label: 'CATEGORY', value: '乳制品包装' },
     ],
@@ -390,7 +390,7 @@ export const extraProjects = [
     cn: '美妆工具系列包装',
     en: 'URUEE / BEAUTY TOOL PACKAGING',
     client: 'URUEE',
-    year: '2024',
+    year: '2025',
     role: '包装设计 / 系列包装',
     cover: img('uruee/cover'),
     coverPosition: 'center 50%',
@@ -485,7 +485,7 @@ export const extraProjects = [
     ],
     facts: [
       { label: 'CLIENT', value: 'URUEE' },
-      { label: 'YEAR', value: '2024' },
+      { label: 'YEAR', value: '2025' },
       { label: 'ROLE', value: '包装设计 / 系列包装' },
       { label: 'CATEGORY', value: '美妆工具包装' },
     ],
@@ -504,7 +504,7 @@ export const extraProjects = [
     cn: '绘有趣美术品牌视觉系统',
     en: 'FUNNY ART / BRAND IDENTITY SYSTEM',
     client: '绘有趣美术',
-    year: '2021',
+    year: '2025',
     role: '品牌视觉 / 全案设计',
     cover: img('cover-huiyouqu'),
     coverPosition: 'center 50%',
@@ -521,7 +521,7 @@ export const extraProjects = [
     scope: ['品牌策略', '标志设计', '色彩系统', '视觉规范', '空间与物料'],
     facts: [
       { label: 'CLIENT', value: '绘有趣美术' },
-      { label: 'YEAR', value: '2021' },
+      { label: 'YEAR', value: '2025' },
       { label: 'ROLE', value: '品牌视觉 / 全案设计' },
       { label: 'INDUSTRY', value: '儿童美术教育' },
     ],
@@ -578,7 +578,7 @@ export const extraProjects = [
     cn: '自贡城市IP「小灯龙」',
     en: 'ZIGONG / AOAO CITY IP',
     client: '自贡城市 IP',
-    year: '2024',
+    year: '2025',
     role: 'IP 设计 / 视觉延展',
     cover: img('cover-zigong'),
     coverPosition: 'center 50%',
@@ -595,7 +595,7 @@ export const extraProjects = [
     scope: ['城市IP概念', '角色设定', '三视图', '动作表情', '文创延展'],
     facts: [
       { label: 'CLIENT', value: '自贡城市 IP' },
-      { label: 'YEAR', value: '2024' },
+      { label: 'YEAR', value: '2025' },
       { label: 'ROLE', value: 'IP 设计 / 视觉延展' },
       { label: 'CULTURE', value: '灯会 × 恐龙 × 盐' },
     ],

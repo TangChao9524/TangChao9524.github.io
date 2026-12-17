@@ -62,7 +62,7 @@ export default function Contact() {
               <div className="contact__profile-name">
                 <strong>郑俊潮</strong>
                 <span>TANG CHAO</span>
-                <small>视觉设计主管 / 品牌设计师</small>
+                <small>资深视觉设计 / 品牌设计师</small>
               </div>
             </div>
 
@@ -127,7 +127,7 @@ export default function Contact() {
         <footer className="footer">
           <div className="footer__row">
             <span>© 2026 郑俊潮 / Tang唐潮</span>
-            <span>PORTFOLIO 2018—2026</span>
+            <span>PORTFOLIO 2026</span>
             <span>GUANGZHOU / CN</span>
             <a href="#home">BACK TO TOP ↑</a>
           </div>

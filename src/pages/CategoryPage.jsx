@@ -4,7 +4,7 @@ import CategoryBlock from '../components/CategoryBlock'
 import CategoryFolders from '../components/CategoryFolders'
 import SiteFooter from '../components/SiteFooter'
 import PageNotFound from './PageNotFound'
-import { categories, getCategory, getProjectByCategory } from '../data/projects'
+import { categories, getCategory, getCategoryYearRange, getProjectByCategory } from '../data/projects'
 import usePageTitle from '../lib/usePageTitle'
 
 export default function CategoryPage() {
@@ -23,7 +23,7 @@ export default function CategoryPage() {
       <PageHeader
         index={category.index}
         eyebrow="CATEGORY / 作品分类"
-        meta={`${list.length} ${list.length === 1 ? 'PROJECT' : 'PROJECTS'} / 2018—2026`}
+        meta={`${list.length} ${list.length === 1 ? 'PROJECT' : 'PROJECTS'} / ${getCategoryYearRange(category.slug)}`}
         title={category.name}
         en={category.en}
         intro={category.intro}
