@@ -29,13 +29,13 @@ export default function HomeAbout() {
         </p>
 
         <p className="home-about__text" data-reveal style={{ '--delay': '120ms' }}>
-          7 年跨境电商与品牌视觉经验，从品牌 VIS、包装系统到电商视觉全案。
+          8 年消费品品牌与产品视觉经验；从品牌策略、产品品牌化到 CMF 与内容转化。
           <br />
-          服务小米、得物、盒马、饿了么等品牌，也参与广州公交集团等政企项目。
+          支持 SUNPIE × SPOWER、PROBASTO、SFUN、THE ONE 等品牌升级与孵化。
         </p>
 
         <div className="home-about__facts" data-reveal style={{ '--delay': '170ms' }}>
-          <span>资深视觉设计</span>
+          <span>视觉设计主管</span>
           <span>品牌设计师</span>
           <span>AI 设计师</span>
           <span>{profile.location}</span>

@@ -32,7 +32,7 @@ pnpm preview
 主导航：**首页 / 关于 / 作品 / 联系**。关于、作品进入独立页面，联系跳转首页联系区；`/about` 是完整个人资料页。
 
 - **关于页 `/about`**：WarpText 液态玻璃 `ABOUT ME`、3D 月牙、SERVICES 编号列表、EXPERIENCE、NUMBERS 与工具
-- **作品总览 `/work`**：四大类完整案例入口 + 8 个项目卡片
+- **作品总览 `/work`**：四大类完整案例入口 + 18 个项目卡片
 - **分类页 `/work/:category`**：分类介绍、项目列表、切换下一分类
 - **项目详情 `/work/:category/:project`**：项目背景、挑战 / 方法、过程图、结果数据、下一项目
 
@@ -42,7 +42,7 @@ pnpm preview
 | --- | --- | --- |
 | 首页 | `/` | Hero、关于、精选项目、联系 |
 | 关于 | `/about` | 个人资料、SERVICES、EXPERIENCE、NUMBERS |
-| 电商设计 | `/work/ecommerce` | SPOWER E-BIKE、PET SUPPLIES、CAR FRIDGE |
+| 产品视觉 | `/work/ecommerce` | SPOWER E-BIKE、PET SUPPLIES、CAR FRIDGE |
 | 包装设计 | `/work/packaging` | 得物中秋礼盒、小米新春礼盒、盒马上海限定麻将 |
 | 品牌设计 | `/work/branding` | NEWBIKE（澳洲） |
 | 视觉识别系统 | `/work/vis` | 广州公交 VIS |
@@ -57,7 +57,9 @@ public/
 src/
   App.jsx           路由、全局状态、Toast、滚动管理
   data/site.js      个人资料、品牌、统计、优势
-  data/projects.js  四大分类、8 个项目、详情内容
+  data/projects.js  四大分类、8 个精选项目、详情内容
+  data/extraProjects.js  2026 年扩充项目
+  data/projectMeta.js  项目性质等元数据（商业项目 / 概念提案）
   pages/            Home / About / Work / Category / Project / 404
   components/       Nav / Hero / HomeAbout / AboutOrnaments / WorkCategories / CategoryBlock / CategoryFolders / FolderFloat / ProjectCard / SiteFooter / WarpTitle / WarpText / FlexCarousel
   context/          Toast / 复制反馈
@@ -71,6 +73,7 @@ work/               Playwright 视觉 QA 脚本（不参与构建）
 
 - 个人资料、合作品牌、优势：`src/data/site.js`
 - 分类、项目文案、项目图片、挑战 / 方法、结果：`src/data/projects.js`
+- 项目性质（商业项目 / 概念提案）：`src/data/projectMeta.js`；BLOOMIX 暂标“概念提案”，其余项目按现有 `CLIENT` 信息暂标“商业项目”，需按实际情况调整
 - 设计变量、字体、版心：`src/styles/globals.css` 顶部 `:root`
 - 首页 Hero：`src/components/Hero.jsx` + `src/styles/pages.css` 的 `.hero--landing`
 - 首页关于：`src/components/HomeAbout.jsx`
@@ -90,7 +93,7 @@ work/               Playwright 视觉 QA 脚本（不参与构建）
 - 首屏和关于页均不使用人物大图；联系页使用你提供的新头像。
 - 关于页 / 首页关于的 3D 月牙为内联 SVG 风格化绘制，不是真实 3D 渲染。
 - 微信二维码处理为荧光绿码 + 黑底，放在深色荧光描边卡片中；已用 ZXing 验证可解码。
-- 项目数据（7+ 年、多品类产品、1.10 亿人民币 GMV（按 2022 年汇率）、X8 500+ 销量等）取自作品集；未提供的项目结果使用定性描述。
+- 个人与业绩数据（8 年消费品品牌与产品视觉经验、日本平台销售额 43.81 亿日元 / 约 2.10 亿元、481,000+ 订单等）取自新版简历；项目结果取自作品集，未提供的项目结果使用定性描述。
 - 字体：Archivo + Space Grotesk + 标小智无界黑（子集 WOFF2，SIL Open Font License 1.1，授权文件 `public/fonts/OFL-WujieHei.txt`）。大标题和大数字使用无界黑，正文使用 Archivo / 中文系统字体。
 - 动效：GSAP 3 + ScrollTrigger，全部走 transform / opacity / clip-path，卡片用 `ScrollTrigger.batch` 分批触发，项目图片才开轻微 parallax；开启 `prefers-reduced-motion` 时静止展示。
 
@@ -110,11 +113,14 @@ work/               Playwright 视觉 QA 脚本（不参与构建）
 - 圆角渐变项目卡、项目卡片 / 封面 / 过程图圆角
 - 关于页完整的 SERVICES / EXPERIENCE / NUMBERS
 - 联系页小头像 + 大微信二维码、复制微信号、微信 / 电话先行、邮箱弱化
+- 关于页公开两段工作经历；网站不提供可下载的 PDF 简历（旧简历地址重定向到 `/about`）
+- 项目详情页新增 `TYPE` 项目性质字段、30 秒速览（挑战 / 方法 / 结果）与粘性快速导航（30 秒速览 / 过程 / 结果 / 下一组）
+- 作品总览直接展示全部 18 个项目，不提供「精选 / 全部」查看范围切换
 - 全站滚动 reveal、滚动进度、路由切换回顶、锚点平滑滚动
 - 作品分类 → 分类页 → 项目详情页 → 下一项目的完整链路；分类入口使用 React Bits FolderFloat（依赖 matter-js），悬停展开项目名称并跳转项目详情
 - 作品页分类区块的「进入分类」与「联系我」统一为胶囊 CTA；项目详情支持竖向满宽图组、圆角图片与定制下一项目横幅
 - 项目内容按导出图更新：SPOWER E-BIKE、PET SUPPLIES、得物、小米新春礼盒、盒马上海限定麻将；项目封面同步用于作品页与首页转盘
-- 2026 年作品扩充：电商新增 SUNPIE 居家照明 / 家具桌椅 / 儿童成长；包装新增 BLOOMIX、天润牛奶、URUEE 美妆工具系列包装；品牌新增绘有趣、自贡城市 IP、安洛薇中东香氛；深圳中院归入 VIS。首页与作品总览保留 8 个精选项目，分类页展示全部 18 个项目
+- 2026 年作品扩充：产品视觉新增 THE ONE 居家照明 / PROBASTO 家具桌椅 / SFUN 儿童成长；包装新增 BLOOMIX、天润牛奶、URUEE 美妆工具系列包装；品牌新增绘有趣、自贡城市 IP、安洛薇中东香氛；深圳中院归入 VIS。首页保留 8 个精选项目，作品总览与分类页展示全部 18 个项目
 - 每个项目详情页增加「更多同类型作品与完整案例，欢迎联系获取」的引导；关于页与作品总览底部新增页面切换按钮
 - 移动端折叠菜单、分类入口、单列项目卡片
 - 图片 lazy load、视频 poster、`prefers-reduced-motion` 降级

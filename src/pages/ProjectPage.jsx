@@ -6,6 +6,7 @@ import GlowPanel from '../components/GlowPanel'
 import WarpTitle from '../components/WarpTitle'
 import { ArrowUpRight } from '../components/Icons'
 import { getCategory, getNextProject, getProject } from '../data/projects'
+import { getProjectType } from '../data/projectMeta'
 import usePageTitle from '../lib/usePageTitle'
 
 function StoryText({ block }) {
@@ -103,6 +104,12 @@ export default function ProjectPage() {
 
   if (!valid) return <PageNotFound />
 
+  const projectType = getProjectType(project.slug)
+  const projectFacts = [
+    { label: 'TYPE', value: projectType },
+    ...project.facts.filter((fact) => fact.label !== 'YEAR'),
+  ]
+
   return (
     <article className="project-page">
       <header className="project-head project-head--chrome">
@@ -125,7 +132,7 @@ export default function ProjectPage() {
             <p className="project-head__summary">{project.summary}</p>
 
             <dl className="project-facts project-facts--chrome">
-              {project.facts.map((fact) => (
+              {projectFacts.map((fact) => (
                 <div key={fact.label}>
                   <dt>{fact.label}</dt>
                   <dd>{fact.value}</dd>
@@ -153,9 +160,20 @@ export default function ProjectPage() {
       </div>
 
       <div className="container project-body">
+        <nav className="project-jump" aria-label="项目快速导航">
+          <span className="project-jump__label">QUICK JUMP / 快速阅读</span>
+          <a href="#overview">30 秒速览</a>
+          <a href="#story">过程</a>
+          <a href="#results">结果</a>
+          <a href="#next">下一组</a>
+        </nav>
+
         <GlowPanel className="project-body__frame">
-        <section className="project-brief" data-reveal>
-          <p className="project-brief__lead">{project.intro}</p>
+        <section className="project-brief" id="overview" data-reveal>
+          <div className="project-brief__lead-wrap">
+            <span className="project-brief__badge">30-SEC READ / 30 秒速览</span>
+            <p className="project-brief__lead">{project.intro}</p>
+          </div>
           <div className="project-brief__cols">
             <div>
               <span>CHALLENGE / 挑战</span>
@@ -165,19 +183,26 @@ export default function ProjectPage() {
               <span>APPROACH / 方法</span>
               <p>{project.approach}</p>
             </div>
+            <div className="project-brief__result">
+              <span>RESULT / 结果</span>
+              <strong>{project.results[0]?.value}</strong>
+              <p>{project.results[0]?.label}</p>
+            </div>
           </div>
         </section>
 
-        {project.story.map((block, index) => {
-          if (block.type === 'text') return <StoryText block={block} key={`text-${index}`} />
-          if (block.type === 'duo') return <StoryDuo block={block} key={`duo-${index}`} />
-          if (block.type === 'gallery') return <StoryGallery block={block} key={`gallery-${index}`} />
-          if (block.type === 'mosaic') return <StoryMosaic block={block} key={`mosaic-${index}`} />
-          if (block.type === 'full') return <StoryFull block={block} key={`full-${index}`} />
-          return <StoryImage block={block} key={`image-${index}`} />
-        })}
+        <div className="project-story" id="story">
+          {project.story.map((block, index) => {
+            if (block.type === 'text') return <StoryText block={block} key={`text-${index}`} />
+            if (block.type === 'duo') return <StoryDuo block={block} key={`duo-${index}`} />
+            if (block.type === 'gallery') return <StoryGallery block={block} key={`gallery-${index}`} />
+            if (block.type === 'mosaic') return <StoryMosaic block={block} key={`mosaic-${index}`} />
+            if (block.type === 'full') return <StoryFull block={block} key={`full-${index}`} />
+            return <StoryImage block={block} key={`image-${index}`} />
+          })}
+        </div>
 
-        <section className="project-results" data-reveal>
+        <section className="project-results" id="results" data-reveal>
           <div className="project-results__head">
             <span className="eyebrow">RESULTS / 项目结果</span>
             <span>{project.year}</span>
@@ -208,7 +233,7 @@ export default function ProjectPage() {
           <span>继续浏览 / KEEP EXPLORING</span>
         </nav>
 
-        <Link className="next-project" to={`/work/${next.category}/${next.slug}`} data-reveal>
+        <Link className="next-project" id="next" to={`/work/${next.category}/${next.slug}`} data-reveal>
           <div className="next-project__copy">
             <span className="eyebrow">NEXT PROJECT / 下一组</span>
             <h2>{next.title}</h2>

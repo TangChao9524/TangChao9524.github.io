@@ -7,14 +7,14 @@ export const categories = [
   {
     slug: 'ecommerce',
     index: '01',
-    name: '电商设计',
-    en: 'E-COMMERCE DESIGN',
+    name: '产品视觉',
+    en: 'PRODUCT VISUAL',
     tagline: '从产品到转化',
     cover: img('cat-ecommerce-2'),
     coverPosition: 'center 55%',
     desc: '围绕平台规范、产品卖点与用户决策路径，建立从主图、详情页到 A+ 与广告素材的完整视觉系统。',
     intro:
-      '电商视觉不是把产品修得好看，而是让用户在最短时间内读懂产品、相信产品，并完成点击与转化。',
+      '产品视觉不是把产品修得好看，而是让用户在最短时间内读懂产品、相信产品，并完成点击与转化。',
     projects: ['e-bike', 'pet-supplies', 'car-fridge', 'home-lighting', 'furniture', 'kids-growth'],
   },
   {
@@ -66,10 +66,10 @@ export const projects = [
     index: '01',
     title: 'SPOWER E-BIKE',
     cn: '日本市场电动出行视觉全案',
-    en: 'SPOWER / JAPAN E-COMMERCE VISUAL SYSTEM',
+    en: 'SPOWER / JAPAN PRODUCT VISUAL SYSTEM',
     client: 'SPOWER',
     year: '2025 — 2026',
-    role: '资深视觉设计 / 全案设计',
+    role: '视觉设计主管 / 全案设计',
     cover: img('cover-ebike-05'),
     coverPosition: 'center 50%',
     coverAspect: '16 / 9',
@@ -86,7 +86,7 @@ export const projects = [
     facts: [
       { label: 'CLIENT', value: 'SPOWER' },
       { label: 'YEAR', value: '2025 — 2026' },
-      { label: 'ROLE', value: '资深视觉设计 / 全案设计' },
+      { label: 'ROLE', value: '视觉设计主管 / 全案设计' },
       { label: 'PLATFORM', value: 'Amazon JP / 乐天' },
     ],
     story: [

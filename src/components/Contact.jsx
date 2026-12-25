@@ -62,7 +62,7 @@ export default function Contact() {
               <div className="contact__profile-name">
                 <strong>郑俊潮</strong>
                 <span>TANG CHAO</span>
-                <small>资深视觉设计 / 品牌设计师</small>
+                <small>视觉设计主管 / 品牌设计师</small>
               </div>
             </div>
 
@@ -102,7 +102,7 @@ export default function Contact() {
             </a>
 
             <a className="contact__email-link" href={`mailto:${profile.email}`}>
-              <span>EMAIL / 邮件（较少查看）</span>
+              <span>EMAIL / 邮件</span>
               <em>{profile.email}</em>
             </a>
 
@@ -112,8 +112,8 @@ export default function Contact() {
                 <p>{profile.location}</p>
               </div>
               <div className="contact__method">
-                <span>EXPERIENCE</span>
-                <p>可联系获取详细工作经历</p>
+                <span>PORTFOLIO / 作品集</span>
+                <p>更多案例可以联系获取</p>
               </div>
             </div>
 

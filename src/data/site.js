@@ -4,15 +4,15 @@ export const profile = {
   name: '郑俊潮',
   latin: 'TANG CHAO',
   social: 'Tang唐潮',
-  title: '资深视觉设计',
-  roles: ['视觉设计师', '品牌设计师', 'AI 设计师', '资深视觉设计'],
+  title: '视觉设计主管',
+  roles: ['视觉设计主管', '品牌设计师', 'AI 设计师'],
   email: 'tangchao9524@outlook.com',
   phone: '19120092209',
   wechat: 'julian_9524',
   location: '广州 / 广东',
   status: 'OPEN FOR 2026',
   intro:
-    '热爱设计，也喜欢持续学习、接触新鲜事物，正在积极探索 AIGC 的应用。从平面设计起步，负责过跨境设计团队的执行管理，熟悉从需求对接、创意、执行、制作到交付落地的完整流程。有带教与跨部门协同经验，擅长搭建设计 SOP 与验收标准；目前也在探索 AI 与产品的结合。曾服务小米、得物、盒马等品牌，参与广州公交、深圳中院等 VIS 项目，并拥有美妆、香氛类项目包装经验。',
+    '8 年消费品品牌与产品视觉经验，长期负责日本跨境电商项目的品牌定位、产品定义、CMF 策略、品牌视觉识别与内容传播。覆盖家居照明、家具、户外出行、日用等品类，擅长从市场判断、用户场景和产品价值出发，推动通用品转向有识别度、有购买理由的品牌化产品；能打通品牌策略、视觉表达、内容与商业承接。有 4 人设计小组的排期、验收和新人带教经验，也会用 C4D 与 AIGC 辅助视觉探索。',
   statement: ['以系统化的视觉，', '构建品牌的长期资产。'],
 }
 
@@ -31,43 +31,43 @@ export const navItems = [
 ]
 
 export const stats = [
-  { value: '7', unit: '+', label: '年设计与管理经验', en: 'YEARS OF EXPERIENCE' },
-  { value: '多品类', unit: '', label: '年均产品视觉产出', en: 'PRODUCT CAMPAIGNS / YEAR' },
-  { value: '1.10', unit: '亿', label: '品牌年 GMV', en: 'ANNUAL GMV' },
-  { value: '6', unit: '+', label: '产品品类视觉覆盖', en: 'PRODUCT CATEGORIES' },
+  { value: '8', unit: '+', label: '年品牌与产品视觉经验', en: 'YEARS OF EXPERIENCE' },
+  { value: '50', unit: '%', label: '六年销售额复合增长', en: '6-YEAR SALES CAGR' },
+  { value: '2.10', unit: '亿', label: '日本平台年销售额', en: 'ANNUAL SALES · CNY' },
+  { value: '481,000', unit: '+', label: '年度订单量', en: 'ANNUAL ORDERS' },
 ]
 
 export const strengths = [
   {
     index: '01',
-    title: '全链路视觉掌控',
-    en: 'FULL-CHAIN VISUAL',
-    desc: '从品牌策略、VIS 系统到包装、电商与线下物料，一体化输出。让创意在每一个落地环节都不失真。',
-    metric: '策略 → 系统 → 落地',
+    title: '品牌策略与定位',
+    en: 'BRAND STRATEGY & POSITIONING',
+    desc: '从市场判断、竞品分析和用户场景出发，明确品牌的定位与升级方向，把品牌定位转化为产品、视觉、内容与传播的统一判断标准。',
+    metric: '市场 → 定位 → 升级',
     type: 'flow',
   },
   {
     index: '02',
-    title: '品牌 × 平台双精通',
-    en: 'BRAND × PLATFORM',
-    desc: '懂 VIS 的长期主义，也懂日本 Amazon / 雅虎 / 乐天的平台规则与用户转化逻辑。',
-    metric: '3 大跨境平台',
+    title: '品牌识别与视觉体系',
+    en: 'BRAND IDENTITY & VISUAL SYSTEM',
+    desc: '搭建品牌视觉识别系统，统一品牌色、影像风格、版式与内容语言；建立可复用的品牌资产，让表达在包装、电商、社媒与传播物料中保持一致。',
+    metric: '视觉识别 / 品牌资产',
     type: 'platform',
   },
   {
     index: '03',
-    title: '执行 + 管理双胜任',
-    en: 'MAKE & LEAD',
-    desc: '能独立完成全案，也能定标准、排期、带团队、控交付。在品质与效率之间找到平衡。',
-    metric: 'SOP / 排期 / 验收',
+    title: '产品与 CMF 管理',
+    en: 'PRODUCT & CMF MANAGEMENT',
+    desc: '参与选品与产品定义，制定 CMF 策略，统一色彩、材质、工艺等产品感知；在成本与量产约束下，把产品卖点转译为可感知的品牌价值。',
+    metric: '产品定义 / CMF 策略',
     type: 'chart',
   },
   {
     index: '04',
-    title: 'AI 设计工作流',
-    en: 'AIGC WORKFLOW',
-    desc: '把 AIGC 接入日常设计流程，减少重复劳动、提升产出效率，同时严控版权与合规风险。',
-    metric: '效率 × 合规',
+    title: '内容与项目协同',
+    en: 'CONTENT & PROJECT COLLABORATION',
+    desc: '建立“场景 + 情绪 + 使用状态”的内容表达模型，协同 4 人项目团队与外部供应商，推进品牌策略、产品定义、CMF、拍摄、内容与电商承接落地。',
+    metric: '内容转化 / 项目管理',
     type: 'wave',
   },
 ]

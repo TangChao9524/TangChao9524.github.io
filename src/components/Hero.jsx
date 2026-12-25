@@ -8,6 +8,14 @@ import WarpTitle from './WarpTitle'
 const Prism = lazy(() => import('./Prism'))
 const FlexCarousel = lazy(() => import('./FlexCarousel'))
 
+const carouselProjects = [...featuredProjects]
+const newbikeIndex = carouselProjects.findIndex((project) => project.slug === 'newbike')
+const guangzhouBusIndex = carouselProjects.findIndex((project) => project.slug === 'guangzhou-bus')
+if (newbikeIndex !== -1 && guangzhouBusIndex !== -1) {
+  carouselProjects[newbikeIndex] = featuredProjects[guangzhouBusIndex]
+  carouselProjects[guangzhouBusIndex] = featuredProjects[newbikeIndex]
+}
+
 function Sparkle({ className }) {
   return (
     <svg className={`hero__sparkle ${className}`} viewBox="0 0 24 24" aria-hidden="true">
@@ -23,7 +31,7 @@ export default function Hero() {
   const [carouselReady, setCarouselReady] = useState(false)
   const [prismReady, setPrismReady] = useState(false)
   const navigate = useNavigate()
-  const carouselItems = featuredProjects.map((project) => {
+  const carouselItems = carouselProjects.map((project) => {
     const category = getCategory(project.category)
     return {
       src: project.cardCover || project.cover,
@@ -107,7 +115,7 @@ export default function Hero() {
                 <WarpTitle text="郑俊潮" eager lineHeight={0.84} style={{ height: '1.1em' }} />
               </span>
               <span className="hero__identity-roles">
-                资深视觉设计 · 品牌设计师 · AI 设计师
+                视觉设计主管 · 品牌设计师 · AI 设计师
               </span>
             </div>
 
