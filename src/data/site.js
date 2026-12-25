@@ -32,9 +32,9 @@ export const navItems = [
 
 export const stats = [
   { value: '8', unit: '+', label: '年品牌与产品视觉经验', en: 'YEARS OF EXPERIENCE' },
-  { value: '50', unit: '%', label: '六年销售额复合增长', en: '6-YEAR SALES CAGR' },
-  { value: '2.10', unit: '亿', label: '日本平台年销售额', en: 'ANNUAL SALES · CNY' },
-  { value: '481,000', unit: '+', label: '年度订单量', en: 'ANNUAL ORDERS' },
+  { value: '43.7', unit: '%', label: '五年销售额复合增长', en: '5-YEAR SALES CAGR' },
+  { value: '20.82', unit: '亿日元', label: '2025年日本平台销售额', en: 'FY2025 SALES · JPY' },
+  { value: '217,842', unit: '单', label: '2025年度订单量', en: 'FY2025 ORDERS' },
 ]
 
 export const strengths = [
