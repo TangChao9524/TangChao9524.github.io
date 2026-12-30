@@ -2646,6 +2646,10 @@
   color: var(--muted);
 }
 
+.hero__aside-text span {
+  display: block;
+}
+
 .hero__actions {
   display: flex;
   flex-wrap: wrap;

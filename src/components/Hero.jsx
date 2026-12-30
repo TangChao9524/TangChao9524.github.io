@@ -172,7 +172,11 @@ export default function Hero() {
               <br />
               {profile.statement[1]}
             </p>
-            <p className="hero__aside-text">{profile.intro}</p>
+            <p className="hero__aside-text">
+              {profile.intro.map((line, index) => (
+                <span key={`${index}-${line}`}>{line}</span>
+              ))}
+            </p>
 
             <div className="hero__actions">
               <Link className="hero__button" to="/#work">
