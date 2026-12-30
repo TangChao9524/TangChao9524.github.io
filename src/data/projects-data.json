@@ -1,0 +1,3871 @@
+[
+  {
+    "slug": "car-fridge",
+    "category": "ecommerce",
+    "index": "01",
+    "title": "SUNPIE CAR FRIDGE",
+    "cn": "车载冰箱户外产品全案",
+    "en": "OUTDOOR / CAR REFRIGERATOR",
+    "client": "户外出行品牌",
+    "role": "视觉设计主管 / 项目主导",
+    "summary": "面向日本市场的户外车载冰箱产品视觉。前期参与选品、产品定义和品牌化评估，筛选具备改造空间的 ODM 产品；制定 CMF 策略，统一色彩、材质、工艺等产品感知，将车载冰箱系列进行品牌化与内容转化，提高市场竞争力，并为消费者提供更清晰的购买理由。",
+    "intro": "与市面上参数密集的同类产品形成区分。解决产品单一同质化、视觉表达分散、用户购买理由不清晰等问题。推动产品从“0-1”迈向更有定位、有识别、有用户感知的品牌化经营。直白地传达它为何值得购买。",
+    "challenge": "全新的产品线包含多种容量的型号，卖点和适用条件各不相同。传播要在有限版面内讲清制冷、供电、静音、保温与便携，同时保留测试条件与型号差异。",
+    "approach": "根据品牌定位与各型号商品页信息重组层级：先用露营、海岸、车尾箱与室内场景建立使用语境，明确“品质 × 场景细分 × 产品质感 × 质价比”的品牌表达方向，再以产品细节特写承接参数，最后落到具体购买理由。",
+    "scope": [
+      "选品判断",
+      "CMF 策略",
+      "卖点转译",
+      "场景与产品渲染",
+      "卖点可视化"
+    ],
+    "facts": [
+      {
+        "label": "CLIENT",
+        "value": "户外出行品牌"
+      },
+      {
+        "label": "ROLE",
+        "value": "视觉设计主管 / 项目主导"
+      },
+      {
+        "label": "SCOPE",
+        "value": "车载冰箱 / 户外出行"
+      }
+    ],
+    "featured": true,
+    "results": [
+      {
+        "value": "品牌定位",
+        "label": "建立品牌定位与产品视觉表达"
+      },
+      {
+        "value": "业绩增长",
+        "label": "从 0 到 1 的产品线，成长为 2022 年公司业绩增长的主力产品"
+      },
+      {
+        "value": "孵化品牌",
+        "label": "提升竞争力，并孵化出专注车载冰箱的新品牌"
+      }
+    ],
+    "cover": "assets/img/cases/car-fridge/cover.webp",
+    "coverAspect": "2000 / 1125",
+    "coverPosition": "center 50%",
+    "story": [
+      {
+        "type": "text",
+        "index": "01",
+        "title": "把参数变成出发的理由",
+        "body": [
+          "本次分析以 22L 与 12L 两类车载冰箱页面为例。视觉先以露营、海岸、车尾箱和卧室场景定下使用语境，再用冰雾、透明剖视、温度曲线与材质对比，把制冷、供电、保温、静音和收纳卖点逐一说清。",
+          "冷蓝与深灰的科技质感贯穿页面，粗体日文标题、数字信息与图标模块形成统一节奏；不同容量、型号与测试条件分开标注，数据不串用。"
+        ]
+      },
+      {
+        "type": "gallery",
+        "natural": true,
+        "images": [
+          {
+            "src": "assets/img/cases/car-fridge/01.webp",
+            "width": 2000,
+            "height": 1125,
+            "alt": "项目导览｜手提、装瓶、电源模块与散热细节",
+            "caption": "项目导览｜手提、装瓶、电源模块与散热细节"
+          },
+          {
+            "src": "assets/img/cases/car-fridge/02.webp",
+            "width": 2000,
+            "height": 1125,
+            "alt": "22L 日文详情页｜55W／45dB、急速冷却、4-way 供电与结构卖点",
+            "caption": "22L 日文详情页｜55W／45dB、急速冷却、4-way 供电与结构卖点"
+          }
+        ]
+      },
+      {
+        "type": "text",
+        "index": "02",
+        "title": "A+ 与长详情，各有各的证据链",
+        "body": [
+          "22L 页面以 55W 压缩机、45dB 以下、急速冷却、4-way 供电、EPDM 密封与厚隔热等卖点组织版面，并用冰晶环境、温度曲线和结构放大图解释性能。",
+          "12L 长页转向纵向收纳与多场景使用，突出紧凑机身、便携供电和触摸屏细节。A+ Premium 模块则把冷却曲线与电池供电放进同一套信息视觉，让参数、使用条件与产品角色保持对应。"
+        ]
+      },
+      {
+        "type": "gallery",
+        "natural": true,
+        "images": [
+          {
+            "src": "assets/img/cases/car-fridge/03.webp",
+            "width": 2000,
+            "height": 1125,
+            "alt": "A+ Premium｜冷却曲线与电池供电场景",
+            "caption": "A+ Premium｜冷却曲线与电池供电场景"
+          },
+          {
+            "src": "assets/img/cases/car-fridge/04.webp",
+            "width": 2000,
+            "height": 7782,
+            "alt": "12L 竖版长详情页｜纵向收纳、4-way 供电与静音保护",
+            "caption": "12L 竖版长详情页｜纵向收纳、4-way 供电与静音保护"
+          },
+          {
+            "src": "assets/img/cases/car-fridge/05.webp",
+            "width": 2000,
+            "height": 1125,
+            "alt": "项目总结｜视觉与销售增长的复盘",
+            "caption": "项目总结｜视觉与销售增长的复盘"
+          }
+        ]
+      }
+    ],
+    "heroCover": "assets/img/home-covers/car-fridge.png",
+    "introLines": [
+      "与市面上参数密集的同类产品形成区分。",
+      "解决产品单一同质化、视觉表达分散、用户购买理由不清晰等问题。",
+      "推动产品从“0-1”迈向更有定位、有识别、有用户感知的品牌化经营。",
+      "直白地传达它为何值得购买。"
+    ]
+  },
+  {
+    "slug": "e-bike",
+    "category": "ecommerce",
+    "index": "02",
+    "title": "SPOWER E-BIKE",
+    "cn": "日本市场电动出行视觉全案",
+    "en": "SPOWER / JAPAN PRODUCT VISUAL SYSTEM",
+    "client": "SPOWER",
+    "role": "视觉设计主管 / 项目主导",
+    "summary": "面向日本市场的 SPOWER 电动助力车与滑板车产品视觉全案。围绕多型号矩阵，完成品牌标志规范、棚拍与场景视觉、日文详情页及配件延展。",
+    "intro": "多款车型、多个使用场景、一个品牌。用统一的视觉系统，把系列感与单品差异同时说清楚。",
+    "challenge": "车型多、参数密，日本平台对合规与商品信息呈现有严格要求；既要建立品牌系列识别，又要把每款车的动力、续航、折叠、制动与适用场景说明白。",
+    "approach": "先梳理产品矩阵与品牌标志、色彩规范，再协同项目团队及外部供应商，推进品牌策略、产品定义、CMF、拍摄、内容与电商承接落地。以棚拍、场景渲染、爆炸拆解与电池剖视为每款车建立证据链；日文详情页按「核心卖点—结构解释—使用场景—规格」展开，配件作为系列延展。",
+    "scope": [
+      "品牌标志规范",
+      "产品矩阵",
+      "日文详情页",
+      "视觉特效",
+      "配件延展"
+    ],
+    "facts": [
+      {
+        "label": "CLIENT",
+        "value": "SPOWER"
+      },
+      {
+        "label": "ROLE",
+        "value": "视觉设计主管 / 项目主导"
+      },
+      {
+        "label": "PLATFORM",
+        "value": "Amazon JP / 乐天"
+      }
+    ],
+    "featured": true,
+    "results": [
+      {
+        "value": "品牌孵化",
+        "label": "完成视觉落地与全周期电商投放"
+      },
+      {
+        "value": "销量增长",
+        "label": "实现品牌曝光与销量提升，成为核心走量产品线，为品牌深耕日本市场奠定基础"
+      },
+      {
+        "value": "抗风险能力",
+        "label": "在政策收缩下，合规新品上线当月销售额约 150 万元人民币（2026/03），体现品牌活力与正确选品策略"
+      }
+    ],
+    "cover": "assets/img/cases/e-bike/cover.webp",
+    "coverAspect": "2000 / 1125",
+    "coverPosition": "center 50%",
+    "story": [
+      {
+        "type": "text",
+        "index": "01",
+        "title": "系列统一，单品有据",
+        "body": [
+          "车型矩阵覆盖不同尺寸的电动助力车、电动滑板车与配件。视觉先从标志、主色、摄影机位、光线与背景建立系列共同语言，再通过色彩风格卡、产品场景与结构可视化区分车型。",
+          "20 寸车型的林道与暖橙场景、12 寸折叠车的京都街景与暖色展厅、滑板车组的低饱和棚拍，各自建立性格；日文标题、规格数字与卖点小卡保持统一的版式节奏。"
+        ]
+      },
+      {
+        "type": "gallery",
+        "natural": true,
+        "images": [
+          {
+            "src": "assets/img/cases/e-bike/01.webp",
+            "width": 2000,
+            "height": 1125,
+            "alt": "项目总览｜定位、产品矩阵与平台策略",
+            "caption": "项目总览｜定位、产品矩阵与平台策略"
+          },
+          {
+            "src": "assets/img/cases/e-bike/02.webp",
+            "width": 2000,
+            "height": 1125,
+            "alt": "产品矩阵｜TOB20／TOS12／TOSX8／EXPANSION",
+            "caption": "产品矩阵｜TOB20／TOS12／TOSX8／EXPANSION"
+          },
+          {
+            "src": "assets/img/cases/e-bike/03.webp",
+            "width": 2000,
+            "height": 1125,
+            "alt": "核心策略｜系列统一 × 单品差异化",
+            "caption": "核心策略｜系列统一 × 单品差异化"
+          },
+          {
+            "src": "assets/img/cases/e-bike/04.webp",
+            "width": 2000,
+            "height": 1125,
+            "alt": "电机视觉｜爆炸拆解与性能参数页标",
+            "caption": "电机视觉｜爆炸拆解与性能参数页标"
+          },
+          {
+            "src": "assets/img/cases/e-bike/05.webp",
+            "width": 2000,
+            "height": 1125,
+            "alt": "TOB20 组｜色彩风格卡",
+            "caption": "TOB20 组｜色彩风格卡"
+          }
+        ]
+      },
+      {
+        "type": "text",
+        "index": "02",
+        "title": "用结构可视化把卖点讲清楚",
+        "body": [
+          "电机与电池剖视、爆炸图、半透明电池仓、冷蓝与暖橙的场景对照，把动力、续航、折叠和防护等抽象参数转译为可感知的画面。日文详情页按车型逐页编排，并保留规格与测试条件下的数值表述。",
+          "项目总结把方法收束为「合规、精准、贴合体验」：卖点不仅要好看、好懂，更应与真实使用体验对齐。这一复盘也成为后续产品视觉判断的重要依据。"
+        ]
+      },
+      {
+        "type": "gallery",
+        "natural": true,
+        "images": [
+          {
+            "src": "assets/img/cases/e-bike/06.webp",
+            "width": 2000,
+            "height": 1125,
+            "alt": "TOB20 组｜产品棚拍",
+            "caption": "TOB20 组｜产品棚拍"
+          },
+          {
+            "src": "assets/img/cases/e-bike/07.webp",
+            "width": 2000,
+            "height": 1125,
+            "alt": "TOB20 组｜电池与结构剖视",
+            "caption": "TOB20 组｜电池与结构剖视"
+          },
+          {
+            "src": "assets/img/cases/e-bike/08.webp",
+            "width": 2000,
+            "height": 1125,
+            "alt": "TOB20 组｜林道骑行场景",
+            "caption": "TOB20 组｜林道骑行场景"
+          },
+          {
+            "src": "assets/img/cases/e-bike/09.webp",
+            "width": 2000,
+            "height": 1125,
+            "alt": "20 寸车型｜日文详情页",
+            "caption": "20 寸车型｜日文详情页"
+          },
+          {
+            "src": "assets/img/cases/e-bike/10.webp",
+            "width": 2000,
+            "height": 1125,
+            "alt": "TOB12 组｜色彩风格卡",
+            "caption": "TOB12 组｜色彩风格卡"
+          },
+          {
+            "src": "assets/img/cases/e-bike/11.webp",
+            "width": 2000,
+            "height": 1125,
+            "alt": "TOB12 组｜京都街景",
+            "caption": "TOB12 组｜京都街景"
+          },
+          {
+            "src": "assets/img/cases/e-bike/12.webp",
+            "width": 2000,
+            "height": 1125,
+            "alt": "TOB12 组｜暖色展厅",
+            "caption": "TOB12 组｜暖色展厅"
+          },
+          {
+            "src": "assets/img/cases/e-bike/13.webp",
+            "width": 2000,
+            "height": 1125,
+            "alt": "12 寸车型｜规格与电机视觉",
+            "caption": "12 寸车型｜规格与电机视觉"
+          },
+          {
+            "src": "assets/img/cases/e-bike/14.webp",
+            "width": 2000,
+            "height": 1125,
+            "alt": "12 寸车型｜日文详情页",
+            "caption": "12 寸车型｜日文详情页"
+          },
+          {
+            "src": "assets/img/cases/e-bike/15.webp",
+            "width": 2000,
+            "height": 1125,
+            "alt": "滑板车组｜产品棚拍",
+            "caption": "滑板车组｜产品棚拍"
+          },
+          {
+            "src": "assets/img/cases/e-bike/16.webp",
+            "width": 2000,
+            "height": 1125,
+            "alt": "滑板车组｜制动细节",
+            "caption": "滑板车组｜制动细节"
+          },
+          {
+            "src": "assets/img/cases/e-bike/17.webp",
+            "width": 2000,
+            "height": 1125,
+            "alt": "滑板车组｜规格与电机视觉",
+            "caption": "滑板车组｜规格与电机视觉"
+          },
+          {
+            "src": "assets/img/cases/e-bike/18.webp",
+            "width": 2000,
+            "height": 1125,
+            "alt": "滑板车｜日文详情页",
+            "caption": "滑板车｜日文详情页"
+          },
+          {
+            "src": "assets/img/cases/e-bike/19.webp",
+            "width": 2000,
+            "height": 1125,
+            "alt": "EXPANSION｜配件系列延展",
+            "caption": "EXPANSION｜配件系列延展"
+          },
+          {
+            "src": "assets/img/cases/e-bike/20.webp",
+            "width": 2000,
+            "height": 1125,
+            "alt": "项目总结｜销量与体验复盘",
+            "caption": "项目总结｜销量与体验复盘"
+          }
+        ]
+      }
+    ],
+    "heroCover": "assets/img/home-covers/e-bike.png",
+    "introLines": [
+      "多款车型、多个使用场景、一个品牌。",
+      "用统一的视觉系统，把系列感与单品差异同时说清楚。"
+    ]
+  },
+  {
+    "slug": "pet-supplies",
+    "category": "ecommerce",
+    "index": "03",
+    "title": "PET SUPPLIES",
+    "cn": "宠物用品系列视觉优化",
+    "en": "PET SUPPLIES / VISUAL OPTIMIZATION",
+    "client": "宠物用品品牌",
+    "role": "视觉设计主管 / 详情页优化",
+    "summary": "从零开始孵化围绕宠物日常的品牌，基于市场转变、用户场景与公司品牌升级，推动产品从“通用品”转向更有识别度和购买理由的品牌化产品。",
+    "intro": "宠物用品的功能往往比外观更重要。视觉要先让「它如何让养宠更轻松」被看懂，再谈好看。",
+    "challenge": "产品线多、功能点密集；宠物推车原方案在用户反馈与数据表现上未达预期。需要从安全性、舒适度、便携性重新提炼卖点，也要把护理机和智能猫砂盆的结构与使用步骤讲清。",
+    "approach": "以真实养宠场景和用户决策路径为主线：推车突出使用轻松、宠物友好、避震舒适与一键折叠；护理机用六吸头场景说明吸毛、修剪、织物清洁；猫砂盆用居家场景与英文卖点拼版讲清自动补砂、除臭与 App 控制。",
+    "scope": [
+      "需求复盘",
+      "详情页优化",
+      "场景视觉",
+      "英文卖点拼版"
+    ],
+    "facts": [
+      {
+        "label": "CLIENT",
+        "value": "宠物用品品牌"
+      },
+      {
+        "label": "ROLE",
+        "value": "视觉设计主管 / 详情页优化"
+      },
+      {
+        "label": "SCOPE",
+        "value": "宠物推车 / 护理机 / 智能猫砂盆"
+      }
+    ],
+    "featured": true,
+    "results": [
+      {
+        "value": "视觉优化",
+        "label": "优化后产品销量大幅提升"
+      },
+      {
+        "value": "品牌建立",
+        "label": "建立宠物产品品牌视觉识别与内容传播体系"
+      },
+      {
+        "value": "策略借鉴",
+        "label": "夯实产品线，并为后续产品开发与内容策略提供经验"
+      }
+    ],
+    "cover": "assets/img/cases/pet-supplies/cover.webp",
+    "coverAspect": "2000 / 1125",
+    "coverPosition": "center 50%",
+    "story": [
+      {
+        "type": "text",
+        "index": "01",
+        "title": "先回到用户为什么会看不懂",
+        "body": [
+          "原团队的宠物推车视觉在用户反馈与数据表现上未达预期。复盘把问题拆成三层：核心卖点传递模糊、场景代入感弱、版式与目标养宠人群的审美连接不足。优化没有停在换图，而是从「安全性、舒适度、便携性」三大核心卖点重建叙事。",
+          "从调研、提炼卖点、重构叙事到落地优化，设计服务的是用户理解与转化目标，而不是单纯的美化。"
+        ]
+      },
+      {
+        "type": "gallery",
+        "natural": true,
+        "images": [
+          {
+            "src": "assets/img/cases/pet-supplies/01.webp",
+            "width": 2000,
+            "height": 1125,
+            "alt": "项目导览｜宠物推车整体造型与色彩风格",
+            "caption": "项目导览｜宠物推车整体造型与色彩风格"
+          },
+          {
+            "src": "assets/img/cases/pet-supplies/02.webp",
+            "width": 2000,
+            "height": 1125,
+            "alt": "系列篇章页｜猫砂盆、宠物护理机与 PET SUPPLIES SERIES",
+            "caption": "系列篇章页｜猫砂盆、宠物护理机与 PET SUPPLIES SERIES"
+          },
+          {
+            "src": "assets/img/cases/pet-supplies/03.webp",
+            "width": 2000,
+            "height": 1125,
+            "alt": "宠物推车日文详情页｜分离提篮、180° 开合、双向安装与避震刹车",
+            "caption": "宠物推车日文详情页｜分离提篮、180° 开合、双向安装与避震刹车"
+          },
+          {
+            "src": "assets/img/cases/pet-supplies/04.webp",
+            "width": 2000,
+            "height": 1125,
+            "alt": "优化复盘｜从问题到三核心卖点与四步流程",
+            "caption": "优化复盘｜从问题到三核心卖点与四步流程"
+          }
+        ]
+      },
+      {
+        "type": "text",
+        "index": "02",
+        "title": "三条产品线，各自的证据链",
+        "body": [
+          "推车以使用轻松、宠物友好、避震舒适与一键折叠等结构细节支撑安全与舒适；护理机以宠物友好、吸毛、修剪、织物清洁与可视化尘杯呈现多场景使用。智能猫砂盆则用居家场景，把自动补砂、自动铲屎、除臭、紫外杀菌、App 远程与双频 WiFi 等页标卖点放进同一信息层级。不同产品分开表达，不把推车的复盘数字套到其他品类。"
+        ]
+      },
+      {
+        "type": "gallery",
+        "natural": true,
+        "images": [
+          {
+            "src": "assets/img/cases/pet-supplies/05.webp",
+            "width": 2000,
+            "height": 1125,
+            "alt": "6-in-1 宠物护理机｜六吸头、吸毛、修剪与织物清洁",
+            "caption": "6-in-1 宠物护理机｜六吸头、吸毛、修剪与织物清洁"
+          },
+          {
+            "src": "assets/img/cases/pet-supplies/06.webp",
+            "width": 2000,
+            "height": 1125,
+            "alt": "护理机场景大图｜人宠互动与配件陈列",
+            "caption": "护理机场景大图｜人宠互动与配件陈列"
+          },
+          {
+            "src": "assets/img/cases/pet-supplies/07.webp",
+            "width": 2000,
+            "height": 2144,
+            "alt": "智能猫砂盆｜英文卖点拼版",
+            "caption": "智能猫砂盆｜英文卖点拼版"
+          },
+          {
+            "src": "assets/img/cases/pet-supplies/08.webp",
+            "width": 2000,
+            "height": 1125,
+            "alt": "智能猫砂盆｜居家场景图",
+            "caption": "智能猫砂盆｜居家场景图"
+          }
+        ]
+      }
+    ],
+    "heroCover": "assets/img/home-covers/pet-supplies.png",
+    "introLines": [
+      "宠物用品的功能往往比外观更重要。",
+      "视觉要先让「它如何让养宠更轻松」被看懂，再谈好看。"
+    ]
+  },
+  {
+    "slug": "furniture",
+    "category": "ecommerce",
+    "index": "04",
+    "title": "PROBASTO",
+    "cn": "家具桌椅系列视觉全案",
+    "en": "PROBASTO / FURNITURE VISUAL SYSTEM",
+    "client": "PROBASTO",
+    "role": "视觉设计主管 / 全案设计",
+    "summary": "面向日本家庭的家具桌椅系列视觉：从日式生活方式场景、用户需求和代入感出发，把茶几的伸缩尺度、材质、收纳与承重信息放进有温度的家居叙事。",
+    "intro": "家具，是生活尺度的容器。视觉不急着讲参数，而是先让人感受到一束暖光、一杯咖啡与一个被安排得刚刚好的角落。",
+    "challenge": "家具的参数藏在生活尺度里：伸缩前后差多少、桌面能承多少、扫地机能否通过、不同木色如何选择。需要把这些信息放进有温度的家居场景，同时让日文长图清晰、可读。",
+    "approach": "以侘寂、原木与暖光建立画面基调：场景摄影负责情绪，尺寸示意、伸缩对比、材质色卡、承重与安装步骤负责解释。伸缩茶几与格栅茶几各自成栏，参数和型号一一对应。",
+    "scope": [
+      "场景摄影",
+      "日文详情页",
+      "家居 SKU 矩阵",
+      "参数可视化"
+    ],
+    "facts": [
+      {
+        "label": "CLIENT",
+        "value": "PROBASTO"
+      },
+      {
+        "label": "ROLE",
+        "value": "视觉设计主管 / 全案设计"
+      },
+      {
+        "label": "SCOPE",
+        "value": "家具桌椅 / 日本市场"
+      }
+    ],
+    "featured": false,
+    "results": [
+      {
+        "value": "新领域扩展",
+        "label": "产品线扩展至日本家具领域，成为公司稳定的业绩增长品类"
+      },
+      {
+        "value": "47.5%",
+        "label": "六年复合增长"
+      },
+      {
+        "value": "选品策略",
+        "label": "建立完整的桌椅家具产品矩阵"
+      }
+    ],
+    "cover": "assets/img/cases/furniture/cover.webp",
+    "coverAspect": "2000 / 1125",
+    "coverPosition": "center 50%",
+    "story": [
+      {
+        "type": "text",
+        "index": "01",
+        "title": "一张长图，讲清两款茶几的尺度",
+        "body": [
+          "桌椅家具建立了完整的产品矩阵，封面与场景图先把人放进午后木色的生活里。主体详情页则把镜头收近，用伸缩对比、尺寸示意与材质色卡解释产品，让“好看”与“好用”同时可见。"
+        ]
+      },
+      {
+        "type": "gallery",
+        "natural": true,
+        "images": [
+          {
+            "src": "assets/img/cases/furniture/01.webp",
+            "width": 2000,
+            "height": 1125,
+            "alt": "10 件桌椅家具矩阵｜家具，是生活尺度的容器",
+            "caption": "10 件桌椅家具矩阵｜家具，是生活尺度的容器"
+          }
+        ]
+      },
+      {
+        "type": "text",
+        "index": "02",
+        "title": "把承重、收纳与材质放回日常",
+        "body": [
+          "视觉主张「家具与生活节奏高度融合」不是额外装饰，而是场景、构图和信息层级的共同方向。"
+        ]
+      },
+      {
+        "type": "gallery",
+        "natural": true,
+        "images": [
+          {
+            "src": "assets/img/cases/furniture/02.webp",
+            "width": 2000,
+            "height": 7449,
+            "alt": "日文长详情页｜伸缩茶几 80–143cm、格栅茶几与生活尺度",
+            "caption": "日文长详情页｜伸缩茶几 80–143cm、格栅茶几与生活尺度"
+          }
+        ]
+      }
+    ],
+    "introLines": [
+      "家具，是生活尺度的容器。",
+      "视觉不急着讲参数，而是先让人感受到一束暖光、一杯咖啡与一个被安排得刚刚好的角落。"
+    ]
+  },
+  {
+    "slug": "kids-growth",
+    "category": "ecommerce",
+    "index": "05",
+    "title": "SFUN",
+    "cn": "儿童成长产品视觉全案",
+    "en": "SFUN / CHILD DEVELOPMENT",
+    "client": "SFUN",
+    "role": "视觉设计主管 / 全案设计",
+    "summary": "面向儿童玩具与母婴用品，建立面向家庭用户的品牌视觉与产品内容语言；以「让孩子刚刚好」为视觉主张，用柔和色彩、圆润图形与结构细节，把安全、成长尺度和玩耍状态转译为日文详情页与 A+ 内容。",
+    "intro": "儿童成长产品的视觉，不是把颜色做得更甜。而是让家长看见产品如何刚好匹配孩子的年龄、动作与安全边界。",
+    "challenge": "平衡车与攀爬架面向不同年龄与使用方式，品牌和规格各不相同；要让圆角、结构、承重、年龄等信息一眼可读，也要避免把“安全”写成不可兑现的绝对承诺。",
+    "approach": "以「视觉需要让安全被看见」为原则，用柔和绿、紫、奶油色、云朵形开窗与纸飞机、太阳涂鸦建立情绪；再用局部放大、结构示意、年龄与场景分栏，把安全细节和成长阶段讲清。",
+    "scope": [
+      "品牌视觉",
+      "日文详情页",
+      "A+ 视觉",
+      "系列场景延展"
+    ],
+    "facts": [
+      {
+        "label": "CLIENT",
+        "value": "SFUN"
+      },
+      {
+        "label": "ROLE",
+        "value": "视觉设计主管 / 全案设计"
+      },
+      {
+        "label": "SCOPE",
+        "value": "儿童成长 / 平衡车 / 攀爬架"
+      }
+    ],
+    "featured": false,
+    "results": [
+      {
+        "value": "ODM",
+        "label": "成功筛选可改造空间的 ODM 产品"
+      },
+      {
+        "value": "快速增长",
+        "label": "快速达成千万元级 GMV"
+      },
+      {
+        "value": "品牌孵化",
+        "label": "孵化新品牌 SFUN，实现利润增长"
+      }
+    ],
+    "cover": "assets/img/cases/kids-growth/cover.webp",
+    "coverAspect": "2000 / 1125",
+    "coverPosition": "center 50%",
+    "story": [
+      {
+        "type": "text",
+        "index": "01",
+        "title": "让孩子刚刚好",
+        "body": [
+          "SFUN 的儿童成长视觉从「安全性、成长尺度与玩耍状态」出发：不把安全写成生硬的警示，而是让圆角、低重心、可调高度、防滑与可折叠等细节被看见。",
+          "不同品牌和产品分别标注，视觉语言在柔和与秩序之间保持统一。"
+        ]
+      },
+      {
+        "type": "gallery",
+        "natural": true,
+        "images": [
+          {
+            "src": "assets/img/cases/kids-growth/01.webp",
+            "width": 2000,
+            "height": 1125,
+            "alt": "项目导览｜让孩子刚刚好：MEICHEPRO 平衡车与成长场景",
+            "caption": "项目导览｜让孩子刚刚好：MEICHEPRO 平衡车与成长场景"
+          },
+          {
+            "src": "assets/img/cases/kids-growth/02.webp",
+            "width": 2000,
+            "height": 2198,
+            "alt": "MEICHEPRO 无踏板平衡车｜日文 A+ 详情页",
+            "caption": "MEICHEPRO 无踏板平衡车｜日文 A+ 详情页"
+          }
+        ]
+      },
+      {
+        "type": "text",
+        "index": "02",
+        "title": "视觉需要让安全被看见",
+        "body": [
+          "平衡车页用握把护垫、软座垫、EVA 发泡胎与 360° 可转等局部大图，配合日文短句说明；攀爬架页则把圆角、三角桁架、工具随附、结构拆装与年龄信息做成可扫读的模块。",
+          "云朵、纸飞机、太阳与圆润色块贯穿 A+ 画面，让安全细节拥有亲切的表情。"
+        ]
+      },
+      {
+        "type": "gallery",
+        "natural": true,
+        "images": [
+          {
+            "src": "assets/img/cases/kids-growth/03.webp",
+            "width": 2000,
+            "height": 8073,
+            "alt": "JUNGLE GYM 攀爬架｜视觉需要让安全被看见",
+            "caption": "JUNGLE GYM 攀爬架｜视觉需要让安全被看见"
+          },
+          {
+            "src": "assets/img/cases/kids-growth/04.webp",
+            "width": 2000,
+            "height": 1136,
+            "alt": "系列场景｜平衡板、篮球架、滑梯、平衡石、增高梯",
+            "caption": "系列场景｜平衡板、篮球架、滑梯、平衡石、增高梯"
+          }
+        ]
+      }
+    ],
+    "introLines": [
+      "儿童成长产品的视觉，不是把颜色做得更甜。",
+      "而是让家长看见产品如何刚好匹配孩子的年龄、动作与安全边界。"
+    ]
+  },
+  {
+    "slug": "home-lighting",
+    "category": "ecommerce",
+    "index": "06",
+    "title": "THE ONE",
+    "cn": "居家照明系列视觉全案",
+    "en": "THE ONE / HOME LIGHTING VISUAL SYSTEM",
+    "client": "THE ONE",
+    "role": "视觉设计主管 / 全案设计",
+    "summary": "以侘寂、阴翳礼赞与自然材质为美学线索，为竹编落地灯与 THE ONE 吊扇灯构建日文详情页，把光、风、空气循环与空间氛围放进同一套居家照明视觉。",
+    "intro": "照明不是只展示一盏灯。而是在讲一束光如何改变一个空间的气氛、节奏与生活。",
+    "challenge": "落地灯与吊扇灯的结构、功能与品牌信息不同；要在「侘寂、留白、自然」的审美里，把调光调色、定时、风量、噪音等参数讲清楚，又不能让功能表压过空间氛围。",
+    "approach": "用暖光场景、木与竹的材质质感建立空间情绪；产品页通过发光渲染、色温示意、遥控与 App、风量对比与结构细节分层呈现。落地灯与吊扇灯各自成组，以「光 + 风 + 空气循环」完成居家照明矩阵。",
+    "scope": [
+      "场景视觉",
+      "日文详情页",
+      "光效渲染",
+      "照明 SKU 矩阵"
+    ],
+    "facts": [
+      {
+        "label": "CLIENT",
+        "value": "THE ONE"
+      },
+      {
+        "label": "ROLE",
+        "value": "视觉设计主管 / 全案设计"
+      },
+      {
+        "label": "SCOPE",
+        "value": "居家照明 / 落地灯 / 吊扇灯"
+      }
+    ],
+    "featured": false,
+    "results": [
+      {
+        "value": "用户群体",
+        "label": "品牌成功从汽车照明配件转型为室内照明，用户群体持续扩大"
+      },
+      {
+        "value": "定位",
+        "label": "建立“场景 + 情绪 + 使用状态”的内容表达模型，将产品卖点转化为用户价值与购买理由"
+      },
+      {
+        "value": "22.7%",
+        "label": "六年复合增长"
+      }
+    ],
+    "cover": "assets/img/cases/home-lighting/cover.webp",
+    "coverAspect": "2000 / 1125",
+    "coverPosition": "center 50%",
+    "story": [
+      {
+        "type": "text",
+        "index": "01",
+        "title": "从功能参数回到空间的氛围",
+        "body": [
+          "系列的出发点不是把灯做得更亮，而是让人重新感受光在空间里的层次：侘寂、阴翳礼赞、柔光、负空间与自然材质，共同构成画面的气质。封面用暖光阅读场景把人带入，画面铺开细杆氛围灯、竹编落地灯、风扇吊灯与置物架灯的照明矩阵。"
+        ]
+      },
+      {
+        "type": "gallery",
+        "natural": true,
+        "images": [
+          {
+            "src": "assets/img/cases/home-lighting/01.webp",
+            "width": 2000,
+            "height": 1125,
+            "alt": "照明矩阵｜从氛围灯、竹编落地灯、风扇吊灯到置物架灯",
+            "caption": "照明矩阵｜从氛围灯、竹编落地灯、风扇吊灯到置物架灯"
+          },
+          {
+            "src": "assets/img/cases/home-lighting/02.webp",
+            "width": 2000,
+            "height": 1125,
+            "alt": "天然竹材落地灯｜无段调光、定时与双操作方式",
+            "caption": "天然竹材落地灯｜无段调光、定时与双操作方式"
+          }
+        ]
+      },
+      {
+        "type": "text",
+        "index": "02",
+        "title": "一盏落地灯，一盏吊扇灯，两种光的叙事",
+        "body": [
+          "灯具发光效果、室内场景与功能图标使用同一套柔和光感；不同产品的品牌与参数各自成组，开发信息只属于对应的吊扇灯页面。"
+        ]
+      },
+      {
+        "type": "gallery",
+        "natural": true,
+        "images": [
+          {
+            "src": "assets/img/cases/home-lighting/03.webp",
+            "width": 2000,
+            "height": 8588,
+            "alt": "SUNPIE 吊扇灯｜照明、送风与空气循环",
+            "caption": "SUNPIE 吊扇灯｜照明、送风与空气循环"
+          }
+        ]
+      }
+    ],
+    "introLines": [
+      "照明不是只展示一盏灯。",
+      "而是在讲一束光如何改变一个空间的气氛、节奏与生活。"
+    ]
+  },
+  {
+    "slug": "dewu-mooncake",
+    "category": "packaging",
+    "index": "01",
+    "title": "DEWU 8TH",
+    "cn": "∞无限冲击力 / 8 周年中秋礼盒",
+    "en": "DEWU / INFINITE IMPACT",
+    "client": "得物",
+    "role": "包装设计 / 视觉延展",
+    "summary": "以「∞无限冲击力」为题，为得物 8 周年中秋礼盒做设计：把主 KV 延展到包装，将外盒设计为棋盘，可拆道具卡牌月饼盒与键盘礼盒，让开箱成为一局可以玩的探险。",
+    "intro": "在得物 8 周年与中秋双主题下，围绕品牌提供的主 KV。把 ∞、闪电与棋盘游戏等品牌元素做成一套完整的礼盒体验。",
+    "challenge": "既要保留主 KV 与 NONO 的识别，又要让外盒、六枚月饼盒、键盘包装、键帽和卡牌形成一致且可玩的体系；主视觉延展、精致度与开箱节奏都要兼顾。",
+    "approach": "根据 brief 与品牌主 KV 延展：高饱和青绿、黑与粉色闪电建立冲击力，∞ 同时代表八周年和无限可能；外盒翻开后是棋盘路线，独立月饼盒与键盘礼盒分别承担骰子、角色位和道具卡牌的功能。",
+    "scope": [
+      "主 KV 延展",
+      "外盒",
+      "内盒",
+      "棋盘互动",
+      "键盘礼盒与卡牌"
+    ],
+    "facts": [
+      {
+        "label": "CLIENT",
+        "value": "得物"
+      },
+      {
+        "label": "ROLE",
+        "value": "包装设计 / 视觉延展"
+      },
+      {
+        "label": "SCOPE",
+        "value": "得物 8 周年 × 中秋礼盒"
+      }
+    ],
+    "featured": true,
+    "results": [
+      {
+        "value": "交付落地",
+        "label": "完成品牌礼盒设计方向定位与成品落地"
+      },
+      {
+        "value": "品牌资产",
+        "label": "提升视觉传播价值"
+      },
+      {
+        "value": "选品策略",
+        "label": "兼顾成本控制与品牌一致性"
+      }
+    ],
+    "cover": "assets/img/cases/dewu-mooncake/cover.webp",
+    "coverAspect": "2000 / 1125",
+    "coverPosition": "center 50%",
+    "story": [
+      {
+        "type": "text",
+        "index": "01",
+        "title": "把 ∞ 和闪电，做成一套可以玩的礼盒",
+        "body": [
+          "在得物 8 周年与中秋主题下，设计以品牌主 KV 为起点：大面积黑与青绿、∞ 符号、粉色闪电和放射线形成强烈的视觉识别，NONO 角色贯穿盒面、卡牌与键盘包装。",
+          "外盒正面延续主 KV，翻开后内面是一张探险棋棋盘；6 只独立月饼盒中 1 只做成骰子，5 只拆开后成为道具卡牌；说明文字与游戏规则共同把包装带进第二阶段。"
+        ]
+      },
+      {
+        "type": "gallery",
+        "natural": true,
+        "images": [
+          {
+            "src": "assets/img/cases/dewu-mooncake/01.webp",
+            "width": 2000,
+            "height": 1125,
+            "alt": "Brief｜围绕得物主 KV 延展，外盒须体现「内部限定」",
+            "caption": "Brief｜围绕得物主 KV 延展，外盒须体现「内部限定」"
+          },
+          {
+            "src": "assets/img/cases/dewu-mooncake/02.webp",
+            "width": 2000,
+            "height": 1125,
+            "alt": "设计概念｜放射线强调无限，闪电呼应冲击力与得物闪电发货",
+            "caption": "设计概念｜放射线强调无限，闪电呼应冲击力与得物闪电发货"
+          },
+          {
+            "src": "assets/img/cases/dewu-mooncake/03.webp",
+            "width": 2000,
+            "height": 1125,
+            "alt": "整套开箱｜外盒、说明书、月饼盒、键盘盒、键盘与道具卡牌",
+            "caption": "整套开箱｜外盒、说明书、月饼盒、键盘盒、键盘与道具卡牌"
+          },
+          {
+            "src": "assets/img/cases/dewu-mooncake/04.webp",
+            "width": 2000,
+            "height": 1125,
+            "alt": "盒型玩法｜外盒展开成探险棋，包装可继续使用",
+            "caption": "盒型玩法｜外盒展开成探险棋，包装可继续使用"
+          },
+          {
+            "src": "assets/img/cases/dewu-mooncake/05.webp",
+            "width": 2000,
+            "height": 1125,
+            "alt": "外盒展开稿｜正面主 KV，内面为棋盘路线与内部限定标识",
+            "caption": "外盒展开稿｜正面主 KV，内面为棋盘路线与内部限定标识"
+          },
+          {
+            "src": "assets/img/cases/dewu-mooncake/06.webp",
+            "width": 2000,
+            "height": 1125,
+            "alt": "6 只独立月饼盒｜1 只骰子款，5 只可拆出道具卡牌",
+            "caption": "6 只独立月饼盒｜1 只骰子款，5 只可拆出道具卡牌"
+          },
+          {
+            "src": "assets/img/cases/dewu-mooncake/07.webp",
+            "width": 2000,
+            "height": 1125,
+            "alt": "月饼盒刀版｜骰子款×1 与道具卡牌款×5",
+            "caption": "月饼盒刀版｜骰子款×1 与道具卡牌款×5"
+          }
+        ]
+      },
+      {
+        "type": "text",
+        "index": "02",
+        "title": "从六只月饼盒，到一把键盘的仪式感",
+        "body": [
+          "键盘包装分为托盘与盖子：托盘可抽出角色卡位与 START GAME 提示，盖子沿用主 KV；薄荷青机械键盘把 ALL IN、∞、POIZON 与品牌口号做成可触摸的键帽细节。",
+          "外盒展开稿、6 只月饼盒刀版、8 张游戏卡、4 个角色位与整套效果图，构成从概念到物料的完整提案。整体设计以「精品包装」的完成度，回应品牌 8 周年的礼赠场景。"
+        ]
+      },
+      {
+        "type": "gallery",
+        "natural": true,
+        "images": [
+          {
+            "src": "assets/img/cases/dewu-mooncake/08.webp",
+            "width": 2000,
+            "height": 1125,
+            "alt": "8 张游戏卡｜前进、暂停、换位与回到起点等玩法",
+            "caption": "8 张游戏卡｜前进、暂停、换位与回到起点等玩法"
+          },
+          {
+            "src": "assets/img/cases/dewu-mooncake/09.webp",
+            "width": 2000,
+            "height": 1125,
+            "alt": "键盘包装展开稿｜托盘含 4 个角色位与 START GAME",
+            "caption": "键盘包装展开稿｜托盘含 4 个角色位与 START GAME"
+          },
+          {
+            "src": "assets/img/cases/dewu-mooncake/10.webp",
+            "width": 2000,
+            "height": 1125,
+            "alt": "键盘礼盒｜主 KV 盒盖、角色托盘与定制键帽",
+            "caption": "键盘礼盒｜主 KV 盒盖、角色托盘与定制键帽"
+          },
+          {
+            "src": "assets/img/cases/dewu-mooncake/11.webp",
+            "width": 2000,
+            "height": 1125,
+            "alt": "定制机械键盘｜ALL IN、∞、POIZON 与品牌口号键帽",
+            "caption": "定制机械键盘｜ALL IN、∞、POIZON 与品牌口号键帽"
+          },
+          {
+            "src": "assets/img/cases/dewu-mooncake/12.webp",
+            "width": 2000,
+            "height": 1125,
+            "alt": "键帽细节｜红色 ALL IN、心形键与印字空格键",
+            "caption": "键帽细节｜红色 ALL IN、心形键与印字空格键"
+          },
+          {
+            "src": "assets/img/cases/dewu-mooncake/13.webp",
+            "width": 2000,
+            "height": 1125,
+            "alt": "整套礼盒效果｜外盒、月饼盒、键盘盒与机械键盘",
+            "caption": "整套礼盒效果｜外盒、月饼盒、键盘盒与机械键盘"
+          },
+          {
+            "src": "assets/img/cases/dewu-mooncake/14.webp",
+            "width": 2000,
+            "height": 1125,
+            "alt": "结束页｜感谢观看，INFINITE IMPACT",
+            "caption": "结束页｜感谢观看，INFINITE IMPACT"
+          }
+        ]
+      }
+    ],
+    "heroCover": "assets/img/home-covers/dewu-mooncake.png",
+    "introLines": [
+      "在得物 8 周年与中秋双主题下，围绕品牌提供的主 KV。",
+      "把 ∞、闪电与棋盘游戏等品牌元素做成一套完整的礼盒体验。"
+    ]
+  },
+  {
+    "slug": "xiaomi-gift",
+    "category": "packaging",
+    "index": "02",
+    "title": "小米 · 新春套装",
+    "cn": "龙纹金线 / 甲辰龙年新春礼赠",
+    "en": "XIAOMI / SPRING FESTIVAL GIFT SET",
+    "client": "小米",
+    "role": "包装设计 / 视觉执行",
+    "summary": "以中国红、单线金纹与书法字形，设计小米甲辰龙年新春套装：春联、福字、五款谐音祝福红包与外包装；用烫金、留白和细金线在传统年味中保留科技品牌的克制。",
+    "intro": "春节礼赠不只是红与金。而是品牌如何在新年里说一句恰到好处的祝福。",
+    "challenge": "传统年味与小米的现代科技气质如何共存？要让龙纹、书法与五种「米」谐音祝福形成统一而有层次的套装，而不是把春联和红包简单堆在一起。",
+    "approach": "从龙戏珠提取金色单线，以中国红铺底，用书法「热爱生活」「福」和 HYPER 建立主次；红包以「米」谐音做五组祝福，外包装用大面积红与极简字标收束。图形贯穿各件物料，视觉保持统一，细节按图上标注采用烫金处理。",
+    "scope": [
+      "新春套装",
+      "春联",
+      "福字",
+      "红包系统",
+      "外包装"
+    ],
+    "facts": [
+      {
+        "label": "CLIENT",
+        "value": "小米"
+      },
+      {
+        "label": "ROLE",
+        "value": "包装设计 / 视觉执行"
+      },
+      {
+        "label": "SCOPE",
+        "value": "甲辰龙年新春套装"
+      }
+    ],
+    "featured": true,
+    "results": [
+      {
+        "value": "交付落地",
+        "label": "小米商城上线售卖"
+      },
+      {
+        "value": "品牌资产",
+        "label": "推进品牌内容传播建设"
+      },
+      {
+        "value": "热点",
+        "label": "结合节日与品牌热度"
+      }
+    ],
+    "cover": "assets/img/cases/xiaomi-gift/cover.webp",
+    "coverAspect": "2000 / 1125",
+    "coverPosition": "center 50%",
+    "story": [
+      {
+        "type": "text",
+        "index": "01",
+        "title": "把年味写进一张新的红",
+        "body": [
+          "春联由上下联与横批组成，中心以菱形福字与 HYPER 为视觉锚点；金色龙纹以单线勾画，在大面积中国红上保持轻盈与秩序。书法「热爱生活」与细字排版形成对照，红色负责情绪，金线负责节奏。",
+          "设计从龙戏珠、祥云与「成长、澎湃、真诚、热爱」等品牌语汇中抽取元素，让传统年味和现代科技气质在同一套画面里相遇。"
+        ]
+      },
+      {
+        "type": "gallery",
+        "natural": true,
+        "images": [
+          {
+            "src": "assets/img/cases/xiaomi-gift/01.webp",
+            "width": 2000,
+            "height": 1125,
+            "alt": "设计理念｜取意龙戏珠，以细线金纹和烫金保留年味",
+            "caption": "设计理念｜取意龙戏珠，以细线金纹和烫金保留年味"
+          },
+          {
+            "src": "assets/img/cases/xiaomi-gift/02.webp",
+            "width": 2000,
+            "height": 1125,
+            "alt": "成套效果｜春联、福字、红包与外包装的应用呈现",
+            "caption": "成套效果｜春联、福字、红包与外包装的应用呈现"
+          }
+        ]
+      },
+      {
+        "type": "text",
+        "index": "02",
+        "title": "红包里的「米」式祝福",
+        "body": [
+          "5 款红包以「米」字谐音展开，把祝福藏进每一张的细小文案与图形；春联、福字、红包与外包装共享同一套龙纹、书法和烫金工艺。",
+          "外包装以极简红面、甲辰龙年与 HYPER 收束，不给年味加多余装饰；整套物料以统一图形骨架和清晰层级，呈现一份有分寸的精品新春礼赠。"
+        ]
+      },
+      {
+        "type": "gallery",
+        "natural": true,
+        "images": [
+          {
+            "src": "assets/img/cases/xiaomi-gift/03.webp",
+            "width": 2000,
+            "height": 1125,
+            "alt": "物料拆解｜5 款谐音祝福红包与「热爱生活」外包装",
+            "caption": "物料拆解｜5 款谐音祝福红包与「热爱生活」外包装"
+          }
+        ]
+      }
+    ],
+    "heroCover": "assets/img/home-covers/xiaomi-gift.png",
+    "introLines": [
+      "春节礼赠不只是红与金。",
+      "而是品牌如何在新年里说一句恰到好处的祝福。"
+    ]
+  },
+  {
+    "slug": "hema-newyear",
+    "category": "packaging",
+    "index": "03",
+    "title": "盒马 · 上海限定麻将",
+    "cn": "上海城市限定 / 品牌创意周边",
+    "en": "FRESHIPPO / SHANGHAI LIMITED-EDITION MAHJONG",
+    "client": "盒马鲜生",
+    "role": "品牌周边 / 包装设计",
+    "summary": "盒马鲜生上海城市限定麻将：把盒马「∞」符号融入一筒鸟纹、筒子相连图形与汉字牌的口部结构，并以时令食物入花牌，形成一套完整的品牌创意周边。",
+    "intro": "当品牌符号进入麻将方寸之间。它不再只是标记，而成为可玩、可收藏的城市文化。",
+    "challenge": "如何让盒马的无限符号自然进入传统麻将结构，不破坏规则与牌面识别？还要让上海城市限定、生鲜品牌基因与海派情绪同时成立。",
+    "approach": "以 ∞ 为线索贯穿筒、条、万、字牌与花牌：一筒鸟身、筒子相连图形、汉字的口部都回应盒马标志；花牌以笋、西瓜、蟹、火锅等时令食物和生活意象入画；红盒、牌背、筹码与骰子统一识别。",
+    "scope": [
+      "上海城市限定",
+      "麻将礼盒",
+      "牌面系统",
+      "品牌周边"
+    ],
+    "facts": [
+      {
+        "label": "CLIENT",
+        "value": "盒马鲜生"
+      },
+      {
+        "label": "ROLE",
+        "value": "品牌周边 / 包装设计"
+      },
+      {
+        "label": "SCOPE",
+        "value": "上海城市限定 / 麻将礼盒"
+      }
+    ],
+    "featured": true,
+    "results": [
+      {
+        "value": "上海限定",
+        "label": "城市文化 × 盒马品牌基因的创意周边"
+      },
+      {
+        "value": "∞",
+        "label": "品牌传播"
+      },
+      {
+        "value": "上线销售",
+        "label": "限定周边（高价值）"
+      }
+    ],
+    "cover": "assets/img/cases/hema-newyear/cover.webp",
+    "coverAspect": "2000 / 1125",
+    "coverPosition": "center 50%",
+    "story": [
+      {
+        "type": "text",
+        "index": "01",
+        "title": "把品牌符号藏进每一张牌",
+        "body": [
+          "以盒马 LOGO 的无限符号为设计内核，把这一来自嘴巴造型的符号拆进麻将牌面：一筒的鸟身纹样、筒子牌的相连图形、汉字牌的「口」部细节，处处呼应同一条品牌语言。",
+          "牌面结构、字牌字形与品牌图形彼此克制地融合；筒子、万字、条子与花牌保持传统阅读秩序，盒马的识别则藏在每一次摸牌和出牌的细节里。"
+        ]
+      },
+      {
+        "type": "gallery",
+        "natural": true,
+        "images": [
+          {
+            "src": "assets/img/cases/hema-newyear/01.webp",
+            "width": 2000,
+            "height": 1125,
+            "alt": "牌面系统｜字牌、花牌、筒条万与四色筹码",
+            "caption": "牌面系统｜字牌、花牌、筒条万与四色筹码"
+          },
+          {
+            "src": "assets/img/cases/hema-newyear/02.webp",
+            "width": 2000,
+            "height": 1125,
+            "alt": "礼盒外观｜红色压纹、金色盒马 logo 与搭扣",
+            "caption": "礼盒外观｜红色压纹、金色盒马 logo 与搭扣"
+          },
+          {
+            "src": "assets/img/cases/hema-newyear/03.webp",
+            "width": 2000,
+            "height": 1125,
+            "alt": "字体与图形｜线描字牌与 FRESHIPPO 牌背",
+            "caption": "字体与图形｜线描字牌与 FRESHIPPO 牌背"
+          },
+          {
+            "src": "assets/img/cases/hema-newyear/04.webp",
+            "width": 2000,
+            "height": 1125,
+            "alt": "使用场景｜围牌、开盒收纳与筹码速查卡",
+            "caption": "使用场景｜围牌、开盒收纳与筹码速查卡"
+          }
+        ]
+      },
+      {
+        "type": "text",
+        "index": "02",
+        "title": "花牌：把时令食物搬进麻将",
+        "body": [
+          "花牌从春夏秋冬与梅兰菊竹的传统意象出发，转为笋、西瓜、蟹、火锅、草莓、时令蔬菜、橙与高脚杯等时令食物和生活场景，让上海城市限定与生鲜零售的品牌属性自然出现。",
+          "红盒、红背牌、四色筹码和骰子形成统一的礼盒系统；红色压纹与金色盒马 logo 带出收藏和礼赠质感，整体是一套兼具娱乐与城市记忆的品牌创意周边。"
+        ]
+      },
+      {
+        "type": "gallery",
+        "natural": true,
+        "images": [
+          {
+            "src": "assets/img/cases/hema-newyear/05.webp",
+            "width": 2000,
+            "height": 1125,
+            "alt": "细节特写｜红底牌背、白牌与红色骰子",
+            "caption": "细节特写｜红底牌背、白牌与红色骰子"
+          }
+        ]
+      }
+    ],
+    "heroCover": "assets/img/home-covers/hema-newyear.png",
+    "introLines": [
+      "当品牌符号进入麻将方寸之间。",
+      "它不再只是标记，而成为可玩、可收藏的城市文化。"
+    ]
+  },
+  {
+    "slug": "dewu-summer",
+    "category": "packaging",
+    "index": "04",
+    "title": "得物 · 不止当夏",
+    "cn": "端午主题礼盒 / 设计提案",
+    "en": "DEWU / SUMMER BEYOND",
+    "client": "得物",
+    "role": "包装设计 / 视觉延展",
+    "summary": "得物端午主题礼盒设计提案「不止当夏」：以龙舟龙头、NONO 划桨与青绿渐变为主视觉，延展到外箱、腰包盒、保温杯盒与粽子盒。",
+    "intro": "「不止当夏」不止于当下。按端午的节气与户外运动语境。把一句向前一步的品牌表达，做成一套从外箱到内盒的礼盒体验。",
+    "challenge": "同一主题要落在外箱、三类内盒与水杯、腰包选品上；既要有端午的节日识别，又要让年轻、运动、轻盈的品牌气质贯穿。",
+    "approach": "以蓝天、青山、绿水为色彩起点，用龙头、龙须、龙鳞、龙眼与 NONO 划桨建立主画面；内盒用渐变和线框延续龙鳞母题；腰包盒、水杯盒、粽子盒各自对应产品功能，外部统一、内部有层级。",
+    "scope": [
+      "主 KV 延展",
+      "礼盒设计",
+      "三类内盒",
+      "选品视觉"
+    ],
+    "facts": [
+      {
+        "label": "CLIENT",
+        "value": "得物"
+      },
+      {
+        "label": "ROLE",
+        "value": "包装设计 / 视觉延展"
+      },
+      {
+        "label": "SCOPE",
+        "value": "端午主题礼盒 / 设计提案"
+      }
+    ],
+    "featured": false,
+    "results": [
+      {
+        "value": "选品设计",
+        "label": "选品判断与 CMF 策略"
+      },
+      {
+        "value": "品牌资产",
+        "label": "提升视觉传播价值"
+      },
+      {
+        "value": "选品策略",
+        "label": "兼顾成本控制与品牌一致性"
+      }
+    ],
+    "cover": "assets/img/cases/dewu-summer/cover.webp",
+    "coverAspect": "2000 / 1125",
+    "coverPosition": "center 50%",
+    "story": [
+      {
+        "type": "text",
+        "index": "01",
+        "title": "把龙舟的动势放进礼盒",
+        "body": [
+          "端午主题礼盒「不止当夏」以蓝天、青山、绿水为色彩起点，龙头、龙须、龙鳞与龙眼构成端午识别；NONO 划桨穿行于画面，把品牌 IP 和龙舟精神放在同一个动作里。",
+          "外箱沿用手提礼盒的形式，主 KV 以放射线与青绿渐变延伸至侧面；青绿、青蓝与黄绿的色阶从插画中提取，成为内盒的统一母题。"
+        ]
+      },
+      {
+        "type": "gallery",
+        "natural": true,
+        "images": [
+          {
+            "src": "assets/img/cases/dewu-summer/01.webp",
+            "width": 2000,
+            "height": 1125,
+            "alt": "Brief｜在外箱、腰包、保温水杯、粽子之间延展端午礼意",
+            "caption": "Brief｜在外箱、腰包、保温水杯、粽子之间延展端午礼意"
+          },
+          {
+            "src": "assets/img/cases/dewu-summer/02.webp",
+            "width": 2000,
+            "height": 1125,
+            "alt": "外包装｜龙首、龙舟与 NONO 组成端午主画面",
+            "caption": "外包装｜龙首、龙舟与 NONO 组成端午主画面"
+          },
+          {
+            "src": "assets/img/cases/dewu-summer/03.webp",
+            "width": 2000,
+            "height": 1125,
+            "alt": "外盒展开稿｜主 KV 与龙鳞渐变侧边框",
+            "caption": "外盒展开稿｜主 KV 与龙鳞渐变侧边框"
+          },
+          {
+            "src": "assets/img/cases/dewu-summer/04.webp",
+            "width": 2000,
+            "height": 1125,
+            "alt": "内盒全景｜三种内盒与外盒的配套关系",
+            "caption": "内盒全景｜三种内盒与外盒的配套关系"
+          },
+          {
+            "src": "assets/img/cases/dewu-summer/05.webp",
+            "width": 2000,
+            "height": 1125,
+            "alt": "内盒展开—腰包｜放射线与青绿渐变的小盒",
+            "caption": "内盒展开—腰包｜放射线与青绿渐变的小盒"
+          }
+        ]
+      },
+      {
+        "type": "text",
+        "index": "02",
+        "title": "一只外箱，三种内盒",
+        "body": [
+          "腰包、水杯与粽子分别对应横向、窄长与近方形的三类独立内盒：每只盒都以大面积留白、线框字体和龙眼渐变组织正面，既各自独立，又能在打开外盒时形成整齐的视觉节奏。",
+          "选品部分补充运动腰包与多款水杯外观方案，以黑、灰、青绿贯穿；插画、渐变、产品渲染和包装平面使用同一套色彩，呈现一份完整的端午设计提案。"
+        ]
+      },
+      {
+        "type": "gallery",
+        "natural": true,
+        "images": [
+          {
+            "src": "assets/img/cases/dewu-summer/06.webp",
+            "width": 2000,
+            "height": 1125,
+            "alt": "选品·运动腰包｜灰色菱格纹与品牌口号织带",
+            "caption": "选品·运动腰包｜灰色菱格纹与品牌口号织带"
+          },
+          {
+            "src": "assets/img/cases/dewu-summer/07.webp",
+            "width": 2000,
+            "height": 1125,
+            "alt": "内盒展开—水杯｜窄长盒的渐变与瓶形线稿",
+            "caption": "内盒展开—水杯｜窄长盒的渐变与瓶形线稿"
+          },
+          {
+            "src": "assets/img/cases/dewu-summer/08.webp",
+            "width": 2000,
+            "height": 1125,
+            "alt": "选品·运动水杯｜黑青瓶身、提带与渐变外盒",
+            "caption": "选品·运动水杯｜黑青瓶身、提带与渐变外盒"
+          },
+          {
+            "src": "assets/img/cases/dewu-summer/09.webp",
+            "width": 2000,
+            "height": 1125,
+            "alt": "更多选项｜水杯的多配色与提环方案",
+            "caption": "更多选项｜水杯的多配色与提环方案"
+          },
+          {
+            "src": "assets/img/cases/dewu-summer/10.webp",
+            "width": 2000,
+            "height": 1125,
+            "alt": "更多选项｜水杯正面七款配色",
+            "caption": "更多选项｜水杯正面七款配色"
+          },
+          {
+            "src": "assets/img/cases/dewu-summer/11.webp",
+            "width": 2000,
+            "height": 1125,
+            "alt": "内盒展开—粽子｜龙眼渐变与粽子标识",
+            "caption": "内盒展开—粽子｜龙眼渐变与粽子标识"
+          },
+          {
+            "src": "assets/img/cases/dewu-summer/12.webp",
+            "width": 2000,
+            "height": 1125,
+            "alt": "谢谢观看｜得物端午主题礼盒",
+            "caption": "谢谢观看｜得物端午主题礼盒"
+          }
+        ]
+      }
+    ],
+    "introLines": [
+      "「不止当夏」不止于当下。",
+      "按端午的节气与户外运动语境。",
+      "把一句向前一步的品牌表达，做成一套从外箱到内盒的礼盒体验。"
+    ]
+  },
+  {
+    "slug": "ninebot-goddess",
+    "category": "packaging",
+    "index": "05",
+    "title": "NINEBOT",
+    "cn": "3.8 女神节礼盒 / 绽放",
+    "en": "SEGWAY-NINEBOT / WOMEN'S DAY GIFT SET",
+    "client": "Segway-Ninebot 九号公司",
+    "role": "包装设计 / 视觉执行",
+    "summary": "九号公司 3.8 女神节礼盒设计「绽放」：借花喻人，用青柠绿、紫、橙与奶白构成主画面，并把同一套花形语言延展到天地盖礼盒与五类选品。",
+    "intro": "借花喻人，以绽放为题。礼盒把女性力量、品牌关怀与春日色彩揉进一场可被打开的祝福。",
+    "challenge": "节日礼盒常停留在花朵与粉色符号的堆叠；需要建立更有记忆点的「绽放」图形，同时让礼盒、五类选品与品牌标识保持统一。",
+    "approach": "用五瓣花、圆润字体、夸张衬线、四角星与压纹圆拱构成主画面；天地盖盒以青柠绿压紫底；抽纸盒、纸巾盒、抱枕毯、大方杯与雨伞分别从造型、材质感和配色延展这套花形语言。",
+    "scope": [
+      "主画面",
+      "天地盖礼盒",
+      "选品设计",
+      "图案延展"
+    ],
+    "facts": [
+      {
+        "label": "CLIENT",
+        "value": "Segway-Ninebot 九号公司"
+      },
+      {
+        "label": "ROLE",
+        "value": "包装设计 / 视觉执行"
+      },
+      {
+        "label": "SCOPE",
+        "value": "3.8 女神节礼盒 / 绽放"
+      }
+    ],
+    "featured": false,
+    "results": [
+      {
+        "value": "选品设计",
+        "label": "选品判断与 ODM"
+      },
+      {
+        "value": "品牌资产",
+        "label": "增强品牌活力感"
+      },
+      {
+        "value": "视觉交付",
+        "label": "限定时间内完成视觉并交付制作文件"
+      }
+    ],
+    "cover": "assets/img/cases/ninebot-goddess/cover.webp",
+    "coverAspect": "2000 / 1125",
+    "coverPosition": "center 50%",
+    "story": [
+      {
+        "type": "text",
+        "index": "01",
+        "title": "以花喻人，以绽放为题",
+        "body": [
+          "「绽放」是女性魅力的释放，也是力量的展现。主画面把夸张衬线、手写体与细衬线英文混排，用青柠绿、紫、橙和奶白叠出春日的饱满情绪；五瓣花、四角星与圆拱成为反复出现的识别元素。",
+          "天地盖礼盒用青柠绿盒盖与紫色花形盒身形成鲜明对比，正面与侧面延续花朵图形，让礼盒在打开之前就完成一次节日的情绪表达。"
+        ]
+      },
+      {
+        "type": "gallery",
+        "natural": true,
+        "images": [
+          {
+            "src": "assets/img/cases/ninebot-goddess/01.webp",
+            "width": 2000,
+            "height": 1125,
+            "alt": "Brief｜借花喻人，以绽放为题",
+            "caption": "Brief｜借花喻人，以绽放为题"
+          },
+          {
+            "src": "assets/img/cases/ninebot-goddess/02.webp",
+            "width": 2000,
+            "height": 1125,
+            "alt": "主画面｜3.8 time，Please love yourself",
+            "caption": "主画面｜3.8 time，Please love yourself"
+          },
+          {
+            "src": "assets/img/cases/ninebot-goddess/03.webp",
+            "width": 2000,
+            "height": 1125,
+            "alt": "天地盖礼盒｜青柠绿盒盖与紫色花形盒身",
+            "caption": "天地盖礼盒｜青柠绿盒盖与紫色花形盒身"
+          },
+          {
+            "src": "assets/img/cases/ninebot-goddess/04.webp",
+            "width": 2000,
+            "height": 1125,
+            "alt": "选品设计｜章节页",
+            "caption": "选品设计｜章节页"
+          },
+          {
+            "src": "assets/img/cases/ninebot-goddess/05.webp",
+            "width": 2000,
+            "height": 1125,
+            "alt": "选品 1｜花朵型抽纸盒场景",
+            "caption": "选品 1｜花朵型抽纸盒场景"
+          }
+        ]
+      },
+      {
+        "type": "text",
+        "index": "02",
+        "title": "五类选品，同一种花形语言",
+        "body": [
+          "选品从日常用品延展：花朵型抽纸盒用亚克力、乳白色与镭射材质感，做正背两面设计；短毛绒花果纸巾盒、花形抱枕毯、780ml 大方杯与紫色折叠雨伞分别承接可爱、柔软、实用与轻盈的礼物感。",
+          "大方杯提供四种配色，杯身保留合作方标识与九号 logo 的联合呈现；不同选品以各自的材质和图案呈现，但都让花朵、星形和圆润比例继续发生作用。整套方案以统一的主题与细致的选品设计，组成一份精品礼盒提案。"
+        ]
+      },
+      {
+        "type": "gallery",
+        "natural": true,
+        "images": [
+          {
+            "src": "assets/img/cases/ninebot-goddess/06.webp",
+            "width": 2000,
+            "height": 1125,
+            "alt": "花朵型抽纸盒｜亚克力、乳白色+镭射，正背面设计",
+            "caption": "花朵型抽纸盒｜亚克力、乳白色+镭射，正背面设计"
+          },
+          {
+            "src": "assets/img/cases/ninebot-goddess/07.webp",
+            "width": 2000,
+            "height": 1125,
+            "alt": "花朵型抽纸盒｜正、背、侧三视效果",
+            "caption": "花朵型抽纸盒｜正、背、侧三视效果"
+          },
+          {
+            "src": "assets/img/cases/ninebot-goddess/08.webp",
+            "width": 2000,
+            "height": 1125,
+            "alt": "选品 2｜可爱花果纸巾盒与礼盒",
+            "caption": "选品 2｜可爱花果纸巾盒与礼盒"
+          },
+          {
+            "src": "assets/img/cases/ninebot-goddess/09.webp",
+            "width": 2000,
+            "height": 1125,
+            "alt": "可爱花果纸巾盒｜短毛绒+PP棉，总高 350mm",
+            "caption": "可爱花果纸巾盒｜短毛绒+PP棉，总高 350mm"
+          },
+          {
+            "src": "assets/img/cases/ninebot-goddess/10.webp",
+            "width": 2000,
+            "height": 1125,
+            "alt": "选品 3｜抱枕毯与礼盒",
+            "caption": "选品 3｜抱枕毯与礼盒"
+          },
+          {
+            "src": "assets/img/cases/ninebot-goddess/11.webp",
+            "width": 2000,
+            "height": 1125,
+            "alt": "抱枕毯｜靠枕 35cm，毛毯 100×170cm",
+            "caption": "抱枕毯｜靠枕 35cm，毛毯 100×170cm"
+          },
+          {
+            "src": "assets/img/cases/ninebot-goddess/12.webp",
+            "width": 2000,
+            "height": 1125,
+            "alt": "抱枕毯实物｜花形靠枕与折叠毛毯",
+            "caption": "抱枕毯实物｜花形靠枕与折叠毛毯"
+          },
+          {
+            "src": "assets/img/cases/ninebot-goddess/13.webp",
+            "width": 2000,
+            "height": 1125,
+            "alt": "选品 4｜大方杯：780ml、可全身拆卸清洗",
+            "caption": "选品 4｜大方杯：780ml、可全身拆卸清洗"
+          },
+          {
+            "src": "assets/img/cases/ninebot-goddess/14.webp",
+            "width": 2000,
+            "height": 1125,
+            "alt": "大方杯四色｜栀子白、蔻梢绿、海天霞、玄玉黑",
+            "caption": "大方杯四色｜栀子白、蔻梢绿、海天霞、玄玉黑"
+          },
+          {
+            "src": "assets/img/cases/ninebot-goddess/15.webp",
+            "width": 2000,
+            "height": 1125,
+            "alt": "选品 5｜雨伞设计画面与紫色折叠伞",
+            "caption": "选品 5｜雨伞设计画面与紫色折叠伞"
+          },
+          {
+            "src": "assets/img/cases/ninebot-goddess/16.webp",
+            "width": 2000,
+            "height": 1125,
+            "alt": "谢谢观看",
+            "caption": "谢谢观看"
+          }
+        ]
+      }
+    ],
+    "introLines": [
+      "借花喻人，以绽放为题。",
+      "礼盒把女性力量、品牌关怀与春日色彩揉进一场可被打开的祝福。"
+    ]
+  },
+  {
+    "slug": "moonton-10th",
+    "category": "packaging",
+    "index": "06",
+    "title": "MOONTON 10TH",
+    "cn": "瞳心共赏 · 十年月光 / 中秋礼盒",
+    "en": "MOONTON / MID-AUTUMN GIFT SET",
+    "client": "沐瞳科技 MOONTON",
+    "role": "包装设计 / 视觉延展",
+    "summary": "沐瞳科技十周年中秋礼盒「瞳心共赏 · 十年月光」：以蓝绿光柱、月环与旋涡品牌标识为核心，延展到四款角色月饼盒、行李箱、运输箱与旅行袋。",
+    "intro": "十年月光，共赏一轮。把沐瞳的游戏角色与十周年叙事装进中秋礼盒，让品牌与玩家在节日里同频。",
+    "challenge": "要同时承载十周年纪念与中秋礼赠，既要保留游戏角色的风格化表达，也要让包装、箱体与旅行选品形成统一的品牌仪式感。",
+    "approach": "以深蓝、青绿与黄色渐变的放射光柱塑造月光想象，把月、圆环、旋涡与 MOONTON 标识联动；四位游戏角色从手机屏幕中走出，贯穿月饼盒与包装系统。橙黄包边、蓝绿主画面延伸到行李箱与旅行袋。",
+    "scope": [
+      "主画面",
+      "中秋礼盒",
+      "角色月饼盒",
+      "行李箱",
+      "旅行袋"
+    ],
+    "facts": [
+      {
+        "label": "CLIENT",
+        "value": "沐瞳科技 MOONTON"
+      },
+      {
+        "label": "ROLE",
+        "value": "包装设计 / 视觉延展"
+      },
+      {
+        "label": "SCOPE",
+        "value": "十周年中秋礼盒"
+      }
+    ],
+    "featured": false,
+    "results": [
+      {
+        "value": "视觉交付",
+        "label": "从月饼卷到包装，再卷到创意"
+      },
+      {
+        "value": "品牌资产",
+        "label": "沐瞳科技十周年 · 瞳心共赏"
+      },
+      {
+        "value": "选品设计",
+        "label": "选品设计与品牌表达方向一致"
+      }
+    ],
+    "cover": "assets/img/cases/moonton-10th/cover.webp",
+    "coverAspect": "2000 / 1125",
+    "coverPosition": "center 50%",
+    "story": [
+      {
+        "type": "text",
+        "index": "01",
+        "title": "把十年月光装进礼盒",
+        "body": [
+          "沐瞳科技十周年之际，中秋礼盒以「瞳心共赏 · 十年月光」为主题，副标「共赏月光 拉近你我」。品牌旋涡圆标被延展成月环与放射光柱，深蓝、青绿与黄色渐变建立清亮而有叙事感的夜色。",
+          "主画面里，四位游戏角色从手机屏幕中走出，被卡通双手托起；角色来自沐瞳游戏 IP，画面没有补写未经确认的角色名或游戏名。"
+        ]
+      },
+      {
+        "type": "gallery",
+        "natural": true,
+        "images": [
+          {
+            "src": "assets/img/cases/moonton-10th/01.webp",
+            "width": 2000,
+            "height": 1125,
+            "alt": "Brief｜共赏月光，拉近你我",
+            "caption": "Brief｜共赏月光，拉近你我"
+          },
+          {
+            "src": "assets/img/cases/moonton-10th/02.webp",
+            "width": 2000,
+            "height": 1125,
+            "alt": "主画面｜双手托起手机与四位游戏角色",
+            "caption": "主画面｜双手托起手机与四位游戏角色"
+          },
+          {
+            "src": "assets/img/cases/moonton-10th/03.webp",
+            "width": 2000,
+            "height": 1125,
+            "alt": "月饼包装盒｜橙金包边的「简约游戏盒」",
+            "caption": "月饼包装盒｜橙金包边的「简约游戏盒」"
+          },
+          {
+            "src": "assets/img/cases/moonton-10th/04.webp",
+            "width": 2000,
+            "height": 1125,
+            "alt": "独立月饼盒与月饼｜四款角色画面、旋涡纹月饼",
+            "caption": "独立月饼盒与月饼｜四款角色画面、旋涡纹月饼"
+          }
+        ]
+      },
+      {
+        "type": "text",
+        "index": "02",
+        "title": "从月饼盒到旅行箱的节日系统",
+        "body": [
+          "外盒采用橙黄包边与蓝绿主画面的对比，盒内四款独立月饼盒分别印上角色插画；四枚月饼与独立袋装共同形成完整的开盒体验。",
+          "选品延展把主画面带到黄色行李箱、牛皮纸运输箱与浅蓝旅行袋：运输箱印有「20/24」与沐瞳科技中秋礼盒字样，旅行袋和吊牌延续月环与角色线稿。盒型、平面、产品与材质感触觉都围绕同一个月光主题展开。"
+        ]
+      },
+      {
+        "type": "gallery",
+        "natural": true,
+        "images": [
+          {
+            "src": "assets/img/cases/moonton-10th/05.webp",
+            "width": 2000,
+            "height": 1125,
+            "alt": "整套效果｜外盒、四只独立盒与四枚月饼",
+            "caption": "整套效果｜外盒、四只独立盒与四枚月饼"
+          },
+          {
+            "src": "assets/img/cases/moonton-10th/06.webp",
+            "width": 2000,
+            "height": 1125,
+            "alt": "选品延展｜黄色行李箱与蓝色主画面吊牌",
+            "caption": "选品延展｜黄色行李箱与蓝色主画面吊牌"
+          },
+          {
+            "src": "assets/img/cases/moonton-10th/07.webp",
+            "width": 2000,
+            "height": 1125,
+            "alt": "行李箱运输盒｜牛皮色纸箱与「20/24 沐瞳科技 中秋礼盒」",
+            "caption": "行李箱运输盒｜牛皮色纸箱与「20/24 沐瞳科技 中秋礼盒」"
+          },
+          {
+            "src": "assets/img/cases/moonton-10th/08.webp",
+            "width": 2000,
+            "height": 1125,
+            "alt": "选品延展｜浅蓝旅行袋三件套与角色线稿",
+            "caption": "选品延展｜浅蓝旅行袋三件套与角色线稿"
+          },
+          {
+            "src": "assets/img/cases/moonton-10th/09.webp",
+            "width": 2000,
+            "height": 1125,
+            "alt": "礼盒与旅行袋｜蓝色选品上盒效果",
+            "caption": "礼盒与旅行袋｜蓝色选品上盒效果"
+          },
+          {
+            "src": "assets/img/cases/moonton-10th/10.webp",
+            "width": 2000,
+            "height": 1125,
+            "alt": "谢谢观看",
+            "caption": "谢谢观看"
+          }
+        ]
+      }
+    ],
+    "introLines": [
+      "十年月光，共赏一轮。",
+      "把沐瞳的游戏角色与十周年叙事装进中秋礼盒，让品牌与玩家在节日里同频。"
+    ]
+  },
+  {
+    "slug": "hema-aged",
+    "category": "packaging",
+    "index": "07",
+    "title": "盒马 · 年陈礼",
+    "cn": "一年香 / 三年醇 / 五年陈 · 入职纪念礼",
+    "en": "FRESHIPPO / ANNIVERSARY GIFTS",
+    "client": "盒马自营",
+    "role": "礼品与包装设计 / 视觉延展",
+    "summary": "盒马自营年陈礼：以酒的发酵层次命名 1／3／5 年司龄，围绕「融入、无限、多元」设计徽章、手绳、戒指、年陈介绍卡与徽章小包装。",
+    "intro": "「在盒马，每个同学有两个生日」。从入职纪念日出发，用酒的发酵层次记录人与品牌共同生长的时间。",
+    "challenge": "1／3／5 年要有整体性和风格一致性，又要让单品独立；礼品要中性、精致、有文化与品质感，还要与普通商业周边拉开距离。",
+    "approach": "以「一年香、三年醇、五年陈」建立三层叙事：1 年徽章融入幼年河马、酒杯与数字 1；3 年手绳以莫比乌斯环喻无限可能；5 年戒指用多边形与∞缠绕，表达拥抱多元。青蓝、深蓝、洋红、米白与金色贯穿，介绍卡与徽章包装延续同一图形。",
+    "scope": [
+      "年陈礼概念",
+      "徽章",
+      "手绳",
+      "戒指",
+      "年陈介绍卡",
+      "徽章包装"
+    ],
+    "facts": [
+      {
+        "label": "CLIENT",
+        "value": "盒马自营"
+      },
+      {
+        "label": "ROLE",
+        "value": "礼品与包装设计 / 视觉延展"
+      },
+      {
+        "label": "SCOPE",
+        "value": "入职 1 / 3 / 5 年年陈礼"
+      }
+    ],
+    "featured": false,
+    "results": [
+      {
+        "value": "情感项目",
+        "label": "与普通商业周边形成区分"
+      },
+      {
+        "value": "包装延续",
+        "label": "不同司龄的设计"
+      },
+      {
+        "value": "品牌理念",
+        "label": "打造品牌内部的仪式感"
+      }
+    ],
+    "cover": "assets/img/cases/hema-aged/cover.webp",
+    "coverAspect": "2000 / 1125",
+    "coverPosition": "center 50%",
+    "story": [
+      {
+        "type": "text",
+        "index": "01",
+        "title": "把司龄，酿成一份礼物",
+        "body": [
+          "「一年香、三年醇、五年陈」——盒马把酒的发酵层次套进员工的入职纪念日：1 年叫「融入」，3 年叫「无限」，5 年叫「多元」。每一份礼品都对应一个阶段，也保留独立的性格。",
+          "一年徽章把幼年河马、数字 1 与酒杯融成小徽记；三年手绳用黑色编织绳和银色莫比乌斯环扣表达无限可能；五年戒指以多边形和无限符号缠绕，让时间变成可佩戴的符号。"
+        ]
+      },
+      {
+        "type": "gallery",
+        "natural": true,
+        "images": [
+          {
+            "src": "assets/img/cases/hema-aged/01.webp",
+            "width": 2000,
+            "height": 1125,
+            "alt": "Brief｜用酒的发酵层次，记下入职 1 / 3 / 5 年",
+            "caption": "Brief｜用酒的发酵层次，记下入职 1 / 3 / 5 年"
+          },
+          {
+            "src": "assets/img/cases/hema-aged/02.webp",
+            "width": 2000,
+            "height": 1125,
+            "alt": "一年香｜幼年盒马 + 数字 1 + 酒，徽章字样「融入」",
+            "caption": "一年香｜幼年盒马 + 数字 1 + 酒，徽章字样「融入」"
+          },
+          {
+            "src": "assets/img/cases/hema-aged/03.webp",
+            "width": 2000,
+            "height": 1125,
+            "alt": "一年香徽章｜一周年纪念、因爱而相信、酒香四溢",
+            "caption": "一年香徽章｜一周年纪念、因爱而相信、酒香四溢"
+          },
+          {
+            "src": "assets/img/cases/hema-aged/04.webp",
+            "width": 2000,
+            "height": 1125,
+            "alt": "徽章色稿｜烤漆款与流沙款",
+            "caption": "徽章色稿｜烤漆款与流沙款"
+          },
+          {
+            "src": "assets/img/cases/hema-aged/05.webp",
+            "width": 2000,
+            "height": 1125,
+            "alt": "徽章色彩｜青蓝、深蓝、洋红、米白与金",
+            "caption": "徽章色彩｜青蓝、深蓝、洋红、米白与金"
+          },
+          {
+            "src": "assets/img/cases/hema-aged/06.webp",
+            "width": 2000,
+            "height": 1125,
+            "alt": "一年香包装｜ONE YEAR 蓝盒与内卡",
+            "caption": "一年香包装｜ONE YEAR 蓝盒与内卡"
+          },
+          {
+            "src": "assets/img/cases/hema-aged/07.webp",
+            "width": 2000,
+            "height": 1125,
+            "alt": "徽章包装展开｜正面 ONE YEAR 与侧边寄语",
+            "caption": "徽章包装展开｜正面 ONE YEAR 与侧边寄语"
+          },
+          {
+            "src": "assets/img/cases/hema-aged/08.webp",
+            "width": 2000,
+            "height": 1125,
+            "alt": "一年香年陈介绍卡｜正反面与「因爱而相信」",
+            "caption": "一年香年陈介绍卡｜正反面与「因爱而相信」"
+          }
+        ]
+      },
+      {
+        "type": "text",
+        "index": "02",
+        "title": "用一年、三年、五年，讲一个「愈发酵香」的故事",
+        "body": [
+          "徽章有烤漆款与流沙款两版，并以青蓝、深蓝、洋红与米白建立色彩秩序；1 年徽章包装上的 ONE YEAR、星点与酒液波纹呼应“发酵”主题。",
+          "三张年陈介绍卡分别采用「因爱而相信」「因爱而坚定」「因爱而美好」的文案与不同图形，正反面延续年轮、水滴、波浪和河马 IP。礼盒、手绳、戒指、介绍卡与徽章包装从图形到色彩相互呼应，以精品礼赠的精度处理品牌内部的仪式感。"
+        ]
+      },
+      {
+        "type": "gallery",
+        "natural": true,
+        "images": [
+          {
+            "src": "assets/img/cases/hema-aged/09.webp",
+            "width": 2000,
+            "height": 1125,
+            "alt": "三年醇年陈介绍卡｜由外而内，酒味醇厚",
+            "caption": "三年醇年陈介绍卡｜由外而内，酒味醇厚"
+          },
+          {
+            "src": "assets/img/cases/hema-aged/10.webp",
+            "width": 2000,
+            "height": 1125,
+            "alt": "三年醇手绳｜莫比乌斯环，寓意无限可能",
+            "caption": "三年醇手绳｜莫比乌斯环，寓意无限可能"
+          },
+          {
+            "src": "assets/img/cases/hema-aged/11.webp",
+            "width": 2000,
+            "height": 1125,
+            "alt": "三年醇手绳成品｜黑色编织绳与银色无限扣",
+            "caption": "三年醇手绳成品｜黑色编织绳与银色无限扣"
+          },
+          {
+            "src": "assets/img/cases/hema-aged/12.webp",
+            "width": 2000,
+            "height": 1125,
+            "alt": "五年陈年陈介绍卡｜因爱而美好",
+            "caption": "五年陈年陈介绍卡｜因爱而美好"
+          },
+          {
+            "src": "assets/img/cases/hema-aged/13.webp",
+            "width": 2000,
+            "height": 1125,
+            "alt": "五年陈戒指｜多边形与无限符号缠绕，拥抱多元",
+            "caption": "五年陈戒指｜多边形与无限符号缠绕，拥抱多元"
+          },
+          {
+            "src": "assets/img/cases/hema-aged/14.webp",
+            "width": 2000,
+            "height": 1125,
+            "alt": "五年陈戒指成品｜银与玫瑰金双带镶石",
+            "caption": "五年陈戒指成品｜银与玫瑰金双带镶石"
+          },
+          {
+            "src": "assets/img/cases/hema-aged/15.webp",
+            "width": 2000,
+            "height": 1125,
+            "alt": "谢谢观看｜尾页署名 DESIGN BY 礼何科技（上海）有限公司",
+            "caption": "谢谢观看｜尾页署名 DESIGN BY 礼何科技（上海）有限公司"
+          }
+        ]
+      }
+    ],
+    "introLines": [
+      "「在盒马，每个同学有两个生日」。",
+      "从入职纪念日出发，用酒的发酵层次记录人与品牌共同生长的时间。"
+    ]
+  },
+  {
+    "slug": "dewu-breeze",
+    "category": "packaging",
+    "index": "08",
+    "title": "得物 · 有风的夏天",
+    "cn": "端午礼盒 / 选品全案",
+    "en": "DEWU / SUMMER WITH WINDY",
+    "client": "得物",
+    "role": "包装设计 / 视觉延展",
+    "summary": "得物端午礼盒「有风的夏天」选品全案：从主 KV 提取青绿到浅黄的渐变、山形与扇弧，延展到手提外箱、背包、风扇、粽子三种内盒与香氛卡。",
+    "intro": "一阵风、一条河、一次夏日出走。以「有风的夏天」为题，把端午礼盒做成一份可以直接拎走的夏日提案。",
+    "challenge": "外盒、内盒、选品、说明书与香氛卡都要共享同一套夏日色彩和图形语言；还要兼顾手提、分类收纳与品牌识别，在简单中保持精致的质感。",
+    "approach": "从主 KV 提取青绿、浅黄、青蓝的色阶与山形、扇弧、粽子三角、色块四类图形；外盒用渐变山峦与 NONO 划船主画面，内盒用大留白与线框排版，背包、风扇与粽子以统一色彩串联。",
+    "scope": [
+      "包装系统",
+      "三类内盒",
+      "选品视觉",
+      "香氛卡",
+      "说明书"
+    ],
+    "facts": [
+      {
+        "label": "CLIENT",
+        "value": "得物"
+      },
+      {
+        "label": "ROLE",
+        "value": "包装设计 / 视觉延展"
+      },
+      {
+        "label": "SCOPE",
+        "value": "端午礼盒 / 选品全案"
+      }
+    ],
+    "featured": false,
+    "results": [
+      {
+        "value": "选品设计",
+        "label": "选品全案"
+      },
+      {
+        "value": "品牌资产",
+        "label": "保持品牌传播理念一致"
+      },
+      {
+        "value": "视觉交付",
+        "label": "选品定制落地"
+      }
+    ],
+    "cover": "assets/img/cases/dewu-breeze/cover.webp",
+    "coverAspect": "2000 / 1125",
+    "coverPosition": "center 50%",
+    "story": [
+      {
+        "type": "text",
+        "index": "01",
+        "title": "把一阵风，装进夏天的礼盒",
+        "body": [
+          "得物端午礼盒「有风的夏天」以 NONO 坐船划桨、青绿群山与河面为主画面。青绿、浅黄与青蓝的渐变从主 KV 的山水与光线中提取，延伸到整个包装系统。",
+          "山形、扇弧、粽子三角与色块被简化为四类辅助图形；盒面上用黑字、英文细字和大面积留白形成轻盈的夏日呼吸感，外部提手孔与翻盖盒把户外手提的场景直接放进结构。"
+        ]
+      },
+      {
+        "type": "gallery",
+        "natural": true,
+        "images": [
+          {
+            "src": "assets/img/cases/dewu-breeze/01.webp",
+            "width": 2000,
+            "height": 1125,
+            "alt": "Brief｜手提外箱 × 背包 × 风扇 × 粽子 6 个",
+            "caption": "Brief｜手提外箱 × 背包 × 风扇 × 粽子 6 个"
+          },
+          {
+            "src": "assets/img/cases/dewu-breeze/02.webp",
+            "width": 2000,
+            "height": 1125,
+            "alt": "包装设计｜从主 KV 取值，青绿到浅黄的渐变过渡",
+            "caption": "包装设计｜从主 KV 取值，青绿到浅黄的渐变过渡"
+          },
+          {
+            "src": "assets/img/cases/dewu-breeze/03.webp",
+            "width": 2000,
+            "height": 1125,
+            "alt": "元素创作｜色块、山形、扇弧、粽子三角与外盒展开",
+            "caption": "元素创作｜色块、山形、扇弧、粽子三角与外盒展开"
+          },
+          {
+            "src": "assets/img/cases/dewu-breeze/04.webp",
+            "width": 2000,
+            "height": 1125,
+            "alt": "外盒｜手提孔、主 KV 与「背包/风扇/粽」三分区",
+            "caption": "外盒｜手提孔、主 KV 与「背包/风扇/粽」三分区"
+          },
+          {
+            "src": "assets/img/cases/dewu-breeze/05.webp",
+            "width": 2000,
+            "height": 1125,
+            "alt": "独立内盒·背包｜渐变盒面与极致黑双肩包",
+            "caption": "独立内盒·背包｜渐变盒面与极致黑双肩包"
+          },
+          {
+            "src": "assets/img/cases/dewu-breeze/06.webp",
+            "width": 2000,
+            "height": 1125,
+            "alt": "选品·户外背包｜15L、轻量耐磨，得物刺绣标",
+            "caption": "选品·户外背包｜15L、轻量耐磨，得物刺绣标"
+          }
+        ]
+      },
+      {
+        "type": "text",
+        "index": "02",
+        "title": "背包、风扇与粽子，各自有位置",
+        "body": [
+          "外盒内部分为背包、风扇、粽子三个区域：背包方盒用渐变与黑字呈现，粽子长盒以 ZONGZI 三角与层叠色块回应，风扇盒用长线条与扇弧语言区别大小与形状。",
+          "说明书与香氛卡延续同一组颜色和图形：三款香氛卡分别使用 NONO 头像、叶片与粽子形。整套设计让端午从传统文化变成一场有风的夏日出门。"
+        ]
+      },
+      {
+        "type": "gallery",
+        "natural": true,
+        "images": [
+          {
+            "src": "assets/img/cases/dewu-breeze/07.webp",
+            "width": 2000,
+            "height": 1125,
+            "alt": "独立内盒·粽子｜ZONGZI 三角渐变",
+            "caption": "独立内盒·粽子｜ZONGZI 三角渐变"
+          },
+          {
+            "src": "assets/img/cases/dewu-breeze/08.webp",
+            "width": 2000,
+            "height": 1125,
+            "alt": "选品·手持/桌面风扇｜青色扇面与抽屉盒包装",
+            "caption": "选品·手持/桌面风扇｜青色扇面与抽屉盒包装"
+          },
+          {
+            "src": "assets/img/cases/dewu-breeze/09.webp",
+            "width": 2000,
+            "height": 1125,
+            "alt": "香氛卡｜NONO 头像、叶片与粽子形三款",
+            "caption": "香氛卡｜NONO 头像、叶片与粽子形三款"
+          },
+          {
+            "src": "assets/img/cases/dewu-breeze/10.webp",
+            "width": 2000,
+            "height": 1125,
+            "alt": "包装平面图｜背包、粽子、风扇的展开刀版",
+            "caption": "包装平面图｜背包、粽子、风扇的展开刀版"
+          },
+          {
+            "src": "assets/img/cases/dewu-breeze/11.webp",
+            "width": 2000,
+            "height": 1125,
+            "alt": "产品说明书｜封面主 KV 与三件选品规格页",
+            "caption": "产品说明书｜封面主 KV 与三件选品规格页"
+          },
+          {
+            "src": "assets/img/cases/dewu-breeze/12.webp",
+            "width": 2000,
+            "height": 1125,
+            "alt": "整套礼品｜外盒、背包、风扇、粽子与内盒",
+            "caption": "整套礼品｜外盒、背包、风扇、粽子与内盒"
+          },
+          {
+            "src": "assets/img/cases/dewu-breeze/13.webp",
+            "width": 2000,
+            "height": 1125,
+            "alt": "谢谢观看｜内部限定 端午礼盒",
+            "caption": "谢谢观看｜内部限定 端午礼盒"
+          },
+          {
+            "src": "assets/img/cases/dewu-breeze/14.webp",
+            "width": 2000,
+            "height": 1125,
+            "alt": "选品设计｜章节页",
+            "caption": "选品设计｜章节页"
+          }
+        ]
+      }
+    ],
+    "introLines": [
+      "一阵风、一条河、一次夏日出走。",
+      "以「有风的夏天」为题，把端午礼盒做成一份可以直接拎走的夏日提案。"
+    ]
+  },
+  {
+    "slug": "zigong-ip",
+    "category": "branding",
+    "index": "01",
+    "title": "AOAO",
+    "cn": "小灯龙 AOAO / 自贡恐龙主题 IP 设计提案",
+    "en": "AOAO / ZIGONG DINO IP",
+    "client": "自贡恐龙主题 IP",
+    "role": "IP 形象设计 / 视觉延展",
+    "summary": "以自贡太白华阳龙、灯会与井盐文化为灵感的小灯龙 AOAO：从三视图、8 款表情到井盐袋、盖碗茶、麻将与滑雪板，用一只暖黄小恐龙串起城市文化 IP 提案。",
+    "intro": "一只从自贡的恐龙、灯会与盐井里长出来的小恐龙。如何把城市文化讲得轻、软、可亲近？",
+    "challenge": "自贡有恐龙、灯会、井盐三条文化线索，但要让它们成为一个有性格的 IP，而不是素材拼贴；角色要可识别、可延展，还要适配不同文创品类的形体与场景。",
+    "approach": "以「人们认知中的恐龙叫声」为名，以太白华阳龙为基础萌化；用幼态比例、明黄连帽、大眼、小角与长尾建立记忆点；再让角色进入井盐袋、盖碗茶、麻将、滑雪板等场景，用一致的圆润造型与黄橙主色延伸系列。",
+    "scope": [
+      "IP 设定",
+      "三视图与表情",
+      "标志",
+      "色彩延展",
+      "文创应用"
+    ],
+    "facts": [
+      {
+        "label": "CLIENT",
+        "value": "自贡恐龙主题 IP"
+      },
+      {
+        "label": "ROLE",
+        "value": "IP 形象设计 / 视觉延展"
+      },
+      {
+        "label": "SCOPE",
+        "value": "小灯龙 AOAO / 城市文化 IP"
+      }
+    ],
+    "featured": false,
+    "results": [
+      {
+        "value": "IP设计",
+        "label": "AOAO 城市文化 IP 提案"
+      },
+      {
+        "value": "文创场景",
+        "label": "井盐、盖碗茶、麻将、滑雪"
+      },
+      {
+        "value": "角色规范",
+        "label": "2D 线稿与 3D 造型"
+      }
+    ],
+    "cover": "assets/img/cases/zigong-ip/cover.webp",
+    "coverAspect": "2000 / 1125",
+    "coverPosition": "center 50%",
+    "story": [
+      {
+        "type": "text",
+        "index": "01",
+        "title": "从自贡文化里长出的角色",
+        "body": [
+          "AOAO 的灵感来自三条线索：太白华阳龙的肩部棘刺、自贡灯会的热闹光影，以及井盐劳作时托起盐袋的双手。名字取自人们印象里的恐龙叫声，角色被设定为「四川自贡土生的幺弟」。",
+          "设计保留了恐龙的长尾、小角与背棘，用宽圆脸、大眼、腮红与小短手把凶猛转成亲和；明黄连帽、橙红与藏蓝形成主色。白描三视图、3D 三视图与 8 款表情，让角色从静态形象变成可以表达情绪的伙伴。"
+        ]
+      },
+      {
+        "type": "gallery",
+        "natural": true,
+        "images": [
+          {
+            "src": "assets/img/cases/zigong-ip/01.webp",
+            "width": 2000,
+            "height": 1125,
+            "alt": "小灯龙 AOAO：一只从自贡盐、灯与恐龙里长出来的城市小恐龙。",
+            "caption": "小灯龙 AOAO：一只从自贡盐、灯与恐龙里长出来的城市小恐龙。"
+          },
+          {
+            "src": "assets/img/cases/zigong-ip/02.webp",
+            "width": 2000,
+            "height": 1125,
+            "alt": "灵感三源：太白华阳龙、自贡灯会、传统井盐劳作。",
+            "caption": "灵感三源：太白华阳龙、自贡灯会、传统井盐劳作。"
+          },
+          {
+            "src": "assets/img/cases/zigong-ip/03.webp",
+            "width": 2000,
+            "height": 1125,
+            "alt": "从白描三视图定下角色比例与背棘。",
+            "caption": "从白描三视图定下角色比例与背棘。"
+          },
+          {
+            "src": "assets/img/cases/zigong-ip/04.webp",
+            "width": 2000,
+            "height": 1125,
+            "alt": "红衫奔跑三视图：把角色放进城市日常的动作。",
+            "caption": "红衫奔跑三视图：把角色放进城市日常的动作。"
+          },
+          {
+            "src": "assets/img/cases/zigong-ip/05.webp",
+            "width": 2000,
+            "height": 1125,
+            "alt": "第一形象 AOAO；未来再延展西蜀鳄、放射纹蛇颈龟等伴生动物。」（「未来",
+            "caption": "第一形象 AOAO；未来再延展西蜀鳄、放射纹蛇颈龟等伴生动物。」（「未来"
+          },
+          {
+            "src": "assets/img/cases/zigong-ip/06.webp",
+            "width": 2000,
+            "height": 1125,
+            "alt": "8 款表情延展，让 IP 有了情绪。",
+            "caption": "8 款表情延展，让 IP 有了情绪。"
+          },
+          {
+            "src": "assets/img/cases/zigong-ip/07.webp",
+            "width": 2000,
+            "height": 1125,
+            "alt": "标志线稿、反白与黄红渐变的应用规范。",
+            "caption": "标志线稿、反白与黄红渐变的应用规范。"
+          }
+        ]
+      },
+      {
+        "type": "text",
+        "index": "02",
+        "title": "让角色进入城市日常",
+        "body": [
+          "AOAO 的造型跟着场景换装：井盐款穿「四川自贡 井盐 WELL SALT」T 恤、手持盐袋；盖碗茶款从橙红茶杯里探出头；麻将款坐上绿色「發」牌。",
+          "应用从井盐袋、茶具、麻将牌延伸到雪板与文创，标志以线稿、反白和黄橙渐变形成规范。整个项目以角色为核心，呈现一套既有地方文化依据、又有年轻表情的恐龙主题 IP 提案。"
+        ]
+      },
+      {
+        "type": "gallery",
+        "natural": true,
+        "images": [
+          {
+            "src": "assets/img/cases/zigong-ip/08.webp",
+            "width": 2000,
+            "height": 1125,
+            "alt": "井盐袋：把盐都故事装进包装主视觉。",
+            "caption": "井盐袋：把盐都故事装进包装主视觉。"
+          },
+          {
+            "src": "assets/img/cases/zigong-ip/09.webp",
+            "width": 2000,
+            "height": 1125,
+            "alt": "WELL SALT 井盐袋的正反面与 AOAO 的窗景。",
+            "caption": "WELL SALT 井盐袋的正反面与 AOAO 的窗景。"
+          },
+          {
+            "src": "assets/img/cases/zigong-ip/10.webp",
+            "width": 2000,
+            "height": 1125,
+            "alt": "盖碗茶 AOAO：茶汤漩涡里的城市下午茶。",
+            "caption": "盖碗茶 AOAO：茶汤漩涡里的城市下午茶。"
+          },
+          {
+            "src": "assets/img/cases/zigong-ip/11.webp",
+            "width": 2000,
+            "height": 1125,
+            "alt": "盖碗茶三视角；杯盖写 AOAO Zigong, Sichuan。",
+            "caption": "盖碗茶三视角；杯盖写 AOAO Zigong, Sichuan。"
+          },
+          {
+            "src": "assets/img/cases/zigong-ip/12.webp",
+            "width": 2000,
+            "height": 1125,
+            "alt": "茶具延展：礼盒、茶碗、杯盖和杯托。",
+            "caption": "茶具延展：礼盒、茶碗、杯盖和杯托。"
+          },
+          {
+            "src": "assets/img/cases/zigong-ip/13.webp",
+            "width": 2000,
+            "height": 1125,
+            "alt": "大发 AOAO：坐到「發」牌上的麻将彩头。",
+            "caption": "大发 AOAO：坐到「發」牌上的麻将彩头。"
+          },
+          {
+            "src": "assets/img/cases/zigong-ip/14.webp",
+            "width": 2000,
+            "height": 1125,
+            "alt": "AOAO 大发麻将牌面系统。",
+            "caption": "AOAO 大发麻将牌面系统。"
+          },
+          {
+            "src": "assets/img/cases/zigong-ip/15.webp",
+            "width": 2000,
+            "height": 1125,
+            "alt": "滑雪 AOAO：从城市日常走到雪场。",
+            "caption": "滑雪 AOAO：从城市日常走到雪场。"
+          },
+          {
+            "src": "assets/img/cases/zigong-ip/16.webp",
+            "width": 2000,
+            "height": 1125,
+            "alt": "AOAO 滑雪板与滑雪装备应用。",
+            "caption": "AOAO 滑雪板与滑雪装备应用。"
+          },
+          {
+            "src": "assets/img/cases/zigong-ip/17.webp",
+            "width": 2000,
+            "height": 1125,
+            "alt": "收束：具象化产品 IP 形象设计提案。",
+            "caption": "收束：具象化产品 IP 形象设计提案。"
+          }
+        ]
+      }
+    ],
+    "introLines": [
+      "一只从自贡的恐龙、灯会与盐井里长出来的小恐龙。",
+      "如何把城市文化讲得轻、软、可亲近？"
+    ]
+  },
+  {
+    "slug": "funny-art",
+    "category": "branding",
+    "index": "02",
+    "title": "FUNNY ART",
+    "cn": "绘有趣美术 / 儿童美术教育品牌识别",
+    "en": "FUNNY ART / BRAND IDENTITY",
+    "client": "绘有趣美术",
+    "role": "品牌视觉 / 全案设计",
+    "summary": "绘有趣美术品牌视觉识别：以调色盘星球、画笔星环与彩色圆点为核心，从标志制图、Funny Blue 色彩系统延展到文化衫、围裙、招生海报、物料与门店效果。",
+    "intro": "「超有趣绘画 × 就在绘有趣」。以一颗会发光的调色盘星球，把儿童美术的趣味与专业同时画出来。",
+    "challenge": "儿童美育品牌既要亲切、有想象力，也要让家长感到专业可信。需要让调色盘、画笔与「有趣」的名字，变成一个简单、可延展的视觉符号。",
+    "approach": "把调色盘变成星球、画笔变成星环，点线面构成标志；以 Funny Blue 为主色，搭配黄、粉、紫、薄荷绿、橙与灰的辅助色；用彩色圆点做辅助图形，把标志、字体和颜色带进课堂围裙、招生海报、信封、纸杯与门店。",
+    "scope": [
+      "品牌标志",
+      "制图规范",
+      "色彩系统",
+      "应用物料",
+      "空间效果"
+    ],
+    "facts": [
+      {
+        "label": "CLIENT",
+        "value": "绘有趣美术"
+      },
+      {
+        "label": "ROLE",
+        "value": "品牌视觉 / 全案设计"
+      },
+      {
+        "label": "SCOPE",
+        "value": "儿童美术教育 / 品牌识别"
+      }
+    ],
+    "featured": false,
+    "results": [
+      {
+        "value": "视觉交付",
+        "label": "项目落地与门店设计（珠海）"
+      },
+      {
+        "value": "品牌资产",
+        "label": "建立品牌识别"
+      },
+      {
+        "value": "持续性",
+        "label": "为后续视觉升级建立标准"
+      }
+    ],
+    "cover": "assets/img/cases/funny-art/cover.webp",
+    "coverAspect": "2000 / 1125",
+    "coverPosition": "center 50%",
+    "story": [
+      {
+        "type": "text",
+        "index": "01",
+        "title": "从调色盘到一颗星球",
+        "body": [
+          "标志把调色盘化作星球、画笔化作星环，四色圆点像围绕星球的轨道；点、线、面的组合让图形简洁而有动感，也让「希望每个人的艺术，都绘成一颗放光的星子」成为可以被看见的愿望。",
+          "品牌释义把 Funny 解为有趣、兴趣、享乐与幸福感，把 Art 解为美术、绘画与艺术的对话。Funny Blue 作为主色，与黄、粉、紫、薄荷绿、橙和灰组成明亮但不杂乱的色彩系统。"
+        ]
+      },
+      {
+        "type": "gallery",
+        "natural": true,
+        "images": [
+          {
+            "src": "assets/img/cases/funny-art/01.webp",
+            "width": 2000,
+            "height": 1125,
+            "alt": "Funny 是有趣，Art 是与艺术对话。",
+            "caption": "Funny 是有趣，Art 是与艺术对话。"
+          },
+          {
+            "src": "assets/img/cases/funny-art/02.webp",
+            "width": 2000,
+            "height": 1125,
+            "alt": "设计释义：调色盘化作星球，画笔化成星环。",
+            "caption": "设计释义：调色盘化作星球，画笔化成星环。"
+          },
+          {
+            "src": "assets/img/cases/funny-art/03.webp",
+            "width": 2000,
+            "height": 1125,
+            "alt": "标志制图：不可侵入区域与比例单位 A。",
+            "caption": "标志制图：不可侵入区域与比例单位 A。"
+          },
+          {
+            "src": "assets/img/cases/funny-art/04.webp",
+            "width": 2000,
+            "height": 1125,
+            "alt": "黄底主视觉：超有趣绘画 × 就在绘有趣。",
+            "caption": "黄底主视觉：超有趣绘画 × 就在绘有趣。"
+          },
+          {
+            "src": "assets/img/cases/funny-art/05.webp",
+            "width": 2000,
+            "height": 1125,
+            "alt": "品牌主色 Funny Blue：PANTONE 2727 C / #2A7DE1。",
+            "caption": "品牌主色 Funny Blue：PANTONE 2727 C / #2A7DE1。"
+          },
+          {
+            "src": "assets/img/cases/funny-art/06.webp",
+            "width": 2000,
+            "height": 1125,
+            "alt": "蓝、黄、粉、紫、薄荷绿与灰橙色板。",
+            "caption": "蓝、黄、粉、紫、薄荷绿与灰橙色板。"
+          }
+        ]
+      },
+      {
+        "type": "text",
+        "index": "02",
+        "title": "把有趣带进课堂、街头与门店",
+        "body": [
+          "标志制图给出不可侵入区域与比例单位 A；彩色圆点作为辅助图形，在蓝、黄、粉与薄荷绿的柔焦画面中形成面形延展。",
+          "文化衫与儿童围裙把品牌穿进日常；招生海报、街头样机、信封、纸杯、圆珠笔、贴纸与宣传册共用同一套蓝黄视觉；门店效果图以发光招牌、蓝黄拱门和玻璃贴展示空间中的识别。整套设计以统一而灵活的视觉，传达儿童美术教育的专业与快乐。"
+        ]
+      },
+      {
+        "type": "gallery",
+        "natural": true,
+        "images": [
+          {
+            "src": "assets/img/cases/funny-art/07.webp",
+            "width": 2000,
+            "height": 1125,
+            "alt": "面形延展：柔焦彩色圆点作为辅助图形。",
+            "caption": "面形延展：柔焦彩色圆点作为辅助图形。"
+          },
+          {
+            "src": "assets/img/cases/funny-art/08.webp",
+            "width": 2000,
+            "height": 1125,
+            "alt": "文化衫应用：把标志穿在身上。",
+            "caption": "文化衫应用：把标志穿在身上。"
+          },
+          {
+            "src": "assets/img/cases/funny-art/09.webp",
+            "width": 2000,
+            "height": 1125,
+            "alt": "围裙应用：让品牌视觉进入儿童课堂。",
+            "caption": "围裙应用：让品牌视觉进入儿童课堂。"
+          },
+          {
+            "src": "assets/img/cases/funny-art/10.webp",
+            "width": 2000,
+            "height": 1125,
+            "alt": "招生海报：让孩子与艺术对话，4 岁起—成人。",
+            "caption": "招生海报：让孩子与艺术对话，4 岁起—成人。"
+          },
+          {
+            "src": "assets/img/cases/funny-art/11.webp",
+            "width": 2000,
+            "height": 1125,
+            "alt": "门店空间效果：蓝色墙、黄色拱门与玻璃口号。」（写明「效果图",
+            "caption": "门店空间效果：蓝色墙、黄色拱门与玻璃口号。」（写明「效果图"
+          },
+          {
+            "src": "assets/img/cases/funny-art/12.webp",
+            "width": 2000,
+            "height": 1125,
+            "alt": "灰 T 恤应用，适合作为系列补充。",
+            "caption": "灰 T 恤应用，适合作为系列补充。"
+          }
+        ]
+      }
+    ],
+    "introLines": [
+      "「超有趣绘画 × 就在绘有趣」。",
+      "以一颗会发光的调色盘星球，把儿童美术的趣味与专业同时画出来。"
+    ]
+  },
+  {
+    "slug": "newbike",
+    "category": "branding",
+    "index": "03",
+    "title": "NEW BIKE",
+    "cn": "电助力自行车品牌视觉",
+    "en": "NEW BIKE / BRAND IDENTITY",
+    "client": "NEW BIKE",
+    "role": "品牌视觉设计 / 标志、色彩与应用延展",
+    "summary": "NEW BIKE 电助力自行车品牌视觉：把 NEW 的 W 与自行车轮廓合成标志，以光谱蓝 PANTONE 2728 C 为主色，延展到车架、门头、户外挂旗与 App 图标。",
+    "intro": "New Bike, Green Tech, Easy Ride。一个以骑行自由、绿色科技和轻松出行为核心的电助力品牌。",
+    "challenge": "如何把手写 NEW 中的 W 变成一个一眼可记的自行车符号，并让蓝、白、灰的色彩系统在车身、门店和数字界面都成立？",
+    "approach": "从手写字母 W 与单车线条中提取标志，用光谱蓝表达科技与青春；以自行车车架、门头、挂旗与 App 通知等接触点，展示同一套视觉在不同尺度的应用。",
+    "scope": [
+      "标志设计",
+      "品牌色彩",
+      "门头",
+      "空间效果",
+      "户外与数字触点"
+    ],
+    "facts": [
+      {
+        "label": "CLIENT",
+        "value": "NEW BIKE"
+      },
+      {
+        "label": "ROLE",
+        "value": "品牌视觉设计 / 标志、色彩与应用延展"
+      },
+      {
+        "label": "SCOPE",
+        "value": "电助力自行车 / 品牌识别"
+      }
+    ],
+    "featured": true,
+    "results": [
+      {
+        "value": "视觉交付",
+        "label": "新品牌落地（澳洲）"
+      },
+      {
+        "value": "品牌资产",
+        "label": "建立有定位、有识别、有用户感知的品牌"
+      },
+      {
+        "value": "多类触点",
+        "label": "线上线下同步可用"
+      }
+    ],
+    "cover": "assets/img/cases/newbike/cover.webp",
+    "coverAspect": "2000 / 1125",
+    "coverPosition": "center 50%",
+    "story": [
+      {
+        "type": "text",
+        "index": "01",
+        "title": "从手写 W 到一辆自行车",
+        "body": [
+          "标志从手写 NEW 中提取字母 W，再把 W 的笔画换成自行车的车架轮廓。蓝、白、深灰构成几何无衬线字标，既像一段品牌名，也像两辆正在向前的单车。",
+          "主色选择 PANTONE 2728 C 的「光谱蓝」，以灿烂、年轻的艳蓝传达 Green Tech 与 Easy Ride；辅助色加入橙、灰蓝、棕橙、深灰蓝与灰，为车架、门头与物料留出层次。"
+        ]
+      },
+      {
+        "type": "gallery",
+        "natural": true,
+        "images": [
+          {
+            "src": "assets/img/cases/newbike/01.webp",
+            "width": 2000,
+            "height": 1125,
+            "alt": "设计灵感：手写 NEW 的字母 W × 单车的造型。",
+            "caption": "设计灵感：手写 NEW 的字母 W × 单车的造型。"
+          },
+          {
+            "src": "assets/img/cases/newbike/02.webp",
+            "width": 2000,
+            "height": 1125,
+            "alt": "标志网格与光谱蓝 PANTONE 2728 C，辅以橙、灰蓝等辅助色。",
+            "caption": "标志网格与光谱蓝 PANTONE 2728 C，辅以橙、灰蓝等辅助色。"
+          },
+          {
+            "src": "assets/img/cases/newbike/03.webp",
+            "width": 2000,
+            "height": 1125,
+            "alt": "门头应用：蓝底白/灰立体字。」（标「效果图",
+            "caption": "门头应用：蓝底白/灰立体字。」（标「效果图"
+          }
+        ]
+      },
+      {
+        "type": "text",
+        "index": "02",
+        "title": "一种光谱蓝，四个接触点",
+        "body": [
+          "深色车架上的下管贴与蓝色灯带，让 NEW BIKE 在夜路上保持鲜明识别；门店用蓝底白／灰立体字与玻璃门延续主色，户外挂旗则把网址、标语与骑行者照片放在同一画面。",
+          "App 图标、通知与门店场景图中出现的新字标，展示品牌从实体骑行延伸到数字界面的可能。整套品牌视觉以标志、色彩和多种应用效果，呈现清晰、年轻、轻盈的骑行品牌气质。"
+        ]
+      },
+      {
+        "type": "gallery",
+        "natural": true,
+        "images": [
+          {
+            "src": "assets/img/cases/newbike/04.webp",
+            "width": 2000,
+            "height": 1125,
+            "alt": "户外挂旗：newbike.com.au｜New Bike, Green Tech, Easy Ride。",
+            "caption": "户外挂旗：newbike.com.au｜New Bike, Green Tech, Easy Ride。"
+          },
+          {
+            "src": "assets/img/cases/newbike/05.webp",
+            "width": 2000,
+            "height": 1125,
+            "alt": "App 图标与系统通知。",
+            "caption": "App 图标与系统通知。"
+          }
+        ]
+      }
+    ],
+    "heroCover": "assets/img/home-covers/newbike.png",
+    "introLines": [
+      "New Bike, Green Tech, Easy Ride。",
+      "一个以骑行自由、绿色科技和轻松出行为核心的电助力品牌。"
+    ]
+  },
+  {
+    "slug": "uruee-beauty",
+    "category": "branding",
+    "index": "04",
+    "title": "URUÉE",
+    "cn": "美妆工具系列包装",
+    "en": "URUÉE / BEAUTY TOOL PACKAGING",
+    "client": "URUÉE",
+    "role": "包装设计 / 系列视觉",
+    "summary": "URUÉE 四款美妆工具包装：Rizz 美妆蛋、Chez Moi 厚粉扑、Out To Go 飞碟粉扑与 Chives 植绒粉扑，以暖黄主色、微笑圆脸与各自的图形标记建立系列。",
+    "intro": "四款形态不同的底妆工具。如何让人一眼认出属于同一个品牌？",
+    "challenge": "美妆蛋、圆形厚粉扑、胶囊状飞碟盒与透明挂袋的材质、开合与展示方式各不相同，需要一套能兼顾开盒、挂放与陈列的包装系统，又保留各自的产品个性。",
+    "approach": "以暖黄与奶白统一底色，用圆形笑脸标志与字标贯穿；Rizz 用圆润字与压凹蛋形；Chez Moi 用星芒纹与红腰封；Out To Go 把唱片沟槽与圆形开盒做成结构记忆；Chives 用透明袋与重复笑脸底纹。",
+    "scope": [
+      "系列包装",
+      "盒型",
+      "结构示意",
+      "产品渲染",
+      "视觉延展"
+    ],
+    "facts": [
+      {
+        "label": "CLIENT",
+        "value": "URUÉE"
+      },
+      {
+        "label": "ROLE",
+        "value": "包装设计 / 系列视觉"
+      },
+      {
+        "label": "SCOPE",
+        "value": "美妆工具 / 底妆粉扑系列包装"
+      }
+    ],
+    "featured": false,
+    "results": [
+      {
+        "value": "视觉交付",
+        "label": "市场上线（东南亚）"
+      },
+      {
+        "value": "包材策略",
+        "label": "实现包装预算与设计的平衡"
+      },
+      {
+        "value": "品牌影响力",
+        "label": "视觉策略增强用户记忆"
+      }
+    ],
+    "cover": "assets/img/uruee/cover.webp",
+    "coverAspect": "2000 / 1125",
+    "coverPosition": "center 50%",
+    "story": [
+      {
+        "type": "text",
+        "index": "01",
+        "title": "美妆蛋 / RIZZ",
+        "body": [
+          "Rizz 美妆蛋用方形淡黄盒与压凹蛋形线，标出 4-faced all in one application 与 SPONGE 1pcs。"
+        ]
+      },
+      {
+        "type": "gallery",
+        "layout": "lead",
+        "natural": true,
+        "images": [
+          {
+            "src": "assets/img/cases/uruee-beauty/02.webp",
+            "width": 2000,
+            "height": 1125,
+            "alt": "Rizz 美妆蛋：八个角度围成一圈的黄色海绵。",
+            "caption": "Rizz 美妆蛋：八个角度围成一圈的黄色海绵。"
+          },
+          {
+            "src": "assets/img/cases/uruee-beauty/03.webp",
+            "width": 2000,
+            "height": 1125,
+            "alt": "Rizz 单盒：4-faced all in one application，SPONGE 1pcs。",
+            "caption": "Rizz 单盒：4-faced all in one application，SPONGE 1pcs。"
+          },
+          {
+            "src": "assets/img/cases/uruee-beauty/04.webp",
+            "width": 2000,
+            "height": 1125,
+            "alt": "Rizz 盒装阵列：暖黄单色也能成为品类记忆。",
+            "caption": "Rizz 盒装阵列：暖黄单色也能成为品类记忆。"
+          }
+        ]
+      },
+      {
+        "type": "text",
+        "index": "02",
+        "title": "棉花糖厚粉扑 / CHEZ MOI",
+        "body": [
+          "Chez Moi 厚粉扑用黄底星芒纹、红腰封与红色粉扑图形，强调 NEW! Absorb less foundation 的轻盈感。"
+        ]
+      },
+      {
+        "type": "gallery",
+        "layout": "lead",
+        "natural": true,
+        "images": [
+          {
+            "src": "assets/img/cases/uruee-beauty/cover.webp",
+            "width": 2000,
+            "height": 1125,
+            "alt": "Chez Moi 场景与开盒：暖黄星芒盒身、红色厚粉扑与双层开合结构。",
+            "caption": "Chez Moi 开盒：红色厚粉扑、两条切口、黄色内托。"
+          },
+          {
+            "src": "assets/img/cases/uruee-beauty/06.webp",
+            "width": 2000,
+            "height": 1125,
+            "alt": "Chez Moi 系列陈列与 HOW TO USE 背面。",
+            "caption": "Chez Moi 系列陈列与 HOW TO USE 背面。"
+          },
+          {
+            "src": "assets/img/cases/uruee-beauty/05.webp",
+            "width": 2000,
+            "height": 1125,
+            "alt": "Chez Moi 开盒：红色厚粉扑、两条切口、黄色内托。",
+            "caption": "Chez Moi 开盒：红色厚粉扑、两条切口、黄色内托。"
+          }
+        ]
+      },
+      {
+        "type": "text",
+        "index": "03",
+        "title": "音乐飞碟 / OUT TO GO",
+        "body": [
+          "Out To Go 飞碟粉扑把圆形盒盖做成唱片沟槽，一圈白色环形字标出产品名与 feasible to take away use。",
+          "结构拆解显示两个装、镂空位置、皮面压印与易拉开启。"
+        ]
+      },
+      {
+        "type": "gallery",
+        "layout": "lead",
+        "natural": true,
+        "images": [
+          {
+            "src": "assets/img/cases/uruee-beauty/07.webp",
+            "width": 2000,
+            "height": 1125,
+            "alt": "Out To Go：唱片沟槽的圆形粉扑盒，Super slim。",
+            "caption": "Out To Go：唱片沟槽的圆形粉扑盒，Super slim。"
+          },
+          {
+            "src": "assets/img/cases/uruee-beauty/08.webp",
+            "width": 2000,
+            "height": 1125,
+            "alt": "Out To Go 结构：镂空位置、皮面压印、两个装、易拉开启。",
+            "caption": "Out To Go 结构：镂空位置、皮面压印、两个装、易拉开启。"
+          },
+          {
+            "src": "assets/img/cases/uruee-beauty/09.webp",
+            "width": 2000,
+            "height": 1125,
+            "alt": "Out To Go 系列、翻盖粉扑与背面说明。",
+            "caption": "Out To Go 系列、翻盖粉扑与背面说明。"
+          }
+        ]
+      },
+      {
+        "type": "text",
+        "index": "04",
+        "title": "植绒面粉扑 / CHIVES",
+        "body": [
+          "Chives 植绒粉扑使用透明挂袋，正面重复微笑圆脸与 CHIVES POWDER PUFF 字样，背面保留产品说明与品牌信息。"
+        ]
+      },
+      {
+        "type": "gallery",
+        "layout": "lead",
+        "natural": true,
+        "images": [
+          {
+            "src": "assets/img/cases/uruee-beauty/10.webp",
+            "width": 2000,
+            "height": 1125,
+            "alt": "Chives 植绒粉扑：白色绒毛与透明挂袋。",
+            "caption": "Chives 植绒粉扑：白色绒毛与透明挂袋。"
+          },
+          {
+            "src": "assets/img/cases/uruee-beauty/11.webp",
+            "width": 2000,
+            "height": 1125,
+            "alt": "Chives 透明正面 / 橙色背面展开图，cruelty free、latex free。",
+            "caption": "Chives 透明正面 / 橙色背面展开图，cruelty free、latex free。"
+          }
+        ]
+      },
+      {
+        "type": "text",
+        "index": "05",
+        "title": "四种表情，一种签名",
+        "body": [
+          "URUÉE 的包装以暖黄为共同底色，把圆形笑脸、圆润字标与星芒、音符、唱片纹等图形分别分配给四款产品。",
+          "开朗的表情和明亮的黄色，让它们看起来像同一个家族里性格各异的朋友。",
+          "首图则把四组产品并排陈列，方便一眼比较。",
+          "每一款都有自己的结构记忆，但在色彩、字标和圆润比例上保持统一。"
+        ]
+      }
+    ],
+    "introLines": [
+      "四款形态不同的底妆工具。",
+      "如何让人一眼认出属于同一个品牌？"
+    ],
+    "cardCover": "assets/img/uruee/rizz-03.webp"
+  },
+  {
+    "slug": "anlovie-parfums",
+    "category": "branding",
+    "index": "05",
+    "title": "ANLILAN",
+    "cn": "CROWNED SCENT / 中东香水视觉",
+    "en": "ANLILAN / CROWNED SCENT",
+    "client": "ANLILAN",
+    "role": "品牌视觉 / 香氛 KV 与包装",
+    "summary": "ANLILAN CROWNED SCENT 中东香水视觉：以皇冠徽记、阿拉伯书法、金色瓶盖与金／蓝／粉三色瓶身，围绕三条香型 KV 与香调图建立统一的香氛语言。",
+    "intro": "源于自然与奢华的融合。用皇冠、金线、拱廊与东方仪典感，为 ANLILAN 的香氛世界定下华丽而克制的底色。",
+    "challenge": "三款香型各自面向不同气质：Golden Rose 的东方玫瑰沉香、Cedar Citrus 的清新木质、Blush Sweetheart 的浪漫花香；需要让三种性格鲜明，又能被同一个徽记和瓶型家族统一。",
+    "approach": "以皇冠徽记与阿拉伯书法构成主识别，金、蓝、粉三色瓶分别对应三种香调；视觉用金色拱廊、暗光、花与丝绸，结合衬线字与大字叠排建立奢华气质；每款再以香调图把 TOP／HEART／BASE 讲清。",
+    "scope": [
+      "品牌徽记",
+      "香水瓶与标签",
+      "香型 KV",
+      "香调视觉"
+    ],
+    "facts": [
+      {
+        "label": "CLIENT",
+        "value": "ANLILAN"
+      },
+      {
+        "label": "ROLE",
+        "value": "品牌视觉 / 香氛 KV 与包装"
+      },
+      {
+        "label": "SCOPE",
+        "value": "CROWNED SCENT / 中东香水视觉"
+      }
+    ],
+    "featured": false,
+    "results": [
+      {
+        "value": "视觉交付",
+        "label": "品牌落地"
+      },
+      {
+        "value": "用户画像",
+        "label": "精准面向目标人群"
+      },
+      {
+        "value": "消费品策略",
+        "label": "线下销售"
+      }
+    ],
+    "cover": "assets/img/cases/anlovie-parfums/cover.webp",
+    "coverAspect": "2000 / 1250",
+    "coverPosition": "center 50%",
+    "story": [
+      {
+        "type": "text",
+        "index": "01",
+        "title": "一顶皇冠，三种香水性格",
+        "body": [
+          "ANLILAN 的徽记由竖长方框、皇冠与阿拉伯书法形组合而成，小写字标置于下方；瓶盖把皇冠形延展为花瓣放射压纹，瓶身以多切面捕捉光泽。金、蓝、粉三色分别对应 Golden Rose、Cedar Citrus 与 Blush Sweetheart。",
+          "Golden Rose 用金色拱廊、暗光、金玫瑰与东方沉香建立仪式感；Cedar Citrus 进入森林、木片与青柠黑加仑的清新世界；Blush Sweetheart 用粉纱、牡丹与缎带讲浪漫花香。人物、静物和产品特写共同让三款香型拥有各自的场景。"
+        ]
+      },
+      {
+        "type": "gallery",
+        "natural": true,
+        "images": [
+          {
+            "src": "assets/img/cases/anlovie-parfums/01.webp",
+            "width": 2000,
+            "height": 1250,
+            "alt": "瓶盖与徽记：NATURE HAUTE COUTURE。",
+            "caption": "瓶盖与徽记：NATURE HAUTE COUTURE。"
+          },
+          {
+            "src": "assets/img/cases/anlovie-parfums/02.webp",
+            "width": 2000,
+            "height": 1250,
+            "alt": "Golden Rose 金色瓶：ORIENTAL LUXURY。",
+            "caption": "Golden Rose 金色瓶：ORIENTAL LUXURY。"
+          },
+          {
+            "src": "assets/img/cases/anlovie-parfums/03.webp",
+            "width": 2000,
+            "height": 1250,
+            "alt": "Golden Rose 人物：ORIENTAL OUD。",
+            "caption": "Golden Rose 人物：ORIENTAL OUD。"
+          },
+          {
+            "src": "assets/img/cases/anlovie-parfums/04.webp",
+            "width": 2000,
+            "height": 1250,
+            "alt": "Golden Rose 香调：Rose / Oud / Amber｜Musk。",
+            "caption": "Golden Rose 香调：Rose / Oud / Amber｜Musk。"
+          },
+          {
+            "src": "assets/img/cases/anlovie-parfums/05.webp",
+            "width": 2000,
+            "height": 1250,
+            "alt": "Cedar Citrus：蓝色瓶的男士香线，A Gentleman's Signature From Nature。",
+            "caption": "Cedar Citrus：蓝色瓶的男士香线，A Gentleman's Signature From Nature。"
+          },
+          {
+            "src": "assets/img/cases/anlovie-parfums/06.webp",
+            "width": 2000,
+            "height": 1250,
+            "alt": "Cedar Citrus：DEEP WOODS 森林场景。",
+            "caption": "Cedar Citrus：DEEP WOODS 森林场景。"
+          }
+        ]
+      },
+      {
+        "type": "text",
+        "index": "02",
+        "title": "把香调变成看得见的情绪",
+        "body": [
+          "每款香水都配一张香调图：Golden Rose 是 Rose／Oud／Amber｜Musk，Cedar Citrus 从 Lemon、Bergamot、Blackcurrant 出发，走过 Apple、Jasmine 与 Botanical Notes，落在 Cedarwood、Birchwood 与 Oakmoss；Blush Sweetheart 则以玫瑰、牡丹和香豌豆构成花香核心。",
+          "大字与细衬线标题叠压，英文句子与产品名呼应；深色/幻彩场景、瓶身颜色与香调材质保持同一气质。整套视觉以精致的光影、字体与器皿细节，呈现一组有东方奢华感的香水视觉提案。"
+        ]
+      },
+      {
+        "type": "gallery",
+        "natural": true,
+        "images": [
+          {
+            "src": "assets/img/cases/anlovie-parfums/07.webp",
+            "width": 2000,
+            "height": 1250,
+            "alt": "Cedar Citrus：FRESH CITRUS 青柠黑加仑静物。",
+            "caption": "Cedar Citrus：FRESH CITRUS 青柠黑加仑静物。"
+          },
+          {
+            "src": "assets/img/cases/anlovie-parfums/08.webp",
+            "width": 2000,
+            "height": 1250,
+            "alt": "Cedar Citrus 人物与瓶身的双联质感图。",
+            "caption": "Cedar Citrus 人物与瓶身的双联质感图。"
+          },
+          {
+            "src": "assets/img/cases/anlovie-parfums/09.webp",
+            "width": 2000,
+            "height": 1250,
+            "alt": "Cedar Citrus 香调表：柠檬、佛手柑、黑加仑；苹果、茉莉、植物；雪松、桦木、橡苔。",
+            "caption": "Cedar Citrus 香调表：柠檬、佛手柑、黑加仑；苹果、茉莉、植物；雪松、桦木、橡苔。"
+          },
+          {
+            "src": "assets/img/cases/anlovie-parfums/10.webp",
+            "width": 2000,
+            "height": 1250,
+            "alt": "Blush Sweetheart：玫粉瓶与浪漫花香。",
+            "caption": "Blush Sweetheart：玫粉瓶与浪漫花香。"
+          },
+          {
+            "src": "assets/img/cases/anlovie-parfums/11.webp",
+            "width": 2000,
+            "height": 1250,
+            "alt": "Blush Sweetheart：ROMANTIC HEART。",
+            "caption": "Blush Sweetheart：ROMANTIC HEART。"
+          },
+          {
+            "src": "assets/img/cases/anlovie-parfums/12.webp",
+            "width": 2000,
+            "height": 1250,
+            "alt": "Blush Sweetheart 人物与瓶身对页。",
+            "caption": "Blush Sweetheart 人物与瓶身对页。"
+          }
+        ]
+      }
+    ],
+    "introLines": [
+      "源于自然与奢华的融合。",
+      "用皇冠、金线、拱廊与东方仪典感，为 ANLILAN 的香氛世界定下华丽而克制的底色。"
+    ]
+  },
+  {
+    "slug": "anlovie-nature",
+    "category": "branding",
+    "index": "06",
+    "title": "ANLOVIE · 自然如诗",
+    "cn": "东方诗意美妆品牌识别",
+    "en": "ANLOVIE / POETRY OF NATURE",
+    "client": "anlovie",
+    "role": "品牌识别 / 包装与品牌应用",
+    "summary": "anlovie「自然如诗」东方诗意美妆品牌识别：以极细小写字标、纸白、宣纸、磨砂黑、陶瓷红、浓茶棕与铝箔银的六色材质盘，延展到香水、口红、气垫、纸品与包装。",
+    "intro": "真正的优雅来自克制。以自然、感知与诗意为灵感，用极简字标、材质色板和细致纸品，建立一套安静而有触感的品牌识别。",
+    "challenge": "在一个信息密集的美妆市场里，如何用更少的颜色和字形，做出可被记住的优雅感，并让香水、口红、气垫等不同产品共享同一气质？",
+    "approach": "将字标小写到底，用 a 的水滴／眼型负空间作为识别细节；建立纸白、宣纸、磨砂黑、陶瓷红、浓茶棕与铝箔银的六色材质盘；排版以 Helios Ultra Light 与 Adobe Garamond Pro Light 形成细字秩序，并把压凹、纸袋、黑盒与陶红折页做成同一系列。",
+    "scope": [
+      "品牌识别",
+      "字体与色彩",
+      "包装系统",
+      "纸品",
+      "品牌应用"
+    ],
+    "facts": [
+      {
+        "label": "CLIENT",
+        "value": "anlovie"
+      },
+      {
+        "label": "ROLE",
+        "value": "品牌识别 / 包装与品牌应用"
+      },
+      {
+        "label": "SCOPE",
+        "value": "美妆与香氛 / 自然如诗"
+      }
+    ],
+    "featured": false,
+    "results": [
+      {
+        "value": "东方调性",
+        "label": "自然、感知与诗意的克制表达"
+      },
+      {
+        "value": "品牌识别",
+        "label": "极细字标、六色材质盘与纸品系统"
+      },
+      {
+        "value": "实体销售",
+        "label": "香水、口红、气垫与纸品"
+      }
+    ],
+    "cover": "assets/img/cases/anlovie-nature/cover.webp",
+    "coverAspect": "2000 / 1125",
+    "coverPosition": "center 50%",
+    "story": [
+      {
+        "type": "text",
+        "index": "01",
+        "title": "自然、感知与诗意，收进一条细线",
+        "body": [
+          "anlovie「自然如诗」以全小写、极细无衬线的字标为核心，字母 a 的负空间被拉成水滴／眼型，象征感知与宁静。字标不靠装饰，而靠字距、比例与纸面质感建立识别。",
+          "品牌色不是鲜艳的流行色，而是纸白、宣纸米白、磨砂黑、陶瓷红、浓茶棕与铝箔银六种材质色。标题用 Helios Ultra Light、正文用 Adobe Garamond Pro Light，字距与大小写共同形成克制的诗意。"
+        ]
+      },
+      {
+        "type": "gallery",
+        "natural": true,
+        "images": [
+          {
+            "src": "assets/img/cases/anlovie-nature/01.webp",
+            "width": 2000,
+            "height": 1125,
+            "alt": "标志构造：小写 anlovie，a 的负空间拉长成水滴/眼型；纸白到陶瓷红的六色材质盘。",
+            "caption": "标志构造：小写 anlovie，a 的负空间拉长成水滴/眼型；纸白到陶瓷红的六色材质盘。"
+          },
+          {
+            "src": "assets/img/cases/anlovie-nature/02.webp",
+            "width": 2000,
+            "height": 1125,
+            "alt": "字体系统：Helios Ultra Light 标题＋Adobe Garamond Pro Light 正文。",
+            "caption": "字体系统：Helios Ultra Light 标题＋Adobe Garamond Pro Light 正文。"
+          },
+          {
+            "src": "assets/img/cases/anlovie-nature/03.webp",
+            "width": 2000,
+            "height": 1125,
+            "alt": "品牌策略/识别：哑光黑红口红与白色气垫粉盒。",
+            "caption": "品牌策略/识别：哑光黑红口红与白色气垫粉盒。"
+          }
+        ]
+      },
+      {
+        "type": "text",
+        "index": "02",
+        "title": "让包装和纸品，安静地呼吸",
+        "body": [
+          "white tea eau de parfum 以磨砂浅米白瓶身与黑色卵石盖呈现，外盒压凹植物纹；黑色唇膏管配陶红膏体、白色圆形气垫与粉体，在自然与美妆之间保持同一质感。",
+          "包装系统继续用白纸袋、黑盒、陶红折页、灰纸压凹与花枝卡纸：色彩低对比，材质与工艺细节承担层次。介绍从品牌策略、识别到包装、应用与材质五部分展开，完整展示「自然如诗」的品牌识别思路。"
+        ]
+      },
+      {
+        "type": "gallery",
+        "natural": true,
+        "images": [
+          {
+            "src": "assets/img/cases/anlovie-nature/04.webp",
+            "width": 2000,
+            "height": 1125,
+            "alt": "包装与应用：纸袋、黑盒、陶红折页、压凹花枝卡纸。",
+            "caption": "包装与应用：纸袋、黑盒、陶红折页、压凹花枝卡纸。"
+          },
+          {
+            "src": "assets/img/cases/anlovie-nature/05.webp",
+            "width": 2000,
+            "height": 1125,
+            "alt": "材质与细节：压凹 anlovie 字标、磨砂瓶身与黑石盖；brand identity case study。",
+            "caption": "材质与细节：压凹 anlovie 字标、磨砂瓶身与黑石盖；brand identity case study。"
+          }
+        ]
+      }
+    ],
+    "introLines": [
+      "真正的优雅来自克制。",
+      "以自然、感知与诗意为灵感，用极简字标、材质色板和细致纸品，建立一套安静而有触感的品牌识别。"
+    ]
+  },
+  {
+    "slug": "bloomix",
+    "category": "branding",
+    "index": "07",
+    "title": "BLOOMIX",
+    "cn": "元气少女彩妆品牌 / 品牌与包装设计",
+    "en": "BLOOMIX / MAKEUP BRAND IDENTITY",
+    "client": "Bloomix",
+    "role": "品牌设计 / 包装设计 / 角色延展",
+    "summary": "Bloomix 元气少女彩妆品牌设计与包装：以五色系统、云朵女孩 IP、CLOUD PUFF 云朵粉扑与 POWDER BLUSHE 腮红为核心，延展到刀版、售后卡、名片与传播主视觉。",
+    "intro": "BLOOM WHERE YOU BLEND。一个为元气少女而生的彩妆品牌，从名字到产品包装都带着生动、轻快的少女感。",
+    "challenge": "面向越南语包装的少女彩妆品牌，要在甜美与品牌专业度之间取得平衡；同时把云朵、蝴蝶、五色与角色 IP 用到包装、粉扑、腮红、评价卡和传播物料中，不流于简单贴图。",
+    "approach": "以爱心点、圆润字形和五色（樱粉、亮粉、莓红、奶黄、浅蓝）建立 Bloomix 的视觉识别；用云朵女孩 IP 与蝴蝶蜕变叙事统一传播；CLOUD PUFF 云朵粉扑用奶黄底、粉菱格和云朵开窗，POWDER BLUSHE 腮红则用粉色粉体与银边粉盒呼应。",
+    "scope": [
+      "品牌定位",
+      "五色体系",
+      "角色 IP",
+      "包装",
+      "彩妆物料"
+    ],
+    "facts": [
+      {
+        "label": "CLIENT",
+        "value": "Bloomix"
+      },
+      {
+        "label": "ROLE",
+        "value": "品牌设计 / 包装设计 / 角色延展"
+      },
+      {
+        "label": "SCOPE",
+        "value": "元气少女彩妆 / 云朵粉扑与腮红"
+      }
+    ],
+    "featured": false,
+    "results": [
+      {
+        "value": "视觉交付",
+        "label": "市场上线（东南亚）"
+      },
+      {
+        "value": "包材策略",
+        "label": "实现包装预算与设计的平衡"
+      },
+      {
+        "value": "品牌影响力",
+        "label": "视觉策略加深用户对品牌的记忆"
+      }
+    ],
+    "cover": "assets/img/cases/bloomix/cover.webp",
+    "coverAspect": "2000 / 1125",
+    "coverPosition": "center 50%",
+    "story": [
+      {
+        "type": "text",
+        "index": "01",
+        "title": "BLOOM WHERE YOU BLEND",
+        "body": [
+          "Bloomix 以心形点、圆润字标和浅粉底色传递元气少女的品牌语气；五色系统从樱粉、亮粉、莓红到奶黄、浅蓝，既像春日的花与云，也为不同包装与产品留出丰富的色彩层次。",
+          "一只停在眼间的蝴蝶与品牌宣言「让每一位使用者都能经历如蝴蝶蜕变般的美丽绽放」构成传播主视觉的起点；后续的人物、唇部产品与云朵女孩 IP 都围绕「蜕变、绽放、轻盈」展开。"
+        ]
+      },
+      {
+        "type": "gallery",
+        "natural": true,
+        "images": [
+          {
+            "src": "assets/img/cases/bloomix/01.webp",
+            "width": 2000,
+            "height": 1125,
+            "alt": "一个元气少女的专属彩妆品牌｜BLOOM WHERE YOU BLEND。",
+            "caption": "一个元气少女的专属彩妆品牌｜BLOOM WHERE YOU BLEND。"
+          },
+          {
+            "src": "assets/img/cases/bloomix/02.webp",
+            "width": 2000,
+            "height": 1125,
+            "alt": "品牌五色：樱粉、亮粉、莓红、奶黄、浅蓝。",
+            "caption": "品牌五色：樱粉、亮粉、莓红、奶黄、浅蓝。"
+          },
+          {
+            "src": "assets/img/cases/bloomix/03.webp",
+            "width": 2000,
+            "height": 1125,
+            "alt": "粉色传播主视觉：Bloomix 唇部产品。",
+            "caption": "粉色传播主视觉：Bloomix 唇部产品。"
+          },
+          {
+            "src": "assets/img/cases/bloomix/04.webp",
+            "width": 2000,
+            "height": 1125,
+            "alt": "云朵女孩 IP：全彩、反白与线稿三态。",
+            "caption": "云朵女孩 IP：全彩、反白与线稿三态。"
+          }
+        ]
+      },
+      {
+        "type": "text",
+        "index": "02",
+        "title": "云朵粉扑与少女彩妆的包装系统",
+        "body": [
+          "CLOUD PUFF 云朵粉扑以奶黄与粉菱格包装承托，云朵形开窗让黄色粉扑成为视觉主角；水滴型与迷你水滴型两种粉扑配上粉扑盒，包装刀版与越南语背标把产品信息、成分与保存方式交代完整。",
+          "POWDER BLUSHE 腮红沿用粉色花形与银边圆形粉盒，唇部产品用粉色调与同款字标；云朵女孩 IP 有全彩、反白、线稿三态，用于评价卡与品牌物料。名片、小卡与渲染图共享同一套色彩与图形，让一个偏平面的包装品牌长成完整的视觉系统。"
+        ]
+      },
+      {
+        "type": "gallery",
+        "natural": true,
+        "images": [
+          {
+            "src": "assets/img/cases/bloomix/05.webp",
+            "width": 2000,
+            "height": 1125,
+            "alt": "CLOUD PUFF 云朵粉扑包装系列（渲染）。",
+            "caption": "CLOUD PUFF 云朵粉扑包装系列（渲染）。"
+          },
+          {
+            "src": "assets/img/cases/bloomix/06.webp",
+            "width": 2000,
+            "height": 1125,
+            "alt": "包装刀版与越南语背标：水滴型云朵粉扑 ×2＋迷你 ×1＋盒 ×1。",
+            "caption": "包装刀版与越南语背标：水滴型云朵粉扑 ×2＋迷你 ×1＋盒 ×1。"
+          },
+          {
+            "src": "assets/img/cases/bloomix/07.webp",
+            "width": 2000,
+            "height": 1125,
+            "alt": "售后/五星评价卡：异形与矩形两版。",
+            "caption": "售后/五星评价卡：异形与矩形两版。"
+          },
+          {
+            "src": "assets/img/cases/bloomix/08.webp",
+            "width": 2000,
+            "height": 1125,
+            "alt": "腮红粉饼 #02 Pink Peach Plate 与粉扑、刷具（RENDERING DISPLAY）。",
+            "caption": "腮红粉饼 #02 Pink Peach Plate 与粉扑、刷具（RENDERING DISPLAY）。"
+          },
+          {
+            "src": "assets/img/cases/bloomix/09.webp",
+            "width": 2000,
+            "height": 1125,
+            "alt": "名片、卡片与腮红系列物料（RENDERING DISPLAY）。",
+            "caption": "名片、卡片与腮红系列物料（RENDERING DISPLAY）。"
+          }
+        ]
+      }
+    ],
+    "introLines": [
+      "BLOOM WHERE YOU BLEND。",
+      "一个为元气少女而生的彩妆品牌，从名字到产品包装都带着生动、轻快的少女感。"
+    ]
+  },
+  {
+    "slug": "guangzhou-bus",
+    "category": "vis",
+    "index": "01",
+    "title": "广州公交",
+    "cn": "广州公共交通集团 / VIS 视觉识别系统",
+    "en": "GUANGZHOU PUBLIC TRANSPORT / VIS",
+    "client": "广州公共交通集团有限公司",
+    "role": "平面设计师（参与）/ 辅助图形与落地执行",
+    "summary": "参与广州公共交通集团 VIS 视觉识别系统搭建与规范优化：围绕「广州公交」标志、青蓝／橙／银灰标准色与 107° 折带辅助图形，延展到办公物料与站内导视应用。",
+    "intro": "一套城市公共交通的视觉识别。需要在标志、字体、色彩与真实应用之间建立可执行的秩序。",
+    "challenge": "VIS 覆盖基础规范、办公物料和站内导视多个层次；辅助图形既要延续标志的动势，也要能在名片、证件、售票窗口、咨询台与候车空间等不同尺度准确使用。",
+    "approach": "从标志的字母 G／P／T、广州塔与道路车流意象出发，提炼青蓝、橙、银灰主色与 107° 折转的折带辅助图形；以编号规范、尺度标注和组合示例，把识别系统延展到办公物料与站内导视，并按 brief 对实际信息调整版式。",
+    "scope": [
+      "VIS 基础规范",
+      "标志",
+      "标准色",
+      "辅助图形",
+      "办公物料",
+      "站内导视"
+    ],
+    "facts": [
+      {
+        "label": "CLIENT",
+        "value": "广州公共交通集团有限公司"
+      },
+      {
+        "label": "ROLE",
+        "value": "平面设计师（参与）/ 辅助图形与落地执行"
+      },
+      {
+        "label": "SCOPE",
+        "value": "VIS 基础系统 / 应用系统 / 导视规范"
+      }
+    ],
+    "featured": true,
+    "results": [
+      {
+        "value": "规范",
+        "label": "基础系统规范 35 项"
+      },
+      {
+        "value": "应用",
+        "label": "办公物料基础应用"
+      },
+      {
+        "value": "导视",
+        "label": "站内导视应用规范"
+      }
+    ],
+    "cover": "assets/img/cases/guangzhou-bus/cover.webp",
+    "coverAspect": "2000 / 1431",
+    "coverPosition": "center 50%",
+    "story": [
+      {
+        "type": "text",
+        "index": "01",
+        "title": "107° 的折带，从标志出发",
+        "body": [
+          "「广州公交」的标志由橙黄圆点、青蓝主形与向外展开的弧带组成，图形语义连接 G／P／T、广州塔、城市道路与智能交通。蓝色、橙色与银灰形成主辅色系统，既保持公共交通的稳重，也保留广州的热情与开放。",
+          "我参与 VIS 视觉识别系统的搭建与规范优化，负责辅助图形设计及部分落地执行。A-31 至 A-35 的辅助图形页面，用 107° 折转、圆角与比例尺度推演带状骨架，再把短、长两式、青蓝橙配色与浅色斜切条纹延伸到办公物料和导视组合中。"
+        ]
+      },
+      {
+        "type": "gallery",
+        "natural": true,
+        "images": [
+          {
+            "src": "assets/img/cases/guangzhou-bus/01.webp",
+            "width": 2000,
+            "height": 1431,
+            "alt": "标志设计｜橙点、青蓝主形与蓝橙灰弧带构成的识别核心。",
+            "caption": "标志设计｜橙点、青蓝主形与蓝橙灰弧带构成的识别核心。"
+          },
+          {
+            "src": "assets/img/cases/guangzhou-bus/02.webp",
+            "width": 2000,
+            "height": 1431,
+            "alt": "标志创意｜G、P、T、广州塔与城市道路、智能交通意象的图形释义。",
+            "caption": "标志创意｜G、P、T、广州塔与城市道路、智能交通意象的图形释义。"
+          },
+          {
+            "src": "assets/img/cases/guangzhou-bus/03.webp",
+            "width": 2000,
+            "height": 1431,
+            "alt": "企业标准色｜青蓝、橙黄、银灰三色规范及色值。",
+            "caption": "企业标准色｜青蓝、橙黄、银灰三色规范及色值。"
+          },
+          {
+            "src": "assets/img/cases/guangzhou-bus/04.webp",
+            "width": 2000,
+            "height": 1431,
+            "alt": "中文标准字｜企业全称与带隶书笔意的汉仪中隶书简字样。",
+            "caption": "中文标准字｜企业全称与带隶书笔意的汉仪中隶书简字样。"
+          },
+          {
+            "src": "assets/img/cases/guangzhou-bus/05.webp",
+            "width": 2000,
+            "height": 1431,
+            "alt": "辅助图形｜以 107° 折转、圆角和比例尺度推演带状骨架。",
+            "caption": "辅助图形｜以 107° 折转、圆角和比例尺度推演带状骨架。"
+          },
+          {
+            "src": "assets/img/cases/guangzhou-bus/06.webp",
+            "width": 2000,
+            "height": 1431,
+            "alt": "辅助图形彩色稿｜青蓝底面与橙色折带的构成关系。",
+            "caption": "辅助图形彩色稿｜青蓝底面与橙色折带的构成关系。"
+          },
+          {
+            "src": "assets/img/cases/guangzhou-bus/07.webp",
+            "width": 2000,
+            "height": 1431,
+            "alt": "辅助图形使用规范｜短、长两式延展，青蓝、橙与浅色斜切条纹形成节奏。",
+            "caption": "辅助图形使用规范｜短、长两式延展，青蓝、橙与浅色斜切条纹形成节奏。"
+          }
+        ]
+      },
+      {
+        "type": "text",
+        "index": "02",
+        "title": "从名片到站内导视",
+        "body": [
+          "办公物料部分包含名片、信封、信纸、文件夹、资料袋、工作证、参观证、纸杯与门禁卡等；站内导视覆盖售票窗口、咨询台、母婴候车室、候车厅、安检口、自助售票机、检票口与挂式分流牌等规范。每个场景都以标准色、字体、图标和中英双语信息组织层级。",
+          "导视页面保留「按实际情况处理」的替换版式，体现按 brief 与场地信息调整尺度的做法；青蓝与橙的折角、白底斜切和黑体字，在咨询台、母婴室标牌和售票设备上形成清晰而统一的视觉秩序。"
+        ]
+      },
+      {
+        "type": "gallery",
+        "natural": true,
+        "images": [
+          {
+            "src": "assets/img/cases/guangzhou-bus/08.webp",
+            "width": 2000,
+            "height": 1431,
+            "alt": "辅助图形组合规范｜从母婴候车室标牌到咨询台的导视应用示意。",
+            "caption": "辅助图形组合规范｜从母婴候车室标牌到咨询台的导视应用示意。"
+          },
+          {
+            "src": "assets/img/cases/guangzhou-bus/09.webp",
+            "width": 2000,
+            "height": 1431,
+            "alt": "办公物料·工作证｜彩色标志、蓝白分区与橙色细节的员工识别。",
+            "caption": "办公物料·工作证｜彩色标志、蓝白分区与橙色细节的员工识别。"
+          },
+          {
+            "src": "assets/img/cases/guangzhou-bus/10.webp",
+            "width": 2000,
+            "height": 1431,
+            "alt": "办公物料·门禁卡｜两款蓝橙配色与辅助斜线的随身识别。",
+            "caption": "办公物料·门禁卡｜两款蓝橙配色与辅助斜线的随身识别。"
+          },
+          {
+            "src": "assets/img/cases/guangzhou-bus/11.webp",
+            "width": 2000,
+            "height": 1414,
+            "alt": "导视应用·咨询台｜蓝橙折带、咨询图标与中英文字在服务台面的延展。",
+            "caption": "导视应用·咨询台｜蓝橙折带、咨询图标与中英文字在服务台面的延展。"
+          },
+          {
+            "src": "assets/img/cases/guangzhou-bus/12.webp",
+            "width": 2000,
+            "height": 1414,
+            "alt": "导视应用·母婴候车室｜母婴图标、双语标题与可替换信息版式。",
+            "caption": "导视应用·母婴候车室｜母婴图标、双语标题与可替换信息版式。"
+          },
+          {
+            "src": "assets/img/cases/guangzhou-bus/13.webp",
+            "width": 2000,
+            "height": 1414,
+            "alt": "导视应用·挂式分流牌｜候车、重点服务与商业设施信息的分层设计。",
+            "caption": "导视应用·挂式分流牌｜候车、重点服务与商业设施信息的分层设计。"
+          },
+          {
+            "src": "assets/img/cases/guangzhou-bus/14.webp",
+            "width": 2000,
+            "height": 1414,
+            "alt": "导视应用·自助售票机｜设备外立面的识别色与功能分区示意。",
+            "caption": "导视应用·自助售票机｜设备外立面的识别色与功能分区示意。"
+          }
+        ]
+      }
+    ],
+    "heroCover": "assets/img/home-covers/guangzhou-bus.png",
+    "introLines": [
+      "一套城市公共交通的视觉识别。",
+      "需要在标志、字体、色彩与真实应用之间建立可执行的秩序。"
+    ]
+  },
+  {
+    "slug": "shenzhen-court",
+    "category": "vis",
+    "index": "02",
+    "title": "SHENZHEN COURT",
+    "cn": "深圳市中级人民法院 / VIS 视觉识别系统手册",
+    "en": "SHENZHEN INTERMEDIATE PEOPLE'S COURT / VIS",
+    "client": "深圳市中级人民法院",
+    "role": "平面设计师（参与）/ 辅助图形与落地执行",
+    "summary": "参与深圳市中级人民法院 VIS 视觉识别系统：以「法典、水平线、开放之门」为创意说明，建立深蓝与亮黄绿的标准色、四块式标志、双色飘带辅助图形，并延展到 A 基础、B 应用与 C 导视三部分。",
+    "intro": "法院的视觉识别要在庄重、公正与开放之间取得平衡。从一枚标志到证件、宣传品与导视，需要一套清晰而可执行的规范。",
+    "challenge": "VIS 涉及 34 项基础规范、20 项应用与 30 项导视；既要准确传达法院的职能与精神，又要让辅助图形、专用标准字、色彩与应用版式在大量物料中保持一致。",
+    "approach": "依据「法典、水平线、开放之门」的创意说明，构建深蓝与亮黄绿的几何标志、中文专用标准字与双色飘带辅助图形；通过方格制图、组合规范、禁用示例及材质工艺示意，形成从 A 基础、B 应用到 C 导视的手册体系。",
+    "scope": [
+      "标志与标准字",
+      "色彩",
+      "辅助图形",
+      "应用系统",
+      "导视系统"
+    ],
+    "facts": [
+      {
+        "label": "CLIENT",
+        "value": "深圳市中级人民法院"
+      },
+      {
+        "label": "ROLE",
+        "value": "平面设计师（参与）/ 辅助图形与落地执行"
+      },
+      {
+        "label": "SCOPE",
+        "value": "VIS 视觉识别系统手册"
+      }
+    ],
+    "featured": false,
+    "results": [
+      {
+        "value": "基础系统",
+        "label": "标志、标准字、色彩、辅助图形等 34 项"
+      },
+      {
+        "value": "应用系统",
+        "label": "证件、宣传品、广告与办公物料 20 项"
+      },
+      {
+        "value": "导视系统",
+        "label": "标识、楼层、门牌与公共设施 30 项"
+      }
+    ],
+    "cover": "assets/img/cases/shenzhen-court/cover.webp",
+    "coverAspect": "2000 / 1431",
+    "coverPosition": "center 50%",
+    "story": [
+      {
+        "type": "text",
+        "index": "01",
+        "title": "法典、水平线与开放之门",
+        "body": [
+          "标志由深蓝与亮黄绿的四块几何面组成，中间以白色十字缝分隔；手册的创意说明把图形对应到「法典」「水平线」「开放之门」：法典象征法律与正义，水平线象征公平公正，开放之门表达深圳特色与面向未来的姿态。",
+          "围绕标志，VIS 给出标准化制图、方格坐标、最小尺寸与留白、墨稿与反白、标准色及辅助色、背景色测试、标志组合与禁用示例；中文专用标准字与双色飘带辅助图形，则把图形关系继续延伸成完整的规范语言。"
+        ]
+      },
+      {
+        "type": "gallery",
+        "natural": true,
+        "images": [
+          {
+            "src": "assets/img/cases/shenzhen-court/01.webp",
+            "width": 2000,
+            "height": 1431,
+            "alt": "标志创意｜法典、水平线、开放之门",
+            "caption": "标志创意｜法典、水平线、开放之门"
+          },
+          {
+            "src": "assets/img/cases/shenzhen-court/02.webp",
+            "width": 2000,
+            "height": 1431,
+            "alt": "标志设计｜深蓝与亮黄绿构成的识别核心",
+            "caption": "标志设计｜深蓝与亮黄绿构成的识别核心"
+          },
+          {
+            "src": "assets/img/cases/shenzhen-court/03.webp",
+            "width": 2000,
+            "height": 1431,
+            "alt": "标准色｜法院深蓝 × 亮黄绿",
+            "caption": "标准色｜法院深蓝 × 亮黄绿"
+          },
+          {
+            "src": "assets/img/cases/shenzhen-court/04.webp",
+            "width": 2000,
+            "height": 1431,
+            "alt": "辅助图形｜由标志双色关系延展的双色带",
+            "caption": "辅助图形｜由标志双色关系延展的双色带"
+          },
+          {
+            "src": "assets/img/cases/shenzhen-court/05.webp",
+            "width": 2000,
+            "height": 1431,
+            "alt": "辅助图形组合规范｜办公与宣传版式示意",
+            "caption": "辅助图形组合规范｜办公与宣传版式示意"
+          },
+          {
+            "src": "assets/img/cases/shenzhen-court/06.webp",
+            "width": 2000,
+            "height": 1431,
+            "alt": "专用标准字｜法院全称字形与方格制图",
+            "caption": "专用标准字｜法院全称字形与方格制图"
+          },
+          {
+            "src": "assets/img/cases/shenzhen-court/07.webp",
+            "width": 2000,
+            "height": 1431,
+            "alt": "应用系统｜来访证、挂绳与胸挂卡套",
+            "caption": "应用系统｜来访证、挂绳与胸挂卡套"
+          },
+          {
+            "src": "assets/img/cases/shenzhen-court/08.webp",
+            "width": 2000,
+            "height": 1431,
+            "alt": "应用系统｜胸牌与佩戴效果示意",
+            "caption": "应用系统｜胸牌与佩戴效果示意"
+          }
+        ]
+      },
+      {
+        "type": "text",
+        "index": "02",
+        "title": "一套手册，三大部分",
+        "body": [
+          "A 基础系统共 34 项，覆盖标志、专用标准字、色彩、印刷字体与辅助图形；B 应用系统 20 项，从来访证、工作证、胸牌到简报、宣传册、折页、展板与报纸广告版式；C 导视系统 30 项，包含楼层牌、方向牌、门牌、公共设施图标、消防提示、接待台与材质分解示意。",
+          "我作为平面设计师参与基础规范、辅助图形、应用系统与手册执行，重点参与辅助图形设计与落地配合。图形以深蓝为主体、亮黄绿作局部高亮，在大展板、证件和导视材质示意中保持一致，也保留了按场地与实际信息调整的弹性。"
+        ]
+      },
+      {
+        "type": "gallery",
+        "natural": true,
+        "images": [
+          {
+            "src": "assets/img/cases/shenzhen-court/09.webp",
+            "width": 2000,
+            "height": 1431,
+            "alt": "宣传物料｜宣传册封面版式及立体效果示意",
+            "caption": "宣传物料｜宣传册封面版式及立体效果示意"
+          },
+          {
+            "src": "assets/img/cases/shenzhen-court/10.webp",
+            "width": 2000,
+            "height": 1431,
+            "alt": "宣传物料｜对折式宣传卡的内外版式示意",
+            "caption": "宣传物料｜对折式宣传卡的内外版式示意"
+          },
+          {
+            "src": "assets/img/cases/shenzhen-court/11.webp",
+            "width": 2000,
+            "height": 1431,
+            "alt": "标识导视｜园区形象立牌与材质分解",
+            "caption": "标识导视｜园区形象立牌与材质分解"
+          },
+          {
+            "src": "assets/img/cases/shenzhen-court/12.webp",
+            "width": 2000,
+            "height": 1431,
+            "alt": "标识导视｜楼层信息牌：1F–9F 分层索引，2F 高亮",
+            "caption": "标识导视｜楼层信息牌：1F–9F 分层索引，2F 高亮"
+          },
+          {
+            "src": "assets/img/cases/shenzhen-court/13.webp",
+            "width": 2000,
+            "height": 1431,
+            "alt": "标识导视｜接待台、背景板与材质分解",
+            "caption": "标识导视｜接待台、背景板与材质分解"
+          },
+          {
+            "src": "assets/img/cases/shenzhen-court/14.webp",
+            "width": 2000,
+            "height": 1431,
+            "alt": "品牌细节｜以「深圳中院」专用字转化的金属镂空门拉手",
+            "caption": "品牌细节｜以「深圳中院」专用字转化的金属镂空门拉手"
+          },
+          {
+            "src": "assets/img/cases/shenzhen-court/15.webp",
+            "width": 2000,
+            "height": 1431,
+            "alt": "标识导视｜办公、审判、餐饮与卫生间吊式分流牌",
+            "caption": "标识导视｜办公、审判、餐饮与卫生间吊式分流牌"
+          }
+        ]
+      }
+    ],
+    "introLines": [
+      "法院的视觉识别要在庄重、公正与开放之间取得平衡。",
+      "从一枚标志到证件、宣传品与导视，需要一套清晰而可执行的规范。"
+    ]
+  },
+  {
+    "slug": "uruee-vis",
+    "category": "vis",
+    "index": "03",
+    "title": "URUÉE VIS",
+    "cn": "品牌视觉识别系统 / IMAGE VISUAL IDENTITY SYSTEM",
+    "en": "URUÉE / IMAGE VISUAL IDENTITY SYSTEM",
+    "client": "URUÉE",
+    "role": "视觉识别系统设计 / VI 手册设计",
+    "summary": "URUÉE 视觉识别系统手册：以圆形「笑脸」徽标与几何字标为核心，从标志理念、a 模数制图、标准色、象征图形底纹与组合规范，延展到名片与 PPT 版式样张。",
+    "intro": "u＝you，r＝一群人。圆形里装着自我与圈层的结合。URUÉE 的识别从一个微笑的徽标开始，长成一套可被精确执行的规范。",
+    "challenge": "要为一个美妆工具品牌建立既亲和高识别、又适用于不同尺度的视觉系统；从徽标构造、字标配对到色彩、底纹、组合方式与名片、PPT，需要清晰规则。",
+    "approach": "以 a 为模数建立 20a×20a 的徽标方格制图与留白、最小尺寸；将圆形徽标缩成小单元，以错位行列形成象征图形底纹；暖橙标准色配四种辅助色，并以字体清单给出用途建议；应用部分提供名片与 PPT 样张。",
+    "scope": [
+      "标志",
+      "字标",
+      "标准色",
+      "象征图形",
+      "组合规范",
+      "名片",
+      "PPT 应用"
+    ],
+    "facts": [
+      {
+        "label": "CLIENT",
+        "value": "URUÉE"
+      },
+      {
+        "label": "ROLE",
+        "value": "视觉识别系统设计 / VI 手册设计"
+      },
+      {
+        "label": "SCOPE",
+        "value": "IMAGE VISUAL IDENTITY SYSTEM"
+      }
+    ],
+    "featured": false,
+    "results": [
+      {
+        "value": "视觉",
+        "label": "整套视觉识别手册"
+      },
+      {
+        "value": "基础规范",
+        "label": "标志、标准字、色彩、辅助图形等"
+      },
+      {
+        "value": "应用",
+        "label": "证件、宣传品、广告与办公物料"
+      }
+    ],
+    "cover": "assets/img/cases/uruee-vis/cover.webp",
+    "coverAspect": "2000 / 1321",
+    "coverPosition": "center 50%",
+    "story": [
+      {
+        "type": "text",
+        "index": "01",
+        "title": "从一个微笑的圆开始",
+        "body": [
+          "URUÉE 的圆形徽标由外圆与内部两个 u 形、一个 r 形组成：u 是 you，r 代表一群人，圆把这些个体圈在一起。整体像一张抽象的笑脸，与几何圆体字标并排时，形成明亮、亲近的美妆工具品牌形象。",
+          "标志的精度由方格制图给出：以 a 为基本模数，外框 20a×20a，圆弧与笔画间距可以复核；留白、最小尺寸、墨稿、反白稿、烫银与烫金效果各有示例。"
+        ]
+      },
+      {
+        "type": "gallery",
+        "natural": true,
+        "images": [
+          {
+            "src": "assets/img/cases/uruee-vis/01.webp",
+            "width": 2000,
+            "height": 1321,
+            "alt": "开篇形象｜八枚美妆蛋围合在暖黄色底上，与白色区域里的橙色 URUÉE 标志呼应，先建立圆润、明亮、亲近的第一印象。",
+            "caption": "开篇形象｜八枚美妆蛋围合在暖黄色底上，与白色区域里的橙色 URUÉE 标志呼应，先建立圆润、明亮、亲近的第一印象。"
+          },
+          {
+            "src": "assets/img/cases/uruee-vis/02.webp",
+            "width": 2000,
+            "height": 1321,
+            "alt": "标志理念｜u 是 you，是「自我 ego」；r 是人群与圈层的结合。三个字母在圆里组成一张抽象的笑脸。",
+            "caption": "标志理念｜u 是 you，是「自我 ego」；r 是人群与圈层的结合。三个字母在圆里组成一张抽象的笑脸。"
+          },
+          {
+            "src": "assets/img/cases/uruee-vis/03.webp",
+            "width": 2000,
+            "height": 1321,
+            "alt": "标志方格制图｜以 a 为基本模数，圆形标志收进 20a×20a 的方格，圆弧、笔画间距与比例都可复核。",
+            "caption": "标志方格制图｜以 a 为基本模数，圆形标志收进 20a×20a 的方格，圆弧、笔画间距与比例都可复核。"
+          },
+          {
+            "src": "assets/img/cases/uruee-vis/04.webp",
+            "width": 2000,
+            "height": 1321,
+            "alt": "标志与英文字体｜圆形徽标与 URUÉE 几何字标左右配对，圆标与字标的比例、间距及对齐由辅助线校准。",
+            "caption": "标志与英文字体｜圆形徽标与 URUÉE 几何字标左右配对，圆标与字标的比例、间距及对齐由辅助线校准。"
+          },
+          {
+            "src": "assets/img/cases/uruee-vis/05.webp",
+            "width": 2000,
+            "height": 1321,
+            "alt": "品牌标准色｜暖橙是品牌第一识别色，色卡标注 RGB 245 189 104、CMYK 2 32 65 0、PANTONE 1365 C。",
+            "caption": "品牌标准色｜暖橙是品牌第一识别色，色卡标注 RGB 245 189 104、CMYK 2 32 65 0、PANTONE 1365 C。"
+          }
+        ]
+      },
+      {
+        "type": "text",
+        "index": "02",
+        "title": "把规则写进每一页",
+        "body": [
+          "暖橙是品牌标准色，亮黄、深蓝、正红、淡紫为辅助色；圆形徽标缩小后按错位行列铺成品牌象征图形底纹，延伸成竖版满铺与横版底部带状。",
+          "标志与字标有三种组合方式，并给出错误组合示例；字体页按产品包装、产品本身与社交媒体三类场景，列出中文字体的使用建议。应用部分展示名片正反与六页 PPT 样张，从识别理念到实际版面形成一份完整、可执行的视觉识别手册。"
+        ]
+      },
+      {
+        "type": "gallery",
+        "natural": true,
+        "images": [
+          {
+            "src": "assets/img/cases/uruee-vis/06.webp",
+            "width": 2000,
+            "height": 1321,
+            "alt": "标志特定色彩展示｜同一枚圆形标志的烫银与烫金效果，为平面色之外增加金属工艺的呈现示意。",
+            "caption": "标志特定色彩展示｜同一枚圆形标志的烫银与烫金效果，为平面色之外增加金属工艺的呈现示意。"
+          },
+          {
+            "src": "assets/img/cases/uruee-vis/07.webp",
+            "width": 2000,
+            "height": 1321,
+            "alt": "象征图形延展｜把圆形徽标缩成小单元铺成底纹，在竖版满铺与横版底部带状两种版式里统一使用。",
+            "caption": "象征图形延展｜把圆形徽标缩成小单元铺成底纹，在竖版满铺与横版底部带状两种版式里统一使用。"
+          },
+          {
+            "src": "assets/img/cases/uruee-vis/08.webp",
+            "width": 2000,
+            "height": 1321,
+            "alt": "组合形式｜横排、上下居中、竖向旋转三种组合方式，让同一套标志与字标适配不同版面。",
+            "caption": "组合形式｜横排、上下居中、竖向旋转三种组合方式，让同一套标志与字标适配不同版面。"
+          },
+          {
+            "src": "assets/img/cases/uruee-vis/09.webp",
+            "width": 2000,
+            "height": 1321,
+            "alt": "字体的使用建议｜按产品包装、产品本身、社交媒体三类场景列出中文字体的选用建议，字重与气质各不相同。",
+            "caption": "字体的使用建议｜按产品包装、产品本身、社交媒体三类场景列出中文字体的选用建议，字重与气质各不相同。"
+          },
+          {
+            "src": "assets/img/cases/uruee-vis/10.webp",
+            "width": 2000,
+            "height": 1321,
+            "alt": "PPT 版式样张｜六页版式样张：橙灰圆形色块的图文页、图片占位页、项目列表页，以及橙色 THANKS 结束页。",
+            "caption": "PPT 版式样张｜六页版式样张：橙灰圆形色块的图文页、图片占位页、项目列表页，以及橙色 THANKS 结束页。"
+          }
+        ]
+      }
+    ],
+    "introLines": [
+      "u＝you，r＝一群人。",
+      "圆形里装着自我与圈层的结合。",
+      "URUÉE 的识别从一个微笑的徽标开始，长成一套可被精确执行的规范。"
+    ]
+  }
+]
