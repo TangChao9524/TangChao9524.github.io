@@ -84,7 +84,7 @@ work/               Playwright 视觉 QA 脚本（不参与构建）
 - 页面大标题：`src/components/PageHeader.jsx`（Work / Category）与 `src/pages/ProjectPage.jsx`（项目详情）；标题统一由 `WarpTitle.jsx` 调用 `WarpText.jsx` 渲染
 - 项目图片：替换 `src/data/projects-data.json` 中引用的 `public/assets/img/cases/...`；按原图比例显示，宽度 2000px
 - Hero 背景：使用 `public/media/hero-poster.webp`（1600×900）；原 `hero.mp4` 已归档到 `work/archive/hero.mp4`，页面不再加载视频
-- 首屏图像长排：使用 `public/assets/img/home-covers/` 的 8 张首页专用封面（由 `heroCover` 字段指定），交给 FlexCarousel 液态玻璃转盘
+- 首屏图像长排：使用 `public/assets/img/home-covers/` 的 8 张首页专用封面（由 `heroCover` 字段指定），统一为 720×540 WebP（质量 82，按 1440 屏幕浏览优化），交给 FlexCarousel 液态玻璃转盘
 - 联系头像：`public/assets/img/contact-portrait.webp`（小圆形头像，不抢二维码）
 - 微信二维码：`public/assets/img/wechat-qr.webp`（二维码为联系区主视觉）
 
