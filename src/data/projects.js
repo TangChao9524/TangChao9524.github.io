@@ -22,7 +22,7 @@ export const categories = [
     name: '产品视觉',
     en: 'PRODUCT VISUAL',
     tagline: '从产品到转化',
-    cover: img('cat-ecommerce-2'),
+    cover: img('cat-ecommerce-2-720'),
     coverPosition: 'center 55%',
     desc: '从选品判断、产品卖点、平台规范与用户决策路径出发，推进品牌策略、产品定义、CMF、拍摄、内容与电商产品视觉。',
     intro:
@@ -35,7 +35,7 @@ export const categories = [
     name: '包装视觉',
     en: 'PACKAGING VISUAL',
     tagline: '让包装成为媒介',
-    cover: img('cat-packaging-2'),
+    cover: img('cat-packaging-2-720'),
     coverPosition: 'center 40%',
     desc: '以品牌 brief 为起点，从选品判断、CMF 策略、盒型结构、材质工艺到印刷落地逐一推敲，让精品礼盒传达品牌定位，也在开箱时被记住。',
     intro:
@@ -57,7 +57,7 @@ export const categories = [
     name: '品牌IP',
     en: 'BRAND & IP',
     tagline: '从识别到体验',
-    cover: img('cat-branding-2'),
+    cover: img('cat-branding-2-720'),
     coverPosition: 'center 50%',
     desc: '从品牌定位、标志、色彩到角色 IP 与应用触点，建立统一、可持续积累的品牌视觉。',
     intro:
@@ -79,7 +79,7 @@ export const categories = [
     name: '识别系统',
     en: 'VISUAL IDENTITY SYSTEM',
     tagline: '让组织拥有一致形象',
-    cover: img('cat-vis-2'),
+    cover: img('cat-vis-2-720'),
     coverPosition: 'center 40%',
     desc: '面向政企与大型组织，构建基础系统、应用系统与导视规范，让组织在每一次出现中保持一致形象。',
     intro:

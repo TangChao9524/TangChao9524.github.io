@@ -82,15 +82,16 @@ work/               Playwright 视觉 QA 脚本（不参与构建）
 - 关于页：`src/pages/AboutPage.jsx` + `src/styles/pages.css` 的 `.about-page`
 - 关于页与首页的 3D 月牙：`src/components/AboutOrnaments.jsx`（内联 SVG，可直接替换成真实 3D 渲染）
 - 页面大标题：`src/components/PageHeader.jsx`（Work / Category）与 `src/pages/ProjectPage.jsx`（项目详情）；标题统一由 `WarpTitle.jsx` 调用 `WarpText.jsx` 渲染
-- 项目图片：替换 `src/data/projects-data.json` 中引用的 `public/assets/img/cases/...`；按原图比例显示，宽度 2000px
+- 项目图片：替换 `src/data/projects-data.json` 中引用的 `public/assets/img/cases/...`；故事 / 过程图按原图比例显示，宽度 2000px；项目详情封面使用 1440px 宽 WebP
 - Hero 背景：使用 `public/media/hero-poster.webp`（1600×900）；原 `hero.mp4` 已归档到 `work/archive/hero.mp4`，页面不再加载视频
 - 首屏图像长排：使用 `public/assets/img/home-covers/` 的 8 张首页专用封面（由 `heroCover` 字段指定），统一为 720×540 WebP（质量 82，按 1440 屏幕浏览优化），交给 FlexCarousel 液态玻璃转盘
+- 项目封面：详情页封面（`cover`）为 1440px 宽 WebP，作品卡片 / 下一作品缩略图（`cardCover`）为 720px 宽 WebP，质量均为 82；4 张分类入口封面为 720×540 WebP
 - 联系头像：`public/assets/img/contact-portrait.webp`（小圆形头像，不抢二维码）
 - 微信二维码：`public/assets/img/wechat-qr.webp`（二维码为联系区主视觉）
 
 ## 素材与字体
 
-- 项目图片按 2026-12 提供的「网页用资料库」逐项校对后选取，按原图比例转为 2000px WebP；未使用含个人信息、错标或标明不使用的图片。
+- 项目图片按 2026-12 提供的「网页用资料库」逐项校对后选取，故事 / 过程图按原图比例转为 2000px WebP；项目封面另做 1440px 详情图与 720px 卡片缩略图，节省列表页与下一作品模块流量；未使用含个人信息、错标或标明不使用的图片。
 - Hero 背景改为轻量 WebP 静态底图，叠加 Prism WebGL、星野、光晕与旋转徽章；视频不再参与首屏加载。
 - 首屏和关于页均不使用人物大图；联系页使用你提供的新头像。
 - 关于页 / 首页关于的 3D 月牙为内联 SVG 风格化绘制，不是真实 3D 渲染。

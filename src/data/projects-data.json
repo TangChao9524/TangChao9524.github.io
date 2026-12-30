@@ -48,7 +48,7 @@
         "label": "提升竞争力，并孵化出专注车载冰箱的新品牌"
       }
     ],
-    "cover": "assets/img/cases/car-fridge/cover.webp",
+    "cover": "assets/img/cases/car-fridge/cover-1440.webp",
     "coverAspect": "2000 / 1125",
     "coverPosition": "center 50%",
     "story": [
@@ -124,7 +124,8 @@
       "解决产品单一同质化、视觉表达分散、用户购买理由不清晰等问题。",
       "推动产品从“0-1”迈向更有定位、有识别、有用户感知的品牌化经营。",
       "直白地传达它为何值得购买。"
-    ]
+    ],
+    "cardCover": "assets/img/cases/car-fridge/cover-720.webp"
   },
   {
     "slug": "e-bike",
@@ -175,7 +176,7 @@
         "label": "在政策收缩下，合规新品上线当月销售额约 150 万元人民币（2026/03），体现品牌活力与正确选品策略"
       }
     ],
-    "cover": "assets/img/cases/e-bike/cover.webp",
+    "cover": "assets/img/cases/e-bike/cover-1440.webp",
     "coverAspect": "2000 / 1125",
     "coverPosition": "center 50%",
     "story": [
@@ -354,7 +355,8 @@
     "introLines": [
       "多款车型、多个使用场景、一个品牌。",
       "用统一的视觉系统，把系列感与单品差异同时说清楚。"
-    ]
+    ],
+    "cardCover": "assets/img/cases/e-bike/cover-720.webp"
   },
   {
     "slug": "pet-supplies",
@@ -404,7 +406,7 @@
         "label": "夯实产品线，并为后续产品开发与内容策略提供经验"
       }
     ],
-    "cover": "assets/img/cases/pet-supplies/cover.webp",
+    "cover": "assets/img/cases/pet-supplies/cover-1440.webp",
     "coverAspect": "2000 / 1125",
     "coverPosition": "center 50%",
     "story": [
@@ -498,7 +500,8 @@
     "introLines": [
       "宠物用品的功能往往比外观更重要。",
       "视觉要先让「它如何让养宠更轻松」被看懂，再谈好看。"
-    ]
+    ],
+    "cardCover": "assets/img/cases/pet-supplies/cover-720.webp"
   },
   {
     "slug": "furniture",
@@ -548,7 +551,7 @@
         "label": "建立完整的桌椅家具产品矩阵"
       }
     ],
-    "cover": "assets/img/cases/furniture/cover.webp",
+    "cover": "assets/img/cases/furniture/cover-1440.webp",
     "coverAspect": "2000 / 1125",
     "coverPosition": "center 50%",
     "story": [
@@ -598,7 +601,8 @@
     "introLines": [
       "家具，是生活尺度的容器。",
       "视觉不急着讲参数，而是先让人感受到一束暖光、一杯咖啡与一个被安排得刚刚好的角落。"
-    ]
+    ],
+    "cardCover": "assets/img/cases/furniture/cover-720.webp"
   },
   {
     "slug": "kids-growth",
@@ -648,7 +652,7 @@
         "label": "孵化新品牌 SFUN，实现利润增长"
       }
     ],
-    "cover": "assets/img/cases/kids-growth/cover.webp",
+    "cover": "assets/img/cases/kids-growth/cover-1440.webp",
     "coverAspect": "2000 / 1125",
     "coverPosition": "center 50%",
     "story": [
@@ -714,7 +718,8 @@
     "introLines": [
       "儿童成长产品的视觉，不是把颜色做得更甜。",
       "而是让家长看见产品如何刚好匹配孩子的年龄、动作与安全边界。"
-    ]
+    ],
+    "cardCover": "assets/img/cases/kids-growth/cover-720.webp"
   },
   {
     "slug": "home-lighting",
@@ -764,7 +769,7 @@
         "label": "六年复合增长"
       }
     ],
-    "cover": "assets/img/cases/home-lighting/cover.webp",
+    "cover": "assets/img/cases/home-lighting/cover-1440.webp",
     "coverAspect": "2000 / 1125",
     "coverPosition": "center 50%",
     "story": [
@@ -821,7 +826,8 @@
     "introLines": [
       "照明不是只展示一盏灯。",
       "而是在讲一束光如何改变一个空间的气氛、节奏与生活。"
-    ]
+    ],
+    "cardCover": "assets/img/cases/home-lighting/cover-720.webp"
   },
   {
     "slug": "dewu-mooncake",
@@ -872,7 +878,7 @@
         "label": "兼顾成本控制与品牌一致性"
       }
     ],
-    "cover": "assets/img/cases/dewu-mooncake/cover.webp",
+    "cover": "assets/img/cases/dewu-mooncake/cover-1440.webp",
     "coverAspect": "2000 / 1125",
     "coverPosition": "center 50%",
     "story": [
@@ -1009,7 +1015,8 @@
     "introLines": [
       "在得物 8 周年与中秋双主题下，围绕品牌提供的主 KV。",
       "把 ∞、闪电与棋盘游戏等品牌元素做成一套完整的礼盒体验。"
-    ]
+    ],
+    "cardCover": "assets/img/cases/dewu-mooncake/cover-720.webp"
   },
   {
     "slug": "xiaomi-gift",
@@ -1060,7 +1067,7 @@
         "label": "结合节日与品牌热度"
       }
     ],
-    "cover": "assets/img/cases/xiaomi-gift/cover.webp",
+    "cover": "assets/img/cases/xiaomi-gift/cover-1440.webp",
     "coverAspect": "2000 / 1125",
     "coverPosition": "center 50%",
     "story": [
@@ -1120,7 +1127,8 @@
     "introLines": [
       "春节礼赠不只是红与金。",
       "而是品牌如何在新年里说一句恰到好处的祝福。"
-    ]
+    ],
+    "cardCover": "assets/img/cases/xiaomi-gift/cover-720.webp"
   },
   {
     "slug": "hema-newyear",
@@ -1170,7 +1178,7 @@
         "label": "限定周边（高价值）"
       }
     ],
-    "cover": "assets/img/cases/hema-newyear/cover.webp",
+    "cover": "assets/img/cases/hema-newyear/cover-1440.webp",
     "coverAspect": "2000 / 1125",
     "coverPosition": "center 50%",
     "story": [
@@ -1244,7 +1252,8 @@
     "introLines": [
       "当品牌符号进入麻将方寸之间。",
       "它不再只是标记，而成为可玩、可收藏的城市文化。"
-    ]
+    ],
+    "cardCover": "assets/img/cases/hema-newyear/cover-720.webp"
   },
   {
     "slug": "dewu-summer",
@@ -1294,7 +1303,7 @@
         "label": "兼顾成本控制与品牌一致性"
       }
     ],
-    "cover": "assets/img/cases/dewu-summer/cover.webp",
+    "cover": "assets/img/cases/dewu-summer/cover-1440.webp",
     "coverAspect": "2000 / 1125",
     "coverPosition": "center 50%",
     "story": [
@@ -1417,7 +1426,8 @@
       "「不止当夏」不止于当下。",
       "按端午的节气与户外运动语境。",
       "把一句向前一步的品牌表达，做成一套从外箱到内盒的礼盒体验。"
-    ]
+    ],
+    "cardCover": "assets/img/cases/dewu-summer/cover-720.webp"
   },
   {
     "slug": "ninebot-goddess",
@@ -1467,7 +1477,7 @@
         "label": "限定时间内完成视觉并交付制作文件"
       }
     ],
-    "cover": "assets/img/cases/ninebot-goddess/cover.webp",
+    "cover": "assets/img/cases/ninebot-goddess/cover-1440.webp",
     "coverAspect": "2000 / 1125",
     "coverPosition": "center 50%",
     "story": [
@@ -1617,7 +1627,8 @@
     "introLines": [
       "借花喻人，以绽放为题。",
       "礼盒把女性力量、品牌关怀与春日色彩揉进一场可被打开的祝福。"
-    ]
+    ],
+    "cardCover": "assets/img/cases/ninebot-goddess/cover-720.webp"
   },
   {
     "slug": "moonton-10th",
@@ -1668,7 +1679,7 @@
         "label": "选品设计与品牌表达方向一致"
       }
     ],
-    "cover": "assets/img/cases/moonton-10th/cover.webp",
+    "cover": "assets/img/cases/moonton-10th/cover-1440.webp",
     "coverAspect": "2000 / 1125",
     "coverPosition": "center 50%",
     "story": [
@@ -1776,7 +1787,8 @@
     "introLines": [
       "十年月光，共赏一轮。",
       "把沐瞳的游戏角色与十周年叙事装进中秋礼盒，让品牌与玩家在节日里同频。"
-    ]
+    ],
+    "cardCover": "assets/img/cases/moonton-10th/cover-720.webp"
   },
   {
     "slug": "hema-aged",
@@ -1828,7 +1840,7 @@
         "label": "打造品牌内部的仪式感"
       }
     ],
-    "cover": "assets/img/cases/hema-aged/cover.webp",
+    "cover": "assets/img/cases/hema-aged/cover-1440.webp",
     "coverAspect": "2000 / 1125",
     "coverPosition": "center 50%",
     "story": [
@@ -1971,7 +1983,8 @@
     "introLines": [
       "「在盒马，每个同学有两个生日」。",
       "从入职纪念日出发，用酒的发酵层次记录人与品牌共同生长的时间。"
-    ]
+    ],
+    "cardCover": "assets/img/cases/hema-aged/cover-720.webp"
   },
   {
     "slug": "dewu-breeze",
@@ -2022,7 +2035,7 @@
         "label": "选品定制落地"
       }
     ],
-    "cover": "assets/img/cases/dewu-breeze/cover.webp",
+    "cover": "assets/img/cases/dewu-breeze/cover-1440.webp",
     "coverAspect": "2000 / 1125",
     "coverPosition": "center 50%",
     "story": [
@@ -2158,7 +2171,8 @@
     "introLines": [
       "一阵风、一条河、一次夏日出走。",
       "以「有风的夏天」为题，把端午礼盒做成一份可以直接拎走的夏日提案。"
-    ]
+    ],
+    "cardCover": "assets/img/cases/dewu-breeze/cover-720.webp"
   },
   {
     "slug": "zigong-ip",
@@ -2209,7 +2223,7 @@
         "label": "2D 线稿与 3D 造型"
       }
     ],
-    "cover": "assets/img/cases/zigong-ip/cover.webp",
+    "cover": "assets/img/cases/zigong-ip/cover-1440.webp",
     "coverAspect": "2000 / 1125",
     "coverPosition": "center 50%",
     "story": [
@@ -2366,7 +2380,8 @@
     "introLines": [
       "一只从自贡的恐龙、灯会与盐井里长出来的小恐龙。",
       "如何把城市文化讲得轻、软、可亲近？"
-    ]
+    ],
+    "cardCover": "assets/img/cases/zigong-ip/cover-720.webp"
   },
   {
     "slug": "funny-art",
@@ -2417,7 +2432,7 @@
         "label": "为后续视觉升级建立标准"
       }
     ],
-    "cover": "assets/img/cases/funny-art/cover.webp",
+    "cover": "assets/img/cases/funny-art/cover-1440.webp",
     "coverAspect": "2000 / 1125",
     "coverPosition": "center 50%",
     "story": [
@@ -2539,7 +2554,8 @@
     "introLines": [
       "「超有趣绘画 × 就在绘有趣」。",
       "以一颗会发光的调色盘星球，把儿童美术的趣味与专业同时画出来。"
-    ]
+    ],
+    "cardCover": "assets/img/cases/funny-art/cover-720.webp"
   },
   {
     "slug": "newbike",
@@ -2590,7 +2606,7 @@
         "label": "线上线下同步可用"
       }
     ],
-    "cover": "assets/img/cases/newbike/cover.webp",
+    "cover": "assets/img/cases/newbike/cover-1440.webp",
     "coverAspect": "2000 / 1125",
     "coverPosition": "center 50%",
     "story": [
@@ -2664,7 +2680,8 @@
     "introLines": [
       "New Bike, Green Tech, Easy Ride。",
       "一个以骑行自由、绿色科技和轻松出行为核心的电助力品牌。"
-    ]
+    ],
+    "cardCover": "assets/img/cases/newbike/cover-720.webp"
   },
   {
     "slug": "uruee-beauty",
@@ -2715,7 +2732,7 @@
         "label": "视觉策略增强用户记忆"
       }
     ],
-    "cover": "assets/img/uruee/cover.webp",
+    "cover": "assets/img/uruee/cover-1440.webp",
     "coverAspect": "2000 / 1125",
     "coverPosition": "center 50%",
     "story": [
@@ -2873,7 +2890,7 @@
       "四款形态不同的底妆工具。",
       "如何让人一眼认出属于同一个品牌？"
     ],
-    "cardCover": "assets/img/uruee/rizz-03.webp"
+    "cardCover": "assets/img/uruee/rizz-03-720.webp"
   },
   {
     "slug": "anlovie-parfums",
@@ -2923,7 +2940,7 @@
         "label": "线下销售"
       }
     ],
-    "cover": "assets/img/cases/anlovie-parfums/cover.webp",
+    "cover": "assets/img/cases/anlovie-parfums/cover-1440.webp",
     "coverAspect": "2000 / 1250",
     "coverPosition": "center 50%",
     "story": [
@@ -3045,7 +3062,8 @@
     "introLines": [
       "源于自然与奢华的融合。",
       "用皇冠、金线、拱廊与东方仪典感，为 ANLILAN 的香氛世界定下华丽而克制的底色。"
-    ]
+    ],
+    "cardCover": "assets/img/cases/anlovie-parfums/cover-720.webp"
   },
   {
     "slug": "anlovie-nature",
@@ -3096,7 +3114,7 @@
         "label": "香水、口红、气垫与纸品"
       }
     ],
-    "cover": "assets/img/cases/anlovie-nature/cover.webp",
+    "cover": "assets/img/cases/anlovie-nature/cover-1440.webp",
     "coverAspect": "2000 / 1125",
     "coverPosition": "center 50%",
     "story": [
@@ -3169,7 +3187,8 @@
     "introLines": [
       "真正的优雅来自克制。",
       "以自然、感知与诗意为灵感，用极简字标、材质色板和细致纸品，建立一套安静而有触感的品牌识别。"
-    ]
+    ],
+    "cardCover": "assets/img/cases/anlovie-nature/cover-720.webp"
   },
   {
     "slug": "bloomix",
@@ -3220,7 +3239,7 @@
         "label": "视觉策略加深用户对品牌的记忆"
       }
     ],
-    "cover": "assets/img/cases/bloomix/cover.webp",
+    "cover": "assets/img/cases/bloomix/cover-1440.webp",
     "coverAspect": "2000 / 1125",
     "coverPosition": "center 50%",
     "story": [
@@ -3321,7 +3340,8 @@
     "introLines": [
       "BLOOM WHERE YOU BLEND。",
       "一个为元气少女而生的彩妆品牌，从名字到产品包装都带着生动、轻快的少女感。"
-    ]
+    ],
+    "cardCover": "assets/img/cases/bloomix/cover-720.webp"
   },
   {
     "slug": "guangzhou-bus",
@@ -3373,7 +3393,7 @@
         "label": "站内导视应用规范"
       }
     ],
-    "cover": "assets/img/cases/guangzhou-bus/cover.webp",
+    "cover": "assets/img/cases/guangzhou-bus/cover-1440.webp",
     "coverAspect": "2000 / 1431",
     "coverPosition": "center 50%",
     "story": [
@@ -3510,7 +3530,8 @@
     "introLines": [
       "一套城市公共交通的视觉识别。",
       "需要在标志、字体、色彩与真实应用之间建立可执行的秩序。"
-    ]
+    ],
+    "cardCover": "assets/img/cases/guangzhou-bus/cover-720.webp"
   },
   {
     "slug": "shenzhen-court",
@@ -3561,7 +3582,7 @@
         "label": "标识、楼层、门牌与公共设施 30 项"
       }
     ],
-    "cover": "assets/img/cases/shenzhen-court/cover.webp",
+    "cover": "assets/img/cases/shenzhen-court/cover-1440.webp",
     "coverAspect": "2000 / 1431",
     "coverPosition": "center 50%",
     "story": [
@@ -3704,7 +3725,8 @@
     "introLines": [
       "法院的视觉识别要在庄重、公正与开放之间取得平衡。",
       "从一枚标志到证件、宣传品与导视，需要一套清晰而可执行的规范。"
-    ]
+    ],
+    "cardCover": "assets/img/cases/shenzhen-court/cover-720.webp"
   },
   {
     "slug": "uruee-vis",
@@ -3757,7 +3779,7 @@
         "label": "证件、宣传品、广告与办公物料"
       }
     ],
-    "cover": "assets/img/cases/uruee-vis/cover.webp",
+    "cover": "assets/img/cases/uruee-vis/cover-1440.webp",
     "coverAspect": "2000 / 1321",
     "coverPosition": "center 50%",
     "story": [
@@ -3866,6 +3888,7 @@
       "u＝you，r＝一群人。",
       "圆形里装着自我与圈层的结合。",
       "URUÉE 的识别从一个微笑的徽标开始，长成一套可被精确执行的规范。"
-    ]
+    ],
+    "cardCover": "assets/img/cases/uruee-vis/cover-720.webp"
   }
 ]
