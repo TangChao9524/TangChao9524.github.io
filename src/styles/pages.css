@@ -1760,6 +1760,7 @@
 .site-footer__contact {
   display: flex;
   gap: 20px;
+  text-transform: none;
 }
 
 .site-footer__contact button,

@@ -6,9 +6,9 @@ export const profile = {
   social: 'Tang唐潮',
   title: '视觉设计主管',
   roles: ['视觉设计主管', '资深视觉设计师', '产品视觉 × 产品品牌化 × 内容转化'],
-  email: 'tangchao9524@outlook.com',
+  email: 'TangChao9524@outlook.com',
   phone: '19120092209',
-  wechat: 'julian_9524',
+  wechat: 'Julian_9524',
   location: '广州 / 广东',
   status: 'OPEN FOR 2026',
   intro: [
